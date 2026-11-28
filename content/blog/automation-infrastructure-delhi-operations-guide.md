@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Civil Aviation, Transit Terminals & Public Infrastructure in Delhi NCR"
 slug: "automation-infrastructure-delhi-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Delhi NCR on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-05"
-lastModified: "2026-11-05"
+date: "2026-11-28"
+lastModified: "2026-11-28"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
