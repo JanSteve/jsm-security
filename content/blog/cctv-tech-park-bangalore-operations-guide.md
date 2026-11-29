@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Technology Parks & Corporate IT Campuses in Bangalore"
 slug: "cctv-tech-park-bangalore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Bangalore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-06"
-lastModified: "2026-11-06"
+date: "2026-11-29"
+lastModified: "2026-11-29"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
