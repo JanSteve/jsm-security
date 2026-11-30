@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-11-30T04:00:53.977Z",
+  "lastUpdated": "2026-11-30T15:13:41.273Z",
   "totalPosts": 90,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 11,
-    "nextVerticalIndex": 7,
-    "stepIndex": 86
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 5,
+    "nextVerticalIndex": 1,
+    "stepIndex": 88
   },
   "posts": [
     {
@@ -261,7 +261,7 @@
     {
       "slug": "security-infrastructure-indore-operations-guide",
       "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Civil Aviation, Transit Terminals & Public Infrastructure in Indore & Pithampur",
-      "date": "2026-11-07",
+      "date": "2026-11-30",
       "category": "Commercial Security",
       "cluster": "security",
       "location": "indore",
