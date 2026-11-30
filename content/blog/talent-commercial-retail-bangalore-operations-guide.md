@@ -2,8 +2,8 @@
 title: "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Commercial Malls, Luxury Venues & Retail Chains in Bangalore"
 slug: "talent-commercial-retail-bangalore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Bangalore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-07"
-lastModified: "2026-11-07"
+date: "2026-11-30"
+lastModified: "2026-11-30"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
