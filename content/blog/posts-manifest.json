@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-01T06:00:47.793Z",
+  "lastUpdated": "2026-12-02T03:22:25.436Z",
   "totalPosts": 90,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 3,
-    "stepIndex": 90
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 6,
+    "nextVerticalIndex": 5,
+    "stepIndex": 92
   },
   "posts": [
     {
@@ -305,7 +305,7 @@
     {
       "slug": "cctv-logistics-trichy-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Multi-Modal Warehousing & Logistics Parks in Tiruchirappalli (Trichy)",
-      "date": "2026-11-08",
+      "date": "2026-12-02",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "trichy",

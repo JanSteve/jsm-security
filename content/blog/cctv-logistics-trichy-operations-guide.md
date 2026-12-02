@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Multi-Modal Warehousing & Logistics Parks in Tiruchirappalli (Trichy)"
 slug: "cctv-logistics-trichy-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Tiruchirappalli (Trichy) on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-08"
-lastModified: "2026-11-08"
+date: "2026-12-02"
+lastModified: "2026-12-02"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
