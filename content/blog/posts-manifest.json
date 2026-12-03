@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-02T03:22:25.436Z",
+  "lastUpdated": "2026-12-03T02:57:41.165Z",
   "totalPosts": 90,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 5,
-    "stepIndex": 92
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 7,
+    "stepIndex": 94
   },
   "posts": [
     {
@@ -327,7 +327,7 @@
     {
       "slug": "facility-commercial-retail-salem-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Commercial Malls, Luxury Venues & Retail Chains in Salem",
-      "date": "2026-11-09",
+      "date": "2026-12-03",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "salem",

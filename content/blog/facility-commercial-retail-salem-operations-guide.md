@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Commercial Malls, Luxury Venues & Retail Chains in Salem"
 slug: "facility-commercial-retail-salem-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Salem on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-09"
-lastModified: "2026-11-09"
+date: "2026-12-03"
+lastModified: "2026-12-03"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
