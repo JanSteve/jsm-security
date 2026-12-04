@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Textile Processing & Garment Export Mills in Ahmedabad & Vadodara"
 slug: "facility-textile-gujarat-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Ahmedabad & Vadodara on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-10"
-lastModified: "2026-11-10"
+date: "2026-12-04"
+lastModified: "2026-12-04"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"

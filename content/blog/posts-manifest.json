@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T13:56:44.452Z",
+  "lastUpdated": "2026-12-04T21:55:22.128Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 10,
-    "nextVerticalIndex": 6,
-    "stepIndex": 97
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 0,
+    "stepIndex": 99
   },
   "posts": [
     {
@@ -382,7 +382,7 @@
     {
       "slug": "facility-textile-gujarat-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Textile Processing & Garment Export Mills in Ahmedabad & Vadodara",
-      "date": "2026-11-10",
+      "date": "2026-12-04",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "gujarat",
