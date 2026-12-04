@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-03T02:57:41.165Z",
-  "totalPosts": 90,
+  "lastUpdated": "2026-12-04T04:06:34.567Z",
+  "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 7,
-    "stepIndex": 94
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 4,
+    "stepIndex": 95
   },
   "posts": [
     {
@@ -971,6 +971,17 @@
       "location": "trichy",
       "wordCount": 1811,
       "filePath": "content/blog/cctv-automotive-trichy-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "talent-infrastructure-trichy-operations-guide",
+      "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Civil Aviation, Transit Terminals & Public Infrastructure in Tiruchirappalli (Trichy)",
+      "date": "2026-12-04",
+      "category": "Talent Acquisition",
+      "cluster": "talent",
+      "location": "trichy",
+      "wordCount": 1804,
+      "filePath": "content/blog/talent-infrastructure-trichy-operations-guide.md",
       "published": true
     }
   ]
