@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Heavy Engineering & Metal Fabrication Belts in Bangalore"
 slug: "cctv-heavy-engineering-bangalore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Bangalore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-09"
-lastModified: "2026-11-09"
+date: "2026-12-04"
+lastModified: "2026-12-04"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"

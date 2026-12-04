@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-04T04:06:34.567Z",
+  "lastUpdated": "2026-12-04T13:56:44.452Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 4,
-    "stepIndex": 95
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 10,
+    "nextVerticalIndex": 6,
+    "stepIndex": 97
   },
   "posts": [
     {
@@ -360,7 +360,7 @@
     {
       "slug": "cctv-heavy-engineering-bangalore-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Heavy Engineering & Metal Fabrication Belts in Bangalore",
-      "date": "2026-11-09",
+      "date": "2026-12-04",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "bangalore",
