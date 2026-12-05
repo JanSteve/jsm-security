@@ -2,8 +2,8 @@
 title: "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Hospitals & Super-Specialty Medical Facilities in Indore & Pithampur"
 slug: "security-healthcare-indore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Indore & Pithampur on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-11"
-lastModified: "2026-11-11"
+date: "2026-12-05"
+lastModified: "2026-12-05"
 author:
   name: "Major AR Devadoss (Retd.)"
   role: "Head of Operations & Audits, JSM Integrated Services"
