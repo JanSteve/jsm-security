@@ -2,8 +2,8 @@
 title: "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Automotive & Heavy Component Manufacturing in Bangalore"
 slug: "talent-automotive-bangalore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Bangalore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-11"
-lastModified: "2026-11-11"
+date: "2026-12-05"
+lastModified: "2026-12-05"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
