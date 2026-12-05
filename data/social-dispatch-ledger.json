@@ -8,15 +8,15 @@
     "description": "Strict daily rate-limit ledger preventing spam and accidental duplicate publishing across Meta platforms (Instagram & Facebook)."
   },
   "current_lock": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "status": "READY",
     "posts_count": 1,
     "posts_allowed_remaining": 1,
     "slots_executed_today": [
       {
         "slot": "morning",
-        "timestamp": "2026-12-04T04:08:35.116Z",
-        "story_id": "REEL-338-M",
+        "timestamp": "2026-12-05T11:49:18.909Z",
+        "story_id": "REEL-339-M",
         "video_url": "https://www.jsmintegratedservices.com/videos/jsm-talent-bridge-reel.mp4",
         "platforms": [
           "Facebook",
@@ -574,6 +574,22 @@
           "slot": "evening",
           "timestamp": "2026-12-03T16:04:53.396Z",
           "story_id": "REEL-337-E",
+          "video_url": "https://www.jsmintegratedservices.com/videos/jsm-talent-bridge-reel.mp4",
+          "platforms": [
+            "Facebook",
+            "Instagram"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "slots": [
+        {
+          "slot": "morning",
+          "timestamp": "2026-12-04T04:08:35.116Z",
+          "story_id": "REEL-338-M",
           "video_url": "https://www.jsmintegratedservices.com/videos/jsm-talent-bridge-reel.mp4",
           "platforms": [
             "Facebook",
