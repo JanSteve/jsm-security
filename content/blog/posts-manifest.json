@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T02:37:37.156Z",
+  "lastUpdated": "2026-12-06T11:33:47.007Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 6,
-    "stepIndex": 105
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 6,
+    "nextVerticalIndex": 0,
+    "stepIndex": 107
   },
   "posts": [
     {
@@ -470,7 +470,7 @@
     {
       "slug": "cctv-textile-trichy-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Textile Processing & Garment Export Mills in Tiruchirappalli (Trichy)",
-      "date": "2026-11-12",
+      "date": "2026-12-06",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "trichy",
