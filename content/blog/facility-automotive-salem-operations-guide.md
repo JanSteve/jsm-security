@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Automotive & Heavy Component Manufacturing in Salem"
 slug: "facility-automotive-salem-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Salem on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-13"
-lastModified: "2026-11-13"
+date: "2026-12-06"
+lastModified: "2026-12-06"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"

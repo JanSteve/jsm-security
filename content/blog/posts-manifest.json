@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T11:33:47.007Z",
+  "lastUpdated": "2026-12-06T20:04:11.115Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 0,
-    "stepIndex": 107
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 2,
+    "stepIndex": 109
   },
   "posts": [
     {
@@ -492,7 +492,7 @@
     {
       "slug": "facility-automotive-salem-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Automotive & Heavy Component Manufacturing in Salem",
-      "date": "2026-11-13",
+      "date": "2026-12-06",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "salem",
