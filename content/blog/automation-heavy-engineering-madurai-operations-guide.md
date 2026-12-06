@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Heavy Engineering & Metal Fabrication Belts in Madurai"
 slug: "automation-heavy-engineering-madurai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Madurai on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-12"
-lastModified: "2026-11-12"
+date: "2026-12-06"
+lastModified: "2026-12-06"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
