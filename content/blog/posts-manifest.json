@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T01:59:56.169Z",
+  "lastUpdated": "2026-12-07T11:22:35.934Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 7,
-    "nextVerticalIndex": 4,
-    "stepIndex": 111
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 1,
+    "nextVerticalIndex": 6,
+    "stepIndex": 113
   },
   "posts": [
     {
@@ -536,7 +536,7 @@
     {
       "slug": "security-heavy-engineering-erode-operations-guide",
       "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Heavy Engineering & Metal Fabrication Belts in Erode",
-      "date": "2026-11-14",
+      "date": "2026-12-07",
       "category": "Commercial Security",
       "cluster": "security",
       "location": "erode",
