@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-06T20:04:11.115Z",
+  "lastUpdated": "2026-12-07T01:59:56.169Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 2,
-    "stepIndex": 109
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 7,
+    "nextVerticalIndex": 4,
+    "stepIndex": 111
   },
   "posts": [
     {
@@ -514,7 +514,7 @@
     {
       "slug": "talent-healthcare-trichy-operations-guide",
       "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Hospitals & Super-Specialty Medical Facilities in Tiruchirappalli (Trichy)",
-      "date": "2026-11-14",
+      "date": "2026-12-07",
       "category": "Talent Acquisition",
       "cluster": "talent",
       "location": "trichy",

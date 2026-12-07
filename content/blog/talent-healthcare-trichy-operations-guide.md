@@ -2,8 +2,8 @@
 title: "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Hospitals & Super-Specialty Medical Facilities in Tiruchirappalli (Trichy)"
 slug: "talent-healthcare-trichy-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Tiruchirappalli (Trichy) on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-14"
-lastModified: "2026-11-14"
+date: "2026-12-07"
+lastModified: "2026-12-07"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
