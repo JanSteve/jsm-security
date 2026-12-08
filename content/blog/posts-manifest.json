@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T11:43:29.103Z",
+  "lastUpdated": "2026-12-08T23:17:54.902Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 2,
-    "nextVerticalIndex": 2,
-    "stepIndex": 117
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 4,
+    "stepIndex": 119
   },
   "posts": [
     {
@@ -602,7 +602,7 @@
     {
       "slug": "facility-healthcare-coimbatore-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Hospitals & Super-Specialty Medical Facilities in Coimbatore",
-      "date": "2026-11-16",
+      "date": "2026-12-08",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "coimbatore",

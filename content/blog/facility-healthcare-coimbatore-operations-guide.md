@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Hospitals & Super-Specialty Medical Facilities in Coimbatore"
 slug: "facility-healthcare-coimbatore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Coimbatore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-16"
-lastModified: "2026-11-16"
+date: "2026-12-08"
+lastModified: "2026-12-08"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
