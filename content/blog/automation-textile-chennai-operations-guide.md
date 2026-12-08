@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Textile Processing & Garment Export Mills in Chennai"
 slug: "automation-textile-chennai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Chennai on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-15"
-lastModified: "2026-11-15"
+date: "2026-12-08"
+lastModified: "2026-12-08"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"

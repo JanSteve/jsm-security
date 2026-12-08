@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-07T11:22:35.934Z",
+  "lastUpdated": "2026-12-08T00:42:52.094Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 3,
-    "nextLocationIndex": 1,
-    "nextVerticalIndex": 6,
-    "stepIndex": 113
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 0,
+    "stepIndex": 115
   },
   "posts": [
     {
@@ -558,7 +558,7 @@
     {
       "slug": "automation-textile-chennai-operations-guide",
       "title": "Smart Digital Automation & WhatsApp CRM Systems for Textile Processing & Garment Export Mills in Chennai",
-      "date": "2026-11-15",
+      "date": "2026-12-08",
       "category": "Digital Systems",
       "cluster": "automation",
       "location": "chennai",
