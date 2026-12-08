@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-08T00:42:52.094Z",
+  "lastUpdated": "2026-12-08T11:43:29.103Z",
   "totalPosts": 91,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 8,
-    "nextVerticalIndex": 0,
-    "stepIndex": 115
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 2,
+    "nextVerticalIndex": 2,
+    "stepIndex": 117
   },
   "posts": [
     {
@@ -580,7 +580,7 @@
     {
       "slug": "cctv-automotive-mumbai-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Automotive & Heavy Component Manufacturing in Mumbai & Pune",
-      "date": "2026-11-15",
+      "date": "2026-12-08",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "mumbai",
