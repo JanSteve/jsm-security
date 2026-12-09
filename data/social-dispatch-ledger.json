@@ -8,7 +8,7 @@
     "description": "Strict daily rate-limit ledger preventing spam and accidental duplicate publishing across Meta platforms (Instagram & Facebook)."
   },
   "current_lock": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "status": "READY",
     "posts_count": 0,
     "posts_allowed_remaining": 2,
