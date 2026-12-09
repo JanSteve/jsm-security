@@ -2,8 +2,8 @@
 title: "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Heavy Engineering & Metal Fabrication Belts in Mumbai & Pune"
 slug: "talent-heavy-engineering-mumbai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Mumbai & Pune on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-16"
-lastModified: "2026-11-16"
+date: "2026-12-09"
+lastModified: "2026-12-09"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
