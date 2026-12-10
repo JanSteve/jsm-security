@@ -108,7 +108,7 @@ export function Header() {
               href="/#contact"
               className="hidden sm:inline-flex items-center justify-center h-[44px] min-h-[44px] px-5 sm:px-6 rounded-full bg-[#0E1116] text-[#FFFFFF] hover:bg-[#C8553D] text-xs sm:text-sm font-sans font-medium tracking-tight shadow-xs hover:shadow-md transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C8553D] focus-visible:ring-offset-2"
             >
-              <span>Hire Talent</span>
+              <span>Contact</span>
             </Link>
 
             {/* Mobile Hamburger Trigger & Full-Width Overlay (< 1024px) */}

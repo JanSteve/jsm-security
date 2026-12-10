@@ -29,33 +29,33 @@ const SUPPORTING_SERVICES: SupportingService[] = [
   {
     id: "executive-search",
     title: "Executive Search & Board Advisory",
-    tag: "CXO Level",
-    summary: "Confidential partner-led search for CXOs, Managing Directors, and Board Advisors.",
-    roles: "MDs, COOs, CFOs, Board Members",
+    tag: "C-Suite & Directors",
+    summary: "Confidential partner-led search for CEOs, COOs, Plant Heads, and senior institutional leaders.",
+    roles: "CEO, COO, Plant Head, Head of Operations",
     icon: Award,
   },
   {
-    id: "bulk-technical",
-    title: "Specialized Technical Squads",
-    tag: "Engineering",
-    summary: "Synchronized hiring drives for specialized engineering teams and plant floor leads.",
-    roles: "Plant Leads, QA Heads, Precision Engineers",
+    id: "defence-veterans",
+    title: "Retired Defence Officer Placement",
+    tag: "25+ Years Service",
+    summary: "Placing retired Indian Army, Navy, and Air Force officers into formal corporate, campus, and industrial roles.",
+    roles: "Chief Security Officer, Head of Security, Head of Admin",
     icon: Cpu,
   },
   {
-    id: "campus-lateral",
-    title: "Campus & Lateral Fast-Track",
-    tag: "Accelerated Sourcing",
-    summary: "Curated pipelines connecting tier-1/2 institutions and lateral specialists (2–5 yrs).",
-    roles: "Management Trainees, Lateral Leads",
+    id: "operations-facilities",
+    title: "Admin, Facilities, Logistics & Training",
+    tag: "Formal Sectors",
+    summary: "Leadership mediation for schools, colleges, hospitals, hotels, chemical industries, aviation, real estate & PSUs.",
+    roles: "Head of Facilities, Head of Logistics, Head of Training",
     icon: GraduationCap,
   },
   {
     id: "hr-advisory",
-    title: "Compensation & Retention Advisory",
+    title: "Compensation & Transition Advisory",
     tag: "Consultative",
-    summary: "Market compensation benchmarks, incentive design, and executive retention frameworks.",
-    roles: "Benchmarking, Retention, Org Design",
+    summary: "Role calibration, compensation benchmarking, and structured interview coordination through JSM.",
+    roles: "CTC Structuring, Mandate Calibration, Retention",
     icon: TrendingUp,
   },
 ];
@@ -68,7 +68,7 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="py-16 sm:py-24 bg-[#F6F3EE] text-[#0E1116] border-b border-[#0E1116]/10 overflow-hidden w-full max-w-full relative"
+      className="scroll-mt-24 py-16 sm:py-24 bg-[#F6F3EE] text-[#0E1116] border-b border-[#0E1116]/10 overflow-hidden w-full max-w-full relative"
       aria-labelledby="services-heading"
     >
       {/* Background Dot Matrix */}
@@ -96,7 +96,7 @@ export function ServicesSection() {
             Core talent mediation &amp; supporting practices
           </h2>
           <p className="text-base font-sans text-[#525866] leading-relaxed max-w-xl mx-auto text-pretty">
-            Talent acquisition is our primary focus. We support our enterprise clients with specialized advisory and scaled sourcing across 6 states.
+            Senior talent acquisition across Pan-India (South, North, West &amp; East zones) for corporate leaders and retired Indian Defence Services officers.
           </p>
         </div>
 
@@ -115,14 +115,14 @@ export function ServicesSection() {
                   Core Practice
                 </span>
                 <span className="text-xs font-medium text-[#C8553D]">
-                  Zero Upfront • Success Fee [CONFIRM: fee %]
+                  ₹0 Upfront • 8% to 8.33% of First-Year CTC
                 </span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-heading font-medium text-[#0E1116] mb-2">
-                Senior Talent Acquisition (₹12 LPA – ₹1 Cr)
+                Senior Talent Acquisition (₹15 LPA – ₹1 Cr)
               </h3>
               <p className="text-sm font-sans text-[#525866] leading-relaxed">
-                Direct headhunting and placement of pre-screened functional heads, operations leads, and technical directors across Tamil Nadu, Karnataka, Maharashtra, Delhi, Madhya Pradesh, and Gujarat.
+                Direct headhunting and placement of Plant Heads, Heads of Operations, Administration, Facilities, Logistics, Training, CSOs, COOs, and CEOs across schools, colleges, hospitals, hotels, manufacturing industries, factories, chemical industries, aviation, real estate, and PSUs.
               </p>
             </div>
 

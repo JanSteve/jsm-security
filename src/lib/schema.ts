@@ -64,7 +64,9 @@ export function getUnifiedKnowledgeGraph() {
           "Smart NFC Google Review Reputation Gatekeepers",
           "Executive Talent Acquisition",
           "Leadership Recruitment & Search Mediation",
-          "Contingency Headhunting 8.33% Fee Model",
+          "Contingency Headhunting 8% to 8.33% Fee Model",
+          "Retired Indian Defence Services Officer Placement",
+          "Pan-India Executive Search",
           "Plant Head & Operations General Manager Recruitment",
           "Senior Engineering & Quality Leadership Placement"
         ],
@@ -78,16 +80,8 @@ export function getUnifiedKnowledgeGraph() {
         "employee": [
           {
             "@type": "Person",
-            "name": "Major AR Devadoss (Army-Veteran)",
-            "jobTitle": "Head of Operations & Audit",
-            "image": `${domain}/images/leadership/major-ar-devadoss.jpg`,
-            "worksFor": { "@id": orgId }
-          },
-          {
-            "@type": "Person",
-            "name": "R Jan Steve Daniel",
-            "jobTitle": "Chief Technical Officer",
-            "image": `${domain}/images/leadership/r-jan-steve-daniel.jpg`,
+            "name": "Major A. Richard Devadoss (Retd.)",
+            "jobTitle": "Senior Consultant",
             "worksFor": { "@id": orgId }
           }
         ],
@@ -110,12 +104,12 @@ export function getUnifiedKnowledgeGraph() {
           {
             "@type": "ContactPoint",
             "telephone": brandData.contact.phone,
-            "contactType": "emergency",
+            "contactType": "customer service",
             "hoursAvailable": {
               "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-              "opens": "00:00",
-              "closes": "23:59"
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+              "opens": "09:00",
+              "closes": "19:00"
             }
           }
         ],
@@ -150,7 +144,6 @@ export function getUnifiedKnowledgeGraph() {
         "image": `${domain}/images/real_jsm_airport_terminal_platoon.jpg`,
         "telephone": brandData.contact.phone,
         "email": brandData.contact.email,
-        "priceRange": "₹₹",
         "currenciesAccepted": "INR",
         "paymentAccepted": "Cash, Credit Card, Bank Transfer, UPI, Cheque",
         "address": {
@@ -166,19 +159,25 @@ export function getUnifiedKnowledgeGraph() {
           "latitude": 10.7905,
           "longitude": 78.7047
         },
-        "areaServed": activeCities.map((city) => ({
-          "@type": "City",
-          "name": city.name,
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Tamil Nadu"
-          }
-        })),
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "India"
+          },
+          ...activeCities.map((city) => ({
+            "@type": "City",
+            "name": city.name,
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Tamil Nadu"
+            }
+          }))
+        ],
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-          "opens": "00:00",
-          "closes": "23:59"
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "19:00"
         }
       },
 
@@ -585,7 +584,6 @@ export function locationLocalBusinessSchema(location: LocationData) {
         "url": locationUrl,
         "telephone": brandData.contact.phone,
         "email": brandData.contact.email,
-        "priceRange": "₹₹",
         "currenciesAccepted": "INR",
         "paymentAccepted": "Cash, Credit Card, Bank Transfer, UPI, Cheque",
         "address": {

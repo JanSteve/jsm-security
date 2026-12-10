@@ -14,7 +14,7 @@ export function ContactBand() {
   return (
     <section
       id="contact-band"
-      className="py-14 sm:py-20 bg-[#1F4E5F] text-white overflow-hidden w-full max-w-full relative"
+      className="scroll-mt-24 py-14 sm:py-20 bg-[#1F4E5F] text-white overflow-hidden w-full max-w-full relative"
       aria-labelledby="contact-band-heading"
     >
       {/* Subtle radial warmth glow */}
@@ -36,7 +36,7 @@ export function ContactBand() {
               Ready to hire or explore confidential senior roles?
             </h2>
             <p className="text-sm sm:text-base font-sans text-white/85 max-w-xl leading-relaxed">
-              We connect hiring leaders and executive candidates with discretion across Tamil Nadu, Karnataka, Maharashtra, Delhi, Madhya Pradesh, and Gujarat.
+              We connect hiring leaders, senior executives, and retired Indian Defence officers (25+ years of service) across Pan-India — South, North, West, and East zones.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-3">
@@ -96,8 +96,8 @@ export function ContactBand() {
                     <Mail className="w-4 h-4 text-[#C8553D]" aria-hidden="true" />
                   </div>
                   <div>
-                    <span className="text-white/70 block text-[11px]">Enquiry Email</span>
-                    <a href="mailto:contact@jsmintegratedservices.com" className="font-semibold text-white hover:underline">
+                    <span className="text-white/70 block text-[11px]">Enquiry &amp; Candidate Email</span>
+                    <a href="mailto:contact@jsmintegratedservices.com" className="font-semibold text-white hover:underline break-all">
                       contact@jsmintegratedservices.com
                     </a>
                   </div>
@@ -105,13 +105,12 @@ export function ContactBand() {
 
                 <div className="flex items-start gap-3">
                   <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
-                    <Mail className="w-4 h-4 text-[#C8553D]" aria-hidden="true" />
+                    <ShieldCheck className="w-4 h-4 text-[#C8553D]" aria-hidden="true" />
                   </div>
                   <div>
-                    <span className="text-white/70 block text-[11px]">Executive Candidate CVs</span>
-                    <a href="mailto:careers@jsmintegratedservices.com" className="font-semibold text-white hover:underline">
-                      careers@jsmintegratedservices.com
-                    </a>
+                    <span className="text-white/70 block text-[11px]">Leadership &amp; Advisory</span>
+                    <span className="text-white font-semibold block">Sweety J — Proprietor &amp; Managing Director</span>
+                    <span className="text-white/90 block">Major A. Richard Devadoss (Retd.) — Senior Consultant</span>
                   </div>
                 </div>
 

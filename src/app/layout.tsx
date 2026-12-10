@@ -3,7 +3,6 @@ import "./globals.css";
 import { Providers } from "@/components/providers";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { FloatingExecutiveDesk } from "@/components/ui/floating-executive-desk";
 import { brandData } from "@/data/brand";
 import { getUnifiedKnowledgeGraph } from "@/lib/schema";
 import { cn } from "@/lib/utils";
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
     template: `%s | JSM Integrated Services`,
     default: `JSM Integrated Services | Executive Recruitment & Leadership Talent Acquisition`,
   },
-  description: `Executive recruitment and senior contingency talent acquisition across Tamil Nadu, Karnataka, Maharashtra, Delhi, Madhya Pradesh, and Gujarat. ₹12 LPA to ₹1 Cr leadership roles on a 100% success-based fee model.`,
+  description: `Executive recruitment and senior contingency talent acquisition across Pan-India (South, North, West, and East zones). ₹15 LPA to ₹1 Cr leadership roles on a 100% success-based fee model.`,
   keywords: [
     "JSM Integrated Services",
     "Executive Recruitment India",
@@ -52,7 +51,7 @@ export const metadata: Metadata = {
   publisher: brandData.name,
   openGraph: {
     title: `JSM Integrated Services | Executive Recruitment & Senior Talent Acquisition`,
-    description: `Connecting employers hiring ₹12 LPA to ₹1 Cr roles with verified senior talent across 6 states on a 100% success-based fee model.`,
+    description: `Connecting employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India on an 8% to 8.33% success fee model.`,
     url: brandData.domain,
     siteName: brandData.name,
     locale: "en_IN",
@@ -69,7 +68,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `JSM Integrated Services | Executive Recruitment & Senior Talent Acquisition`,
-    description: `Connecting employers hiring ₹12 LPA to ₹1 Cr roles with verified senior talent across 6 states on a 100% success-based fee model.`,
+    description: `Connecting employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India on an 8% to 8.33% success fee model.`,
     site: "@jsmintegrated",
     creator: "@jsmintegrated",
     images: [`${brandData.domain}/images/jsm_logo_black.png`],
@@ -154,7 +153,6 @@ export default function RootLayout({
             <Header />
             <main className="flex-1 w-full max-w-full overflow-x-hidden">{children}</main>
             <Footer />
-            <FloatingExecutiveDesk />
           </div>
         </Providers>
       </body>

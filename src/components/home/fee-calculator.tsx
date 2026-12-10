@@ -21,15 +21,19 @@ export function calculateContingencyFee(ctc: number, feePercentage = 8.33) {
   if (typeof ctc !== "number" || isNaN(ctc)) {
     throw new Error("CTC must be a valid number");
   }
-  const minCtc = 1200000;  // ₹12 LPA
+  const minCtc = 1500000;  // ₹15 LPA
   const maxCtc = 10000000; // ₹1 Cr
   const clampedCtc = Math.min(Math.max(ctc, minCtc), maxCtc);
+  const minFee = Math.round(clampedCtc * (8.0 / 100));
+  const maxFee = Math.round(clampedCtc * (8.33 / 100));
   const fee = Math.round(clampedCtc * (feePercentage / 100));
   const upfrontCost = 0; // 100% contingency model invariant
 
   return {
     ctc: clampedCtc,
     feePercentage,
+    minFee,
+    maxFee,
     fee,
     upfrontCost,
     isContingencyOnly: upfrontCost === 0,
@@ -117,9 +121,9 @@ export function FeeCalculator() {
       return;
     }
 
-    if (parsed < 1200000) {
-      setInputError("Executive hiring begins at ₹12 LPA. Clamped to minimum ₹12 LPA.");
-      setCtc(1200000);
+    if (parsed < 1500000) {
+      setInputError("Executive hiring begins at ₹15 LPA. Clamped to minimum ₹15 LPA.");
+      setCtc(1500000);
     } else if (parsed > 10000000) {
       setInputError("Standard calculator caps at ₹1 Cr. Clamped to maximum ₹1 Cr.");
       setCtc(10000000);
@@ -132,9 +136,9 @@ export function FeeCalculator() {
   // On blur, normalize display to clamped value
   const handleInputBlur = () => {
     const parsed = Number(rawInputValue);
-    if (isNaN(parsed) || parsed < 1200000) {
-      setCtc(1200000);
-      setRawInputValue("1200000");
+    if (isNaN(parsed) || parsed < 1500000) {
+      setCtc(1500000);
+      setRawInputValue("1500000");
       setInputError(null);
     } else if (parsed > 10000000) {
       setCtc(10000000);
@@ -157,7 +161,7 @@ export function FeeCalculator() {
 
   return (
     <div 
-      className="bg-white border border-[#0E1116]/10 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-[0_10px_30px_-8px_rgba(14,17,22,0.07)] w-full max-w-full overflow-hidden relative"
+      className="scroll-mt-24 bg-white border border-[#0E1116]/10 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-[0_10px_30px_-8px_rgba(14,17,22,0.07)] w-full max-w-full overflow-hidden relative"
       id="fee-calculator"
     >
       {/* Invariant Banner (Upfront Retainer: ₹0) */}
@@ -207,7 +211,7 @@ export function FeeCalculator() {
                 <span>Candidate Annual Fixed CTC</span>
               </label>
               <span className="text-xs font-mono text-[#525866]">
-                Range: ₹12 LPA to ₹1 Cr
+                Range: ₹15 LPA to ₹1 Cr
               </span>
             </div>
 
@@ -225,8 +229,8 @@ export function FeeCalculator() {
                 <span className="inline-block text-xs font-sans font-semibold px-2.5 py-1 rounded-full bg-[#0E1116] text-white tabular-nums shadow-2xs">
                   {formatLakhCr(calculation.ctc)}
                 </span>
-                <span className="block text-[11px] font-mono text-[#9B331F] mt-1">
-                  [CONFIRM: role band]
+                <span className="block text-[11px] font-mono text-[#525866] mt-1">
+                  First-Year Fixed CTC
                 </span>
               </div>
             </div>
@@ -236,20 +240,20 @@ export function FeeCalculator() {
               <input
                 id={sliderId}
                 type="range"
-                min={1200000}
+                min={1500000}
                 max={10000000}
                 step={100000}
                 value={calculation.ctc}
                 onChange={handleSliderChange}
                 className="w-full h-2.5 bg-[#EBE6DF] rounded-lg appearance-none cursor-pointer accent-[#C8553D] focus:outline-none focus:ring-2 focus:ring-[#C8553D] focus:ring-offset-2"
                 aria-label="Target Role Annual CTC Slider"
-                aria-valuemin={1200000}
+                aria-valuemin={1500000}
                 aria-valuemax={10000000}
                 aria-valuenow={calculation.ctc}
                 aria-valuetext={`${formatLakhCr(calculation.ctc)} annual CTC`}
               />
               <div className="flex justify-between text-[11px] font-mono text-[#525866]">
-                <span>Min: ₹12 LPA</span>
+                <span>Min: ₹15 LPA</span>
                 <span>₹50 LPA</span>
                 <span>Max: ₹1 Cr</span>
               </div>
@@ -315,7 +319,7 @@ export function FeeCalculator() {
               <input
                 id={inputId}
                 type="number"
-                min={1200000}
+                min={1500000}
                 max={10000000}
                 step={50000}
                 value={rawInputValue}
@@ -349,26 +353,26 @@ export function FeeCalculator() {
               <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#1F4E5F]">
                 Commercial Summary
               </span>
-              <span className="text-xs font-mono text-[#9B331F] font-medium bg-[#9B331F]/10 px-2 py-0.5 rounded">
-                [CONFIRM: fee %]
+              <span className="text-xs font-mono text-[#1F4E5F] font-medium bg-[#1F4E5F]/10 px-2 py-0.5 rounded">
+                Company Paid Only
               </span>
             </div>
 
-            {/* Key Number: Placement Fee */}
+            {/* Key Number: Placement Fee Range */}
             <div className="mb-5">
               <span className="text-xs font-sans text-[#525866] block mb-1">
-                Contingency Placement Fee ({calculation.feePercentage}%)
+                Contingency Placement Fee (8% to 8.33% of first-year CTC)
               </span>
-              <div className="flex items-baseline gap-2">
-                <span className="text-3xl sm:text-4xl font-sans font-bold text-[#C8553D] tabular-nums tracking-tight">
-                  {formatINR(calculation.fee)}
+              <div className="flex flex-wrap items-baseline gap-2">
+                <span className="text-2xl sm:text-3xl font-sans font-bold text-[#C8553D] tabular-nums tracking-tight">
+                  {formatINR(calculation.minFee)}–{formatINR(calculation.maxFee)}
                 </span>
                 <span className="text-xs font-mono text-[#525866]">
                   + GST
                 </span>
               </div>
               <p className="text-xs text-[#525866] font-sans mt-1">
-                Equivalent to 1 month gross fixed CTC, invoiced strictly upon candidate joining.
+                Invoiced on Day 1 of candidate onboarding, with 15 days to pay (Net 15). Candidates never pay.
               </p>
             </div>
 
@@ -405,13 +409,13 @@ export function FeeCalculator() {
               <li className="flex items-start justify-between gap-2">
                 <span className="text-[#525866]">Payment Credit Terms:</span>
                 <span className="font-semibold font-mono">
-                  Net 15 Days [CONFIRM: fee %]
+                  Net 15 Days
                 </span>
               </li>
               <li className="flex items-start justify-between gap-2">
                 <span className="text-[#525866]">Replacement Assurance:</span>
                 <span className="font-semibold text-[#1F4E5F]">
-                  90-Day Free Replacement [CONFIRM: fee %]
+                  90-Day Free Replacement
                 </span>
               </li>
             </ul>

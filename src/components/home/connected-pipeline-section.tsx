@@ -16,7 +16,6 @@ import {
 import { MagneticWrapper } from "@/components/motion/magnetic-cursor";
 import { DotPattern } from "@/components/ui/dot-pattern";
 import { BorderBeam } from "@/components/ui/border-beam";
-import { NumberTicker } from "@/components/ui/number-ticker";
 import { CardSpotlight } from "@/components/ui/card-spotlight";
 import { AnimatedBeam } from "@/components/ui/animated-beam";
 
@@ -45,7 +44,7 @@ export function ConnectedPipelineSection() {
   return (
     <section 
       id="pipeline"
-      className="py-16 sm:py-24 bg-white border-b border-[#0E1116]/10 overflow-hidden w-full max-w-full relative"
+      className="scroll-mt-24 py-16 sm:py-24 bg-white border-b border-[#0E1116]/10 overflow-hidden w-full max-w-full relative"
       aria-labelledby="pipeline-heading"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
@@ -240,7 +239,7 @@ export function ConnectedPipelineSection() {
                   )}
                 </div>
                 <p className="text-xs text-[#525866] leading-relaxed">
-                  Role scope, compensation band (₹12L–₹1Cr), and production OEE targets calibrated in 15 minutes.
+                  Role scope, compensation band (₹15L–₹1Cr), and operational targets calibrated with our desk.
                 </p>
               </CardSpotlight>
             </div>
@@ -279,7 +278,7 @@ export function ConnectedPipelineSection() {
                   )}
                 </div>
                 <p className="text-xs text-[#525866] leading-relaxed">
-                  Proprietary talent pool spanning Tier-1 Auto, EV, Precision Engineering, EMS, and Logistics.
+                  Senior leaders and retired Army, Navy &amp; Air Force officers across schools, hospitals, hotels, factories, logistics, aviation, real estate &amp; PSUs.
                 </p>
               </CardSpotlight>
             </div>
@@ -484,18 +483,18 @@ export function ConnectedPipelineSection() {
                   </span>
                 </div>
                 <p className="text-xs text-[#525866] leading-relaxed">
-                  Placement fee (8.33%) settled only 30 days post-joining, protected by a 90-day free replacement warranty.
+                  Placement fee (8% to 8.33% of first-year CTC) invoiced on Day 1 of candidate onboarding (Net 15), protected by a 90-day free replacement guarantee.
                 </p>
               </CardSpotlight>
             </div>
           </div>
         </div>
 
-        {/* 4 Metric Callout Pills with MagicUI NumberTicker */}
+        {/* 4 Metric Callout Pills — Final Values Displayed Immediately */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 p-4 sm:p-6 bg-[#F6F3EE] border border-[#0E1116]/10 rounded-2xl mb-10 text-center relative z-10">
           <div>
-            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116]">
-              <NumberTicker value={0} prefix="₹" />
+            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116] tabular-nums">
+              ₹0
             </span>
             <span className="text-xs text-[#525866] font-medium">
               Advance Retainer
@@ -503,8 +502,8 @@ export function ConnectedPipelineSection() {
           </div>
 
           <div>
-            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116]">
-              <NumberTicker value={7} suffix=" Days" delay={0.2} />
+            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116] tabular-nums">
+              7 Days
             </span>
             <span className="text-xs text-[#525866] font-medium">
               Finalist Turnaround
@@ -512,8 +511,8 @@ export function ConnectedPipelineSection() {
           </div>
 
           <div>
-            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116]">
-              <NumberTicker value={8.33} decimalPlaces={2} suffix="%" delay={0.4} />
+            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116] tabular-nums">
+              8–8.33%
             </span>
             <span className="text-xs text-[#525866] font-medium">
               Contingency Fee
@@ -521,8 +520,8 @@ export function ConnectedPipelineSection() {
           </div>
 
           <div>
-            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116]">
-              <NumberTicker value={90} suffix=" Days" delay={0.6} />
+            <span className="block text-2xl sm:text-3xl font-heading font-bold text-[#0E1116] tabular-nums">
+              90 Days
             </span>
             <span className="text-xs text-[#525866] font-medium">
               Replacement Warranty

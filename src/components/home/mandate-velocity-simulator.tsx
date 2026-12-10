@@ -42,7 +42,7 @@ export function MandateVelocitySimulator() {
   return (
     <section 
       id="velocity-simulator"
-      className="py-16 sm:py-24 bg-[#F6F3EE] border-b border-[#0E1116]/10 relative overflow-hidden w-full max-w-full"
+      className="scroll-mt-24 py-16 sm:py-24 bg-[#F6F3EE] border-b border-[#0E1116]/10 relative overflow-hidden w-full max-w-full"
       aria-labelledby="velocity-heading"
     >
       <DotPattern
@@ -86,13 +86,13 @@ export function MandateVelocitySimulator() {
                     1. Vacant Leadership CTC
                   </label>
                   <span className="text-lg sm:text-xl font-heading font-medium text-[#1F4E5F] tabular-nums">
-                    ₹{ctcLakhs} Lakhs <span className="text-xs text-[#525866]">[CONFIRM: role band]</span>
+                    ₹{ctcLakhs} Lakhs <span className="text-xs text-[#525866]">per annum</span>
                   </span>
                 </div>
                 <input
                   id="ctc-slider"
                   type="range"
-                  min={12}
+                  min={15}
                   max={100}
                   step={1}
                   value={ctcLakhs}
@@ -100,7 +100,7 @@ export function MandateVelocitySimulator() {
                   className="w-full h-2 bg-[#F6F3EE] rounded-lg appearance-none cursor-pointer accent-[#1F4E5F]"
                 />
                 <div className="flex justify-between text-[11px] font-mono text-[#525866] mt-1.5">
-                  <span>₹12L (Senior Manager)</span>
+                  <span>₹15L (Senior Leader)</span>
                   <span>₹50L (Director)</span>
                   <span>₹1 Cr (CXO / MD)</span>
                 </div>
@@ -233,7 +233,7 @@ export function MandateVelocitySimulator() {
                 </div>
                 <div className="flex items-center gap-2 text-white">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span><strong>90-Day Placement Shield:</strong> Backed by formal replacement policy [CONFIRM: fee %]</span>
+                  <span><strong>90-Day Replacement Guarantee:</strong> Free replacement if a candidate exits within 90 days</span>
                 </div>
               </div>
             </div>

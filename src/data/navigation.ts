@@ -6,23 +6,27 @@ export interface NavItem {
 
 export const navigationData: NavItem[] = [
   {
-    title: "Services",
-    href: "/#services",
+    title: "Who We Help",
+    href: "/#who-we-help",
   },
   {
     title: "How It Works",
     href: "/#how-it-works",
   },
   {
-    title: "Role Bands",
-    href: "/#role-bands",
-  },
-  {
-    title: "Fee Model",
+    title: "Fee",
     href: "/#fee-model",
   },
   {
-    title: "Contact",
-    href: "/#contact",
+    title: "Why JSM",
+    href: "/#why-jsm",
+  },
+  {
+    title: "People",
+    href: "/#people",
+  },
+  {
+    title: "FAQ",
+    href: "/#faq",
   },
 ];

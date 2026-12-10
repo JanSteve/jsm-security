@@ -100,9 +100,9 @@ export function FloatingExecutiveDesk() {
                 <ArrowUpRight className="w-4 h-4 text-[#525866] group-hover:text-[#0E1116] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </a>
 
-              {/* Outlook Email */}
+              {/* Official Email */}
               <a
-                href="mailto:jsmintegratedservices@outlook.com?subject=Confidential%20Executive%20Enquiry%20%E2%80%94%20JSM"
+                href="mailto:contact@jsmintegratedservices.com?subject=Confidential%20Executive%20Enquiry%20%E2%80%94%20JSM"
                 className="flex items-center justify-between p-2.5 rounded-xl bg-[#F6F3EE] hover:bg-[#EAE5DC] border border-[#0E1116]/8 text-[#0E1116] transition-colors group min-h-[44px]"
               >
                 <div className="flex items-center gap-2.5">
@@ -111,7 +111,7 @@ export function FloatingExecutiveDesk() {
                   </div>
                   <div className="text-left">
                     <span className="text-xs font-semibold block leading-tight">Email Executive Desk</span>
-                    <span className="text-[10px] text-[#525866]">jsmintegratedservices@outlook.com</span>
+                    <span className="text-[10px] text-[#525866]">contact@jsmintegratedservices.com</span>
                   </div>
                 </div>
                 <ArrowUpRight className="w-4 h-4 text-[#525866] group-hover:text-[#0E1116] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

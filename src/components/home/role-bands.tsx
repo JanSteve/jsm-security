@@ -14,7 +14,6 @@ interface RoleBand {
   id: string;
   name: string;
   compensationDisplay: string;
-  confirmTag: string;
   experienceHorizon: string;
   summary: string;
   typicalRoles: string[];
@@ -24,46 +23,43 @@ interface RoleBand {
 const roleBandsData: RoleBand[] = [
   {
     id: "mid-senior",
-    name: "Mid-Senior Leadership",
-    compensationDisplay: "₹12 LPA – ₹25 LPA",
-    confirmTag: "[CONFIRM: role band]",
-    experienceHorizon: "5–9 Years Experience",
-    summary: "Operational heads driving plant performance, engineering systems, and regional commercial operations.",
+    name: "Senior & Departmental Heads",
+    compensationDisplay: "₹15 LPA – ₹25 LPA",
+    experienceHorizon: "10+ Years / Defence Veterans",
+    summary: "Senior leaders and retired Army, Navy & Air Force officers driving operations, administration, facilities, security, and training.",
     typicalRoles: [
+      "Head of Administration & Facilities",
+      "Head of Security & Chief Security Officer",
+      "Head of Training & Logistics",
       "Plant & Operations Managers",
-      "Technical Architects",
-      "Senior Finance Controllers",
-      "Regional Sales Heads",
     ],
-    turnaroundAvg: "Average Shortlist: 7 Days",
+    turnaroundAvg: "3 Blind Dossiers: 7 Days",
   },
   {
     id: "functional-heads",
     name: "Functional Heads & Directors",
     compensationDisplay: "₹25 LPA – ₹50 LPA",
-    confirmTag: "[CONFIRM: role band]",
-    experienceHorizon: "10–16 Years Experience",
-    summary: "Department leaders managing P&L portfolios, large enterprise engineering units, and multi-state facilities.",
+    experienceHorizon: "15+ Years / Defence Veterans (25+ Yrs)",
+    summary: "Departmental leaders and retired Defence officers (25+ years of service) managing multi-site operations across formal sectors.",
     typicalRoles: [
-      "Vice President Operations",
-      "Head of Engineering / CTO",
-      "General Counsel / Legal Head",
-      "Chief Human Resources Officer",
+      "Plant Head & Head of Operations",
+      "Chief Security Officer (CSO)",
+      "Head of Logistics & Supply Chain",
+      "Head of Administration & Governance",
     ],
-    turnaroundAvg: "Average Shortlist: 7 Days",
+    turnaroundAvg: "3 Blind Dossiers: 7 Days",
   },
   {
     id: "c-suite",
     name: "Executive & C-Suite",
     compensationDisplay: "₹50 LPA – ₹1 Cr",
-    confirmTag: "[CONFIRM: role band]",
-    experienceHorizon: "15+ Years P&L Leadership",
-    summary: "Enterprise decision-makers steering board governance, capital deployment, and national market growth.",
+    experienceHorizon: "20+ Years Executive Leadership",
+    summary: "Enterprise decision-makers steering governance, operations, and Pan-India growth across South, North, West, and East zones.",
     typicalRoles: [
-      "Chief Executive Officers",
-      "Chief Operating Officers",
-      "Managing Directors",
-      "Board & Advisory Directors",
+      "Chief Executive Officer (CEO)",
+      "Chief Operating Officer (COO)",
+      "Managing Director & Executive Director",
+      "Board & Institutional Advisors",
     ],
     turnaroundAvg: "Confidential Partner Search",
   },
@@ -77,7 +73,7 @@ export function RoleBandsSection() {
   return (
     <section
       id="roles"
-      className="py-16 sm:py-24 bg-[#F6F3EE] border-b border-[#0E1116]/10 relative overflow-hidden"
+      className="scroll-mt-24 py-16 sm:py-24 bg-[#F6F3EE] border-b border-[#0E1116]/10 relative overflow-hidden"
       aria-labelledby="role-bands-heading"
     >
       {/* Background Dot Matrix */}
@@ -102,10 +98,10 @@ export function RoleBandsSection() {
             id="role-bands-heading"
             className="font-heading font-medium text-[#0E1116] text-[clamp(1.75rem,3vw+0.75rem,2.75rem)] leading-[1.12] tracking-[-0.025em] mb-4 text-balance"
           >
-            Specialized in ₹12 LPA to ₹1 Cr executive mandates
+            Specialized in ₹15 LPA to ₹1 Cr executive mandates
           </h2>
           <p className="font-sans text-base text-[#525866] leading-relaxed max-w-xl mx-auto text-pretty">
-            We operate exclusively in senior and board-level talent mediation across 6 focus states. No junior or volume staffing distractions.
+            We operate exclusively in senior leadership and retired Defence officer mediation across Pan-India (South, North, West &amp; East zones).
           </p>
         </div>
 

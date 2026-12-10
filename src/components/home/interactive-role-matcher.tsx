@@ -26,7 +26,7 @@ import { cn } from "@/lib/utils";
 
 type DomainId = "manufacturing" | "tech" | "supplychain" | "executive";
 type StateId = "all" | "TN" | "KA" | "MH" | "DL" | "GJ" | "MP";
-type BandId = "all" | "12-25" | "25-50" | "50-100";
+type BandId = "all" | "15-25" | "25-50" | "50-100";
 
 interface DossierSample {
   id: string;
@@ -53,12 +53,12 @@ const DOSSIER_SAMPLES: DossierSample[] = [
     state: "TN",
     stateName: "Tamil Nadu (Sriperumbudur)",
     band: "50-100",
-    bandLabel: "₹50 LPA - ₹75 LPA [CONFIRM: role band]",
+    bandLabel: "₹50 LPA - ₹75 LPA",
     yearsExp: "22 Years",
-    currentScope: "Overseeing 3 Tier-1 automotive press and assembly units, 1,400+ workforce",
-    verifiedImpact: "Reduced OEE downtime by 28% and improved yield by 14% over 2 fiscal years",
-    competencies: ["Automotive TS-16949", "Lean Kaizen Six Sigma", "P&L Ownership ₹450 Cr", "Union Collective Bargaining"],
-    daysToScreen: "4.5 Days",
+    currentScope: "Overseeing manufacturing units, factories, and operational teams across South & West India",
+    verifiedImpact: "Pre-vetted leadership dossier with operational and compliance track record",
+    competencies: ["Plant Operations", "Lean Manufacturing", "P&L Governance", "Cross-Functional Leadership"],
+    daysToScreen: "7 Days",
   },
   {
     id: "mfg-2",
@@ -68,95 +68,95 @@ const DOSSIER_SAMPLES: DossierSample[] = [
     state: "MH",
     stateName: "Maharashtra (Pune / Chakan)",
     band: "25-50",
-    bandLabel: "₹35 LPA - ₹48 LPA [CONFIRM: role band]",
+    bandLabel: "₹35 LPA - ₹48 LPA",
     yearsExp: "16 Years",
-    currentScope: "Managing high-precision CNC machining plant supplying global aerospace and hydraulics",
-    verifiedImpact: "Executed ₹60 Cr Greenfield plant commission 3 weeks ahead of scheduled SOP",
-    competencies: ["AS9100 Aerospace", "Greenfield SOP", "CNC Multi-Axis", "Supplier Quality Assurance"],
-    daysToScreen: "5.0 Days",
+    currentScope: "Managing chemical industries, factories, and industrial plant facilities",
+    verifiedImpact: "Delivered greenfield commissioning, safety compliance, and operational stability",
+    competencies: ["Plant Management", "Safety & Compliance", "Industrial Engineering", "Quality Assurance"],
+    daysToScreen: "7 Days",
   },
   {
     id: "tech-1",
-    code: "JSM-ENG-KA-912",
-    title: "Chief Technology Officer / VP Engineering",
+    code: "JSM-ADM-KA-912",
+    title: "Chief Security Officer / Head of Administration",
     domain: "tech",
     state: "KA",
-    stateName: "Karnataka (Bengaluru)",
+    stateName: "Karnataka (South Zone)",
     band: "50-100",
-    bandLabel: "₹65 LPA - ₹95 LPA [CONFIRM: role band]",
-    yearsExp: "18 Years",
-    currentScope: "Leading 110-engineer platform team across distributed industrial IoT and cloud telematics",
-    verifiedImpact: "Architected real-time telemetry processing 200M daily sensor events with 99.99% uptime",
-    competencies: ["Enterprise Cloud Arch", "IoT Edge Telemetry", "SOC-2 Type II", "Team Scaling 30 -> 110"],
-    daysToScreen: "4.0 Days",
+    bandLabel: "₹50 LPA - ₹75 LPA",
+    yearsExp: "25+ Years (Retired Defence Officer)",
+    currentScope: "Retired Indian Army / Navy / Air Force officer leading campus, hospital, hotel, and corporate administration",
+    verifiedImpact: "25+ years of Defence command experience across security, training, and facility governance",
+    competencies: ["Retired Defence Officer", "Facility Administration", "Security Governance", "Head of Training"],
+    daysToScreen: "7 Days",
   },
   {
     id: "tech-2",
-    code: "JSM-ENG-DL-418",
-    title: "Principal Technical Architect",
+    code: "JSM-FAC-DL-418",
+    title: "Head of Facilities / Head of Security",
     domain: "tech",
     state: "DL",
-    stateName: "Delhi NCR (Gurugram)",
+    stateName: "Delhi NCR (North Zone)",
     band: "25-50",
-    bandLabel: "₹28 LPA - ₹42 LPA [CONFIRM: role band]",
-    yearsExp: "13 Years",
-    currentScope: "Core architect for high-throughput supply chain execution platform",
-    verifiedImpact: "Refactored legacy monolith into event-driven microservices cutting latency by 65%",
-    competencies: ["Distributed Systems", "Kubernetes / Go", "Event Streaming (Kafka)", "Zero-Downtime Migration"],
-    daysToScreen: "3.5 Days",
+    bandLabel: "₹25 LPA - ₹42 LPA",
+    yearsExp: "25+ Years (Retired Defence Officer)",
+    currentScope: "Leading multi-site administration, facilities, and security for schools, colleges, hospitals, and real estate",
+    verifiedImpact: "Standardized facility protocols, vendor governance, and safety across institutional campuses",
+    competencies: ["Head of Facilities", "Institutional Security", "Admin Governance", "Compliance Audits"],
+    daysToScreen: "7 Days",
   },
   {
     id: "sc-1",
     code: "JSM-SCM-GJ-527",
-    title: "Chief Procurement Officer / Supply Chain Director",
+    title: "Head of Logistics / Aviation & Supply Chain",
     domain: "supplychain",
     state: "GJ",
-    stateName: "Gujarat (Ahmedabad / Sanand)",
+    stateName: "Gujarat (West Zone)",
     band: "50-100",
-    bandLabel: "₹55 LPA - ₹80 LPA [CONFIRM: role band]",
+    bandLabel: "₹50 LPA - ₹80 LPA",
     yearsExp: "20 Years",
-    currentScope: "Managing direct material procurement spend of ₹850 Cr across raw metals and polymers",
-    verifiedImpact: "Achieved ₹38 Cr annual structural cost reduction via reverse auctions and multi-sourcing",
-    competencies: ["Strategic Sourcing", "Direct Materials Procurement", "Vendor Risk Hedging", "SAP S/4HANA MM"],
-    daysToScreen: "5.5 Days",
+    currentScope: "Managing logistics, aviation cargo, port operations, and multi-state supply chains",
+    verifiedImpact: "Streamlined Pan-India distribution, warehouse security, and fleet operations",
+    competencies: ["Head of Logistics", "Aviation & Ports", "Supply Chain Control", "Multi-Zone Operations"],
+    daysToScreen: "7 Days",
   },
   {
     id: "exec-1",
-    code: "JSM-CFO-TN-319",
-    title: "Chief Financial Officer (CFO)",
+    code: "JSM-CEO-TN-319",
+    title: "Chief Operating Officer (COO) / CEO",
     domain: "executive",
     state: "TN",
-    stateName: "Tamil Nadu (Chennai)",
+    stateName: "Pan-India (South, North, West & East)",
     band: "50-100",
-    bandLabel: "₹60 LPA - ₹90 LPA [CONFIRM: role band]",
-    yearsExp: "21 Years",
-    currentScope: "Heading corporate finance, treasury, statutory audit, and investor relations for ₹1,200 Cr enterprise",
-    verifiedImpact: "Restructured ₹320 Cr debt facilities reducing annual weighted borrowing costs by 185 bps",
-    competencies: ["Debt Syndication", "IndAS & IFRS Governance", "Board Reporting", "Tax Litigation & Transfer Pricing"],
-    daysToScreen: "5.0 Days",
+    bandLabel: "₹60 LPA - ₹1 Cr",
+    yearsExp: "21+ Years",
+    currentScope: "Heading enterprise operations, PSUs, hospitality, real estate, or industrial manufacturing groups",
+    verifiedImpact: "Board-level execution, Pan-India expansion, and institutional governance",
+    competencies: ["CEO / COO Leadership", "Board Governance", "PSUs & Formal Sectors", "Pan-India Scale"],
+    daysToScreen: "7 Days",
   },
 ];
 
 const DOMAIN_OPTIONS: { id: DomainId; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
-  { id: "manufacturing", label: "Operations & Plant Management", icon: Factory },
-  { id: "tech", label: "Technical Leadership & Engineering", icon: Cpu },
-  { id: "supplychain", label: "Supply Chain & Procurement", icon: Truck },
-  { id: "executive", label: "C-Suite & Finance Leadership", icon: Landmark },
+  { id: "manufacturing", label: "Plant Head & Operations", icon: Factory },
+  { id: "tech", label: "Admin, Facilities, CSO & Training", icon: Cpu },
+  { id: "supplychain", label: "Logistics & Aviation", icon: Truck },
+  { id: "executive", label: "COO, CEO & Senior Leadership", icon: Landmark },
 ];
 
 const STATE_OPTIONS: { id: StateId; label: string }[] = [
-  { id: "all", label: "All 6 States" },
-  { id: "TN", label: "Tamil Nadu" },
-  { id: "KA", label: "Karnataka" },
-  { id: "MH", label: "Maharashtra" },
-  { id: "DL", label: "Delhi NCR" },
-  { id: "GJ", label: "Gujarat" },
-  { id: "MP", label: "Madhya Pradesh" },
+  { id: "all", label: "Pan-India (All Zones)" },
+  { id: "TN", label: "South Zone" },
+  { id: "DL", label: "North Zone" },
+  { id: "MH", label: "West Zone" },
+  { id: "KA", label: "Bengaluru / South" },
+  { id: "GJ", label: "Gujarat / West" },
+  { id: "MP", label: "Central / East" },
 ];
 
 const BAND_OPTIONS: { id: BandId; label: string }[] = [
   { id: "all", label: "All CTC Tiers" },
-  { id: "12-25", label: "₹12L - ₹25L" },
+  { id: "15-25", label: "₹15L - ₹25L" },
   { id: "25-50", label: "₹25L - ₹50L" },
   { id: "50-100", label: "₹50L - ₹1 Cr" },
 ];
@@ -192,7 +192,7 @@ export function InteractiveRoleMatcher() {
 
     if (selectedState !== "all") base = Math.max(7, Math.round(base * 0.42));
     if (selectedBand === "50-100") base = Math.max(5, Math.round(base * 0.55));
-    if (selectedBand === "12-25") base = Math.max(9, Math.round(base * 0.85));
+    if (selectedBand === "15-25") base = Math.max(9, Math.round(base * 0.85));
 
     return base;
   }, [selectedDomain, selectedState, selectedBand]);
@@ -200,7 +200,7 @@ export function InteractiveRoleMatcher() {
   return (
     <section 
       id="talent-radar" 
-      className="py-16 sm:py-24 bg-white border-b border-[#0E1116]/10 relative overflow-hidden w-full max-w-full"
+      className="scroll-mt-24 py-16 sm:py-24 bg-white border-b border-[#0E1116]/10 relative overflow-hidden w-full max-w-full"
       aria-labelledby="radar-heading"
     >
       {/* Background Dot Matrix */}
@@ -229,7 +229,7 @@ export function InteractiveRoleMatcher() {
           </h2>
 
           <p className="text-base sm:text-lg font-sans text-[#4A5568] leading-relaxed max-w-2xl text-pretty">
-            Filter our verified leadership network across functional practice, state geography, and compensation tier to preview candidate depth before opening a mandate.
+            Filter our Pan-India leadership network (including retired Army, Navy, and Air Force officers with 25+ years of service) across functional practice, zone, and compensation tier.
           </p>
         </div>
 
@@ -270,7 +270,7 @@ export function InteractiveRoleMatcher() {
             {/* State Filter */}
             <div>
               <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#525866] block mb-2">
-                2. Target State Geography
+                2. Pan-India Zone Coverage
               </span>
               <div className="flex flex-wrap gap-1.5">
                 {STATE_OPTIONS.map((state) => {
@@ -362,7 +362,7 @@ export function InteractiveRoleMatcher() {
                     <CheckCircle2 className="w-4 h-4 text-[#1F4E5F]" />
                     <span>Replacement Guarantee:</span>
                   </span>
-                  <strong className="text-[#0E1116] font-mono">90 Days [CONFIRM: fee %]</strong>
+                  <strong className="text-[#0E1116] font-mono">90-Day Free Replacement</strong>
                 </div>
               </div>
             </div>
@@ -406,18 +406,18 @@ export function InteractiveRoleMatcher() {
               </div>
 
               {/* Dossier Metadata Grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 py-4 text-xs">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 py-4 text-xs">
                 <div className="bg-[#F6F3EE] p-2.5 rounded-xl border border-[#0E1116]/8">
                   <span className="text-[#525866] block mb-0.5">Location</span>
-                  <strong className="text-[#0E1116] truncate block">{activeDossier.stateName}</strong>
+                  <strong className="text-[#0E1116] block">{activeDossier.stateName}</strong>
                 </div>
                 <div className="bg-[#F6F3EE] p-2.5 rounded-xl border border-[#0E1116]/8">
                   <span className="text-[#525866] block mb-0.5">Total Experience</span>
                   <strong className="text-[#0E1116] block">{activeDossier.yearsExp}</strong>
                 </div>
-                <div className="bg-[#F6F3EE] p-2.5 rounded-xl border border-[#0E1116]/8 col-span-2 sm:col-span-1">
+                <div className="bg-[#F6F3EE] p-2.5 rounded-xl border border-[#0E1116]/8">
                   <span className="text-[#525866] block mb-0.5">Current Scope CTC</span>
-                  <strong className="text-[#1F4E5F] block truncate">{activeDossier.bandLabel}</strong>
+                  <strong className="text-[#1F4E5F] block">{activeDossier.bandLabel}</strong>
                 </div>
               </div>
 

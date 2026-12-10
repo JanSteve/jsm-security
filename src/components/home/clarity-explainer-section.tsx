@@ -21,7 +21,6 @@ import {
 import { MagneticWrapper } from "@/components/motion/magnetic-cursor";
 import { DotPattern } from "@/components/ui/dot-pattern";
 import { BorderBeam } from "@/components/ui/border-beam";
-import { ContingencyReelCard } from "@/components/home/contingency-reel-card";
 import { cn } from "@/lib/utils";
 
 type AudienceType = "employers" | "candidates";
@@ -32,7 +31,7 @@ export function ClarityExplainerSection() {
   return (
     <section 
       id="clarity-blueprint"
-      className="py-16 sm:py-24 bg-[#F6F3EE] border-b border-[#0E1116]/10 overflow-hidden w-full max-w-full relative"
+      className="scroll-mt-24 py-16 sm:py-24 bg-[#F6F3EE] border-b border-[#0E1116]/10 overflow-hidden w-full max-w-full relative"
       aria-labelledby="clarity-heading"
     >
       {/* Background Dot Matrix (Aceternity / Closer.ai Aesthetic) */}
@@ -103,7 +102,7 @@ export function ClarityExplainerSection() {
                 />
               )}
               <UserCheck className="w-4 h-4 relative z-10 shrink-0" aria-hidden="true" />
-              <span className="relative z-10 whitespace-nowrap">For Senior Executives (₹12L–₹1Cr)</span>
+              <span className="relative z-10 whitespace-nowrap">For Senior Executives (₹15L–₹1Cr)</span>
             </button>
           </div>
         </div>
@@ -210,7 +209,7 @@ export function ClarityExplainerSection() {
 
                   <div className="pt-6 mt-6 border-t border-[#0E1116]/8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <span className="text-xs font-medium text-[#1F4E5F]">
-                      Placement Fee: Standard 8.33% of Annual Fixed CTC
+                      Placement Fee: 8% to 8.33% of first-year CTC
                     </span>
                     <MagneticWrapper strength={0.2}>
                       <Link
@@ -225,10 +224,7 @@ export function ClarityExplainerSection() {
                 </div>
               </div>
 
-              {/* 50-Second Video Teardown Reel Card (Lemo-Opuscar & Closer.ai Audio) */}
-              <ContingencyReelCard />
-
-              {/* 3-Step Connected Visual Workflow (usecloser.ai style) */}
+              {/* 3-Step Connected Visual Workflow */}
               <div className="bg-white border border-[#0E1116]/10 rounded-2xl sm:rounded-3xl p-6 sm:p-10 shadow-xs">
                 <div className="text-center max-w-xl mx-auto mb-8">
                   <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#C8553D] block mb-1">
@@ -250,7 +246,7 @@ export function ClarityExplainerSection() {
                         15-Minute Calibration
                       </h5>
                       <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-                        A focused consultation to define role scope, OEE targets, reporting lines, and target CTC band (₹12L–₹1Cr).
+                        A focused consultation to define role scope, operational targets, reporting lines, and target CTC band (₹15L–₹1Cr).
                       </p>
                     </div>
                     <div className="mt-4 pt-4 border-t border-[#0E1116]/8 text-[11px] font-mono text-[#1F4E5F] font-semibold">
@@ -268,7 +264,7 @@ export function ClarityExplainerSection() {
                         Confidential Blind Mapping
                       </h5>
                       <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-                        We screen 40+ active leaders across Tamil Nadu, Karnataka, and Maharashtra, delivering 3 pre-vetted blind dossiers.
+                        We screen senior corporate leaders and retired Indian Defence officers across South, North, West, and East India, delivering 3 pre-vetted blind dossiers.
                       </p>
                     </div>
                     <div className="mt-4 pt-4 border-t border-[#0E1116]/8 text-[11px] font-mono text-[#1F4E5F] font-semibold">
@@ -286,7 +282,7 @@ export function ClarityExplainerSection() {
                         Onboarding & Day 90 Shield
                       </h5>
                       <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-                        You conduct final interviews, release the offer, and onboard. Our 8.33% fee is invoiced strictly 30 days post-joining.
+                        Interviews are coordinated through JSM. Our 8% to 8.33% fee is invoiced on Day 1 of candidate onboarding, with 15 days to pay (Net 15).
                       </p>
                     </div>
                     <div className="mt-4 pt-4 border-t border-[#0E1116]/8 text-[11px] font-mono text-[#1F4E5F] font-semibold">
@@ -316,7 +312,7 @@ export function ClarityExplainerSection() {
                       100% Blind Discretion
                     </h3>
                     <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-                      Your identity and current employer are never revealed without prior explicit consent. We present your credentials blindly to protect your standing.
+                      Your profile is first shared as a blind dossier; your name and contact details are shared only with your permission after a signed client agreement.
                     </p>
                   </div>
                   <div className="mt-6 pt-4 border-t border-[#0E1116]/8 text-xs font-semibold text-[#1F4E5F]">
@@ -333,7 +329,7 @@ export function ClarityExplainerSection() {
                       High-Ticket Mandates Only
                     </h3>
                     <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-                      We deal strictly with senior leadership roles ranging from ₹12 LPA to ₹1 Cr: Plant Heads, Operations GMs, Directors, and C-Suite officers.
+                      For retired Army, Navy and Air Force officers (25+ years of service) and senior corporate leaders in ₹15 LPA to ₹1 Cr roles: Plant Heads, Operations, Admin, Facilities, CSO, Logistics, Training, COO &amp; CEO.
                     </p>
                   </div>
                   <div className="mt-6 pt-4 border-t border-[#0E1116]/8 text-xs font-semibold text-[#C8553D]">
@@ -350,7 +346,7 @@ export function ClarityExplainerSection() {
                       Zero Cost to Candidates
                     </h3>
                     <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-                      Our mediation services are 100% free for executives. We assist with CTC structuring, notice period negotiation, and transition advisory.
+                      Registration is free. Candidates never pay. The fee is paid by the hiring company only.
                     </p>
                   </div>
                   <div className="mt-6 pt-4 border-t border-[#0E1116]/8 text-xs font-semibold text-emerald-700">
@@ -364,10 +360,10 @@ export function ClarityExplainerSection() {
                 <BorderBeam size={280} duration={14} colorFrom="#C8553D" colorTo="#F6F3EE" />
                 <div className="max-w-xl text-center md:text-left">
                   <h4 className="text-2xl sm:text-3xl font-heading font-medium text-white mb-2">
-                    Ready to explore senior industrial openings?
+                    Senior Leaders &amp; Retired Defence Officers
                   </h4>
                   <p className="text-xs sm:text-sm text-white/85 leading-relaxed">
-                    Submit your details through our confidential intake or email your resume directly to our executive recruitment desk.
+                    For retired Army, Navy and Air Force officers. Registration is free. Candidates never pay. Your profile is first shared as a blind dossier; your name and contact details are shared only with your permission.
                   </p>
                 </div>
 
@@ -382,7 +378,7 @@ export function ClarityExplainerSection() {
                     </Link>
                   </MagneticWrapper>
                   <a
-                    href="mailto:careers@jsmintegratedservices.com?subject=Confidential%20Executive%20Registration%20(%E2%82%B912L%20-%20%E2%82%B91Cr)"
+                    href="mailto:contact@jsmintegratedservices.com?subject=Confidential%20Executive%20Registration%20(%E2%82%B915L%20-%20%E2%82%B91Cr)"
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 border border-white/20 text-white font-medium text-xs sm:text-sm hover:bg-white/20 transition-all min-h-[44px]"
                   >
                     <span>Email CV Directly</span>

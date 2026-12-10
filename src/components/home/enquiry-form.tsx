@@ -19,24 +19,14 @@ import {
  * and ServicesSection catalog.
  */
 export const SERVICE_OPTIONS = [
-  { value: "talent-acquisition", label: "Senior Talent Acquisition (Employer Mandate)" },
-  { value: "candidate-registration", label: "Executive Candidate Registration (Apply for ₹12L–₹1Cr Roles)" },
-  { value: "executive-search", label: "Executive Search & Board Advisory" },
-  { value: "bulk-hiring", label: "Bulk & Specialized Technical Hiring" },
-  { value: "campus-lateral", label: "Campus & Lateral Fast-Track Programmes" },
-  { value: "hr-advisory", label: "Strategic HR & Compensation Advisory" },
+  { value: "talent-acquisition", label: "Employer Mandate (Hire Senior Talent)" },
+  { value: "candidate-registration", label: "Candidate Profile Submission (Free)" },
 ] as const;
 
-/**
- * Role Compensation Bands matching RoleBandsSection and CONFIRM_ITEMS.md.
- * Tags [CONFIRM: role band] maintained in compliance with Requirement R3.
- */
 export const ROLE_BAND_OPTIONS = [
-  { value: "₹12 LPA – ₹25 LPA", label: "₹12 LPA – ₹25 LPA (Mid-Senior Leadership) [CONFIRM: role band]" },
-  { value: "₹25 LPA – ₹50 LPA", label: "₹25 LPA – ₹50 LPA (Functional Heads & Directors) [CONFIRM: role band]" },
-  { value: "₹50 LPA – ₹1 Cr", label: "₹50 LPA – ₹1 Cr (Executive & C-Suite) [CONFIRM: role band]" },
-  { value: "Above ₹1 Cr", label: "Above ₹1 Cr (Enterprise / Custom Mandate) [CONFIRM: role band]" },
-  { value: "Multiple Bands / Bulk", label: "Multiple Compensation Bands / Scaled Squads" },
+  { value: "₹15–25 LPA", label: "₹15–25 LPA" },
+  { value: "₹25–50 LPA", label: "₹25–50 LPA" },
+  { value: "₹50 LPA–₹1 Cr", label: "₹50 LPA–₹1 Cr" },
 ] as const;
 
 export interface EnquiryFormData {
@@ -46,6 +36,7 @@ export interface EnquiryFormData {
   service: string;
   roleBand: string;
   company: string;
+  roleLocation: string;
   notes: string;
   honeypot: string;
 }
@@ -66,6 +57,7 @@ interface ValidationErrors {
   service?: string;
   roleBand?: string;
   company?: string;
+  roleLocation?: string;
   notes?: string;
   honeypot?: string;
 }
@@ -146,7 +138,7 @@ function validateField(name: keyof EnquiryFormData, value: string): string | und
  */
 export function EnquiryForm({
   initialService = "talent-acquisition",
-  initialRoleBand = "₹12 LPA – ₹25 LPA",
+  initialRoleBand = "₹15–25 LPA",
   className = "",
   onSuccess,
 }: EnquiryFormProps) {
@@ -160,6 +152,7 @@ export function EnquiryForm({
     service: initialService,
     roleBand: initialRoleBand,
     company: "",
+    roleLocation: "",
     notes: "",
     honeypot: "",
   });
@@ -181,10 +174,10 @@ export function EnquiryForm({
           const ctcVal = parseInt(ctcMatch[1], 10);
           const targetBand =
             ctcVal < 2500000
-              ? "₹12 LPA – ₹25 LPA"
+              ? "₹15–25 LPA"
               : ctcVal < 5000000
-                ? "₹25 LPA – ₹50 LPA"
-                : "₹50 LPA – ₹1 Cr";
+                ? "₹25–50 LPA"
+                : "₹50 LPA–₹1 Cr";
           const timer = setTimeout(() => {
             setFormData((prev) => ({ ...prev, roleBand: targetBand }));
           }, 0);
@@ -297,6 +290,7 @@ export function EnquiryForm({
           service: formData.service,
           roleBand: formData.roleBand,
           company: formData.company.trim(),
+          location: formData.roleLocation.trim(),
           notes: formData.notes.trim(),
           honeypot: formData.honeypot,
         }),
@@ -338,6 +332,7 @@ export function EnquiryForm({
       service: initialService,
       roleBand: initialRoleBand,
       company: "",
+      roleLocation: "",
       notes: "",
       honeypot: "",
     });
@@ -435,7 +430,7 @@ export function EnquiryForm({
           {/* Commercial Invariant Notice */}
           <div className="flex items-center justify-center gap-2 text-xs font-sans text-[#525866]">
             <ShieldCheck className="w-4 h-4 text-[#1F4E5F]" aria-hidden="true" />
-            <span>100% Contingency Model: Zero upfront retainers. Fee [CONFIRM: fee %] invoiced strictly upon joining.</span>
+            <span>100% Contingency Model: ₹0 upfront retainer. Fee (8% to 8.33% of first-year CTC) invoiced on Day 1 of candidate onboarding (Net 15).</span>
           </div>
 
           {/* Actions */}
@@ -488,7 +483,7 @@ export function EnquiryForm({
           Submit Executive Hiring Requirement
         </h3>
         <p className="text-xs sm:text-sm text-[#4A5568] font-sans leading-relaxed text-pretty">
-          Provide your candidate parameters below. Zero upfront fees. Invoiced strictly upon candidate onboarding [CONFIRM: fee %].
+          Provide your candidate or hiring parameters below. ₹0 upfront retainer. Fee (8% to 8.33% of first-year CTC) is paid by the company only; candidates never pay.
         </p>
       </div>
 
@@ -678,7 +673,7 @@ export function EnquiryForm({
               id="enquiry-company-label"
               className="text-xs font-semibold uppercase tracking-wider text-[#0E1116] block"
             >
-              Company / Organization
+              Company / Organisation
             </label>
             <input
               type="text"
@@ -734,14 +729,35 @@ export function EnquiryForm({
             </select>
           </div>
 
-          {/* 6. Target Role Compensation Band */}
+          {/* 6. Target Role + Location */}
           <div className="space-y-1.5">
+            <label
+              htmlFor="enquiry-role-location"
+              className="text-xs font-semibold uppercase tracking-wider text-[#0E1116] block"
+            >
+              Target Role + Location
+            </label>
+            <input
+              type="text"
+              id="enquiry-role-location"
+              name="roleLocation"
+              maxLength={150}
+              placeholder="e.g. Plant Head — Pune / CSO — Delhi NCR"
+              value={formData.roleLocation}
+              onChange={handleChange}
+              disabled={status === "submitting"}
+              className="h-11 min-h-[44px] w-full px-3.5 py-2.5 bg-white border border-[#0E1116]/18 rounded-xl text-sm text-[#0E1116] placeholder:text-[#525866] focus:border-[#C8553D] focus:ring-2 focus:ring-[#C8553D]/20 outline-none transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            />
+          </div>
+
+          {/* 7. Target Role Compensation Band */}
+          <div className="space-y-1.5 sm:col-span-2">
             <label
               htmlFor="enquiry-role-band"
               id="enquiry-role-band-label"
               className="text-xs font-semibold uppercase tracking-wider text-[#0E1116] block"
             >
-              Target Role Band <span className="text-[#525866] font-normal lowercase">(annual fixed CTC)</span>
+              Target CTC Band
             </label>
             <select
               id="enquiry-role-band"
@@ -761,23 +777,23 @@ export function EnquiryForm({
           </div>
         </div>
 
-        {/* 7. Mandate Specification / Operational Notes */}
+        {/* 8. Short Requirement Box */}
         <div className="space-y-1.5">
           <label
             htmlFor="enquiry-notes"
             id="enquiry-notes-label"
             className="text-xs font-semibold uppercase tracking-wider text-[#0E1116] block"
           >
-            Role Specifications &amp; Location Details
+            Short Requirement / Profile Summary
           </label>
           <textarea
             id="enquiry-notes"
             name="notes"
-            rows={4}
+            rows={3}
             maxLength={2000}
             aria-invalid={Boolean(errors.notes)}
             aria-describedby={errors.notes ? "enquiry-notes-error" : undefined}
-            placeholder="Outline target designation, operational location (e.g. Trichy plant, Chennai OMR tech hub, Bengaluru R&D), key technical requirements, or confidentiality parameters..."
+            placeholder="Share key role requirements, sector, or your Defence / corporate background..."
             value={formData.notes}
             onChange={handleChange}
             onBlur={handleBlur}
@@ -794,14 +810,6 @@ export function EnquiryForm({
               <span>{errors.notes}</span>
             </p>
           )}
-        </div>
-
-        {/* Commercial Assurance & Statutory Note */}
-        <div className="p-3.5 rounded-xl bg-[#F6F3EE] border border-[#0E1116]/8 text-xs text-[#4A5568] flex items-start gap-2.5">
-          <ShieldCheck className="w-4 h-4 text-[#1F4E5F] shrink-0 mt-0.5" aria-hidden="true" />
-          <p className="leading-relaxed">
-            <strong>Contingency Model:</strong> Zero advance retainer required. Placement fees (8.33% [CONFIRM: fee %]) become due strictly upon candidate joining, backed by a 90-day replacement assurance [CONFIRM: fee %].
-          </p>
         </div>
 
         {/* Form Submission Actions */}
@@ -839,6 +847,10 @@ export function EnquiryForm({
             </a>
           </span>
         </div>
+
+        <p className="text-xs text-[#525866] font-sans pt-1">
+          Your details are used only to respond to this enquiry. We never share them without permission.
+        </p>
       </form>
     </div>
   );
