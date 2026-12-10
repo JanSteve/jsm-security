@@ -164,36 +164,6 @@ export function FeeCalculator() {
       className="scroll-mt-24 bg-white border border-[#0E1116]/10 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-[0_10px_30px_-8px_rgba(14,17,22,0.07)] w-full max-w-full overflow-hidden relative"
       id="fee-calculator"
     >
-      {/* Invariant Banner (Upfront Retainer: ₹0) */}
-      <div 
-        className="mb-8 p-4 sm:p-5 rounded-xl bg-[#1F4E5F]/8 border border-[#1F4E5F]/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 w-full max-w-full"
-        role="region"
-        aria-label="Commercial Invariant Guarantee"
-      >
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-[#1F4E5F] text-white flex items-center justify-center shrink-0 shadow-2xs">
-            <ShieldCheck className="w-5 h-5 text-white" aria-hidden="true" />
-          </div>
-          <div>
-            <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#1F4E5F] block">
-              100% Contingency Guarantee
-            </span>
-            <p className="font-heading font-medium text-lg sm:text-xl text-[#0E1116] tracking-tight">
-              Upfront Retainer: ₹0 (Zero Advance Required)
-            </p>
-          </div>
-        </div>
-
-        <div className="sm:text-right shrink-0">
-          <span className="inline-block text-xs font-mono px-2.5 py-1 rounded bg-[#1F4E5F] text-white font-medium">
-            Payable Only Upon Joining
-          </span>
-          <span className="block text-[11px] text-[#525866] font-sans mt-0.5">
-            0 Invoice Risk during Sourcing
-          </span>
-        </div>
-      </div>
-
       {/* Main Grid: Controls (Left) & Results (Right) */}
       <div 
         className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start w-full max-w-full"
@@ -371,9 +341,6 @@ export function FeeCalculator() {
                   + GST
                 </span>
               </div>
-              <p className="text-xs text-[#525866] font-sans mt-1">
-                Invoiced on Day 1 of candidate onboarding, with 15 days to pay (Net 15). Candidates never pay.
-              </p>
             </div>
 
             {/* Interactive Retainer Contrast Callout */}
@@ -381,14 +348,14 @@ export function FeeCalculator() {
               <div className="flex items-center justify-between text-xs mb-1.5">
                 <span className="font-semibold text-[#0E1116] flex items-center gap-1.5">
                   <TrendingDown className="w-3.5 h-3.5 text-emerald-700" />
-                  Working Capital Preserved:
+                  Retained-search advance avoided:
                 </span>
                 <span className="font-mono font-bold text-emerald-700">
                   {formatINR(traditionalRetainerAdvance)}
                 </span>
               </div>
               <p className="text-[11px] text-[#525866] leading-tight">
-                Traditional retained headhunters require ~33% upfront before starting. With JSM, your advance risk is ₹0.
+                Retained firms often require ~33% upfront before starting; JSM fee is payable only after candidate joining.
               </p>
             </div>
 
@@ -434,7 +401,7 @@ export function FeeCalculator() {
             </Link>
 
             <p className="text-[11px] text-center text-[#525866] font-sans mt-2.5">
-              Zero obligation inquiry. Our executive desk contacts you within 24 hours.
+              No obligation. Our executive desk responds within one working day.
             </p>
           </div>
         </div>

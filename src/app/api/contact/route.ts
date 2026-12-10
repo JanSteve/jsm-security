@@ -367,7 +367,7 @@ Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
           return NextResponse.json({
             success: true,
             referenceId: ticketRef,
-            message: 'Enquiry received successfully. Our executive recruitment desk will connect within 24 hours.',
+            message: 'Enquiry received successfully. Our executive desk will respond within one working day.',
           });
         }
       } catch (err) {
@@ -415,7 +415,7 @@ Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
         return NextResponse.json({
           success: true,
           referenceId: ticketRef,
-          message: 'Enquiry received successfully. Our executive recruitment desk will connect within 24 hours.',
+          message: 'Enquiry received successfully. Our executive desk will respond within one working day.',
         });
       } catch (smtpErr) {
         console.warn('SMTP fallback failed:', smtpErr);
@@ -439,7 +439,7 @@ Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
     return NextResponse.json({
       success: true,
       referenceId: ticketRef,
-      message: 'Enquiry received successfully. Our executive recruitment desk will connect within 24 hours.',
+      message: 'Enquiry received successfully. Our executive desk will respond within one working day.',
     });
   } catch (error: unknown) {
     const errorMessage = error instanceof Error ? error.message : 'Failed to dispatch notification email';

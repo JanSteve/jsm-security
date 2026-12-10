@@ -1,18 +1,17 @@
 import React from "react";
-import Image from "next/image";
 
 const LEADERSHIP = [
   {
+    initials: "SJ",
     name: "Sweety J",
     role: "Proprietor & Managing Director",
     line: "Leads client mandates, engagement agreements, and Pan-India placement governance.",
-    image: "/images/leadership/sweety-j.jpg",
   },
   {
+    initials: "AD",
     name: "Major A. Richard Devadoss (Retd.)",
     role: "Senior Consultant",
     line: "Guides senior leadership vetting and retired Army, Navy, and Air Force officer transitions.",
-    image: "/images/leadership/major-ar-devadoss.jpg",
   },
 ] as const;
 
@@ -42,14 +41,11 @@ export function PeopleSection() {
               key={person.name}
               className="flex items-start gap-4 p-6 rounded-2xl bg-[#F6F3EE] border border-[#0E1116]/10"
             >
-              <div className="w-16 h-16 rounded-xl overflow-hidden bg-white border border-[#0E1116]/10 shrink-0">
-                <Image
-                  src={person.image}
-                  alt={person.name}
-                  width={64}
-                  height={64}
-                  className="w-full h-full object-cover"
-                />
+              <div
+                className="w-12 h-12 rounded-xl bg-[#1F4E5F] text-white font-heading font-semibold text-base flex items-center justify-center shrink-0"
+                aria-hidden="true"
+              >
+                {person.initials}
               </div>
               <div>
                 <h3 className="font-heading font-medium text-lg text-[#0E1116]">

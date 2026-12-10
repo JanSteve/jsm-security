@@ -4,7 +4,7 @@ import { constructMetadata } from "@/lib/seo";
 
 export const metadata = constructMetadata({
   title: "Privacy Policy",
-  description: "How JSM Integrated Services collects, protects, and uses employer and candidate information.",
+  description: "How JSM Integrated Services collects, retains, and protects employer and candidate information.",
   path: "/legal/privacy",
 });
 
@@ -29,10 +29,10 @@ export default function PrivacyPolicyPage() {
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              1. Information We Collect
+              1. Information We Collect &amp; Purpose
             </h2>
             <p>
-              When you submit an enquiry or candidate registration, we collect only the details you provide—such as your name, email address, phone number, organisation, role band, and mandate or career summary. Your details are used only to respond to your enquiry. We never share them without permission.
+              When you submit an enquiry or candidate profile, we collect only the details you provide—such as your name, phone/WhatsApp number, email address, organisation, target role, location, CTC band, and requirement summary. Your details are used only to respond to your enquiry and coordinate recruitment mandates. We never sell, rent, or share them without permission.
             </p>
           </section>
 
@@ -41,40 +41,44 @@ export default function PrivacyPolicyPage() {
               2. Blind Dossiers &amp; Candidate Privacy
             </h2>
             <p>
-              Candidate registration is free, and candidates never pay. Your profile is first shared with prospective employers strictly as a <strong>blind dossier</strong> without your name, contact details, or current employer identifiers. Your name and contact details are shared only after a signed client agreement is in place and with your explicit permission.
+              Candidate registration is free, and candidates never pay (the fee is paid by the hiring company only). Your profile is first shared with prospective employers strictly as a <strong>blind dossier</strong> without your name, contact details, or current employer identifiers. Your name and contact details are shared only after a signed client agreement is in place and with your explicit permission.
             </p>
           </section>
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              3. Commercial Terms Summary
+              3. Data Retention Period
             </h2>
             <p>
-              Our placement fee (8% to 8.33% of first-year CTC) is paid by the hiring company only. Candidates are never charged. All interviews are coordinated through JSM.
+              Enquiry records and candidate profiles are retained only for as long as needed to handle your request or active recruitment mandates—and for a maximum of <strong>24 months</strong> from your last interaction, unless a longer period is required by applicable Indian law.
             </p>
           </section>
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              4. Data Security &amp; Non-Disclosure
+              4. Cookies &amp; Analytics
             </h2>
             <p>
-              We do not sell, rent, or trade client or candidate contact data to third parties. All mandate briefs and candidate dossiers are handled solely by our executive desk.
+              This website does not use advertising cookies, behavioural profiling, or third-party marketing trackers. Only essential browser functionality needed to display pages and submit the enquiry form is used.
             </p>
           </section>
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              5. Contact Us
+              5. Withdrawing Consent &amp; Requesting Deletion
             </h2>
             <p>
-              To update, review, or remove your information, contact:
+              A candidate or client may withdraw consent, update details, or request permanent deletion of their profile and contact records at any time by emailing <strong>contact@jsmintegratedservices.com</strong> or calling <strong>+91 90808 63448</strong> (Mon–Sat, 9:00 AM–7:00 PM IST). Upon receiving your request, we will stop sharing your profile immediately and delete your records within 7 working days.
             </p>
-            <ul className="list-disc pl-5 space-y-1 text-sm text-[#0E1116]">
-              <li><strong>Email:</strong> contact@jsmintegratedservices.com</li>
-              <li><strong>Phone:</strong> +91 90808 63448 (Mon–Sat, 9:00 AM–7:00 PM IST)</li>
-              <li><strong>Registered Office:</strong> Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli 620021, Tamil Nadu</li>
-            </ul>
+          </section>
+
+          <section className="space-y-2">
+            <h2 className="font-heading text-xl font-medium text-[#0E1116]">
+              6. Registered Office
+            </h2>
+            <p>
+              Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli 620021, Tamil Nadu
+            </p>
           </section>
         </div>
 

@@ -7,7 +7,6 @@ const SECTORS = [
   "Hospitals",
   "Hotels",
   "Manufacturing Industries",
-  "Factories",
   "Chemical Industries",
   "Logistics",
   "Aviation",
@@ -32,9 +31,11 @@ const ROLES = [
 
 const ZONES = [
   { zone: "South", detail: "Tamil Nadu, Karnataka, Andhra Pradesh, Telangana, Kerala" },
-  { zone: "North", detail: "Delhi NCR, Haryana, Uttar Pradesh, Punjab, Rajasthan" },
-  { zone: "West", detail: "Maharashtra, Gujarat, Goa, Madhya Pradesh" },
-  { zone: "East", detail: "West Bengal, Odisha, Jharkhand, Bihar, Assam" },
+  { zone: "North", detail: "Delhi NCR, Haryana, Uttar Pradesh, Punjab, Rajasthan, Uttarakhand, Himachal Pradesh, J&K" },
+  { zone: "West", detail: "Maharashtra, Gujarat, Goa" },
+  { zone: "East", detail: "West Bengal, Odisha, Jharkhand, Bihar" },
+  { zone: "Central", detail: "Madhya Pradesh, Chhattisgarh" },
+  { zone: "North-East", detail: "Assam, Meghalaya, Tripura, Sikkim, and sister states" },
 ] as const;
 
 export function WhoWeHelpSection() {
@@ -101,7 +102,7 @@ export function WhoWeHelpSection() {
           <div className="p-6 rounded-2xl bg-[#F6F3EE] border border-[#0E1116]/10">
             <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#1F4E5F] mb-4">
               <MapPin className="w-4 h-4 text-[#C8553D]" aria-hidden="true" />
-              <span>Pan-India Coverage</span>
+              <span>Key Coverage Areas (Pan-India)</span>
             </div>
             <div className="space-y-3">
               {ZONES.map((item) => (

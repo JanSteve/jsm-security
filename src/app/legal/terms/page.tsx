@@ -32,7 +32,7 @@ export default function TermsOfEngagementPage() {
               1. Company Pays the Fee — Candidates Never Pay
             </h2>
             <p>
-              Our placement fee is <strong>8% to 8.33% of the placed candidate&apos;s first-year CTC</strong>, payable strictly by the hiring company. Candidate registration is free, and candidates are never charged any fee or commission.
+              Our placement fee is <strong>8% to 8.33% of the placed candidate&apos;s first-year CTC</strong>, payable strictly by the hiring company. Candidate registration is free, and candidates never pay any fee or commission.
             </p>
           </section>
 
@@ -47,19 +47,19 @@ export default function TermsOfEngagementPage() {
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              3. Day 1 Invoicing &amp; Net 15 Payment Terms
+              3. Day 1 Invoicing, GST &amp; Late Payment
             </h2>
             <p>
-              The placement fee is <strong>invoiced on Day 1 of candidate onboarding, with 15 days to pay (Net 15)</strong>.
+              The placement fee is <strong>invoiced on Day 1 of candidate onboarding, with 15 days to pay (Net 15)</strong>. Goods and Services Tax (<strong>GST</strong>) is payable in addition to the placement fee at the applicable statutory rate. If an invoice remains unpaid beyond Net 15, JSM may charge applicable overdue interest and suspend active searches or replacement coverage until the overdue balance is cleared.
             </p>
           </section>
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              4. 90-Day Free Replacement Guarantee
+              4. 90-Day Free Replacement Guarantee (Conditions &amp; Exclusions)
             </h2>
             <p>
-              Every placement is backed by a <strong>90-day free replacement guarantee</strong>. If a placed candidate leaves within 90 calendar days of joining, JSM will conduct a replacement search for the same role at no additional fee.
+              If a placed candidate voluntarily resigns or is terminated for performance reasons within <strong>90 calendar days</strong> of joining, JSM will run one priority replacement search for the same role at no extra fee (no cash refund applies). This guarantee is valid provided the client&apos;s placement invoice was paid within Net 15 and the exit is not due to redundancy, restructuring, role/location change, non-payment of salary, or breach of employment terms by the client.
             </p>
           </section>
 

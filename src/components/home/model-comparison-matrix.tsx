@@ -13,26 +13,26 @@ interface MatrixRow {
 const COMPARISON_ROWS: MatrixRow[] = [
   {
     dimension: "Upfront Cost",
-    retained: "25%–33% non-refundable advance retainer",
-    jobPortals: "Upfront annual subscription fee",
+    retained: "Often requires a 25%–33% non-refundable advance retainer",
+    jobPortals: "Typically requires an upfront subscription fee",
     jsm: "₹0 upfront retainer",
   },
   {
     dimension: "Shortlist Delivery",
-    retained: "60 to 90 days",
-    jobPortals: "Unfiltered resume volume",
+    retained: "Typically 60 to 90 days",
+    jobPortals: "May produce high-volume, unfiltered resumes",
     jsm: "3 pre-vetted blind dossiers in 7 business days",
   },
   {
     dimension: "Fee & Invoicing",
-    retained: "Split milestone billing regardless of joining",
-    jobPortals: "No placement outcome guarantee",
+    retained: "Often uses milestone billing before final joining",
+    jobPortals: "Typically offers no placement outcome guarantee",
     jsm: "8% to 8.33% of first-year CTC; Day 1 invoice (Net 15)",
   },
   {
     dimension: "Replacement & Privacy",
-    retained: "Public outreach; limited warranty",
-    jobPortals: "Public job posts; zero replacement",
+    retained: "May involve public outreach; warranty terms vary",
+    jobPortals: "Uses public job posts; typically no replacement cover",
     jsm: "Blind dossier first; 90-day free replacement guarantee",
   },
 ];

@@ -218,7 +218,7 @@ export function MobileNav() {
                   </a>
 
                   <p className="leading-relaxed text-[#525866]">
-                    Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli - 620021
+                    Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli 620021, Tamil Nadu
                   </p>
                   <p className="text-[11px] text-[#525866] border-t border-[#0E1116]/10 pt-2">
                     Serving employers across Tamil Nadu, Karnataka, Maharashtra, Delhi, Madhya Pradesh &amp; Gujarat.

@@ -304,7 +304,7 @@ export function EnquiryForm({
         setSubmittedSnapshot({ ...formData });
         setStatus("success");
         setStatusMessage(
-          `Mandate brief received successfully. Ticket Reference: ${ticket}. Our executive recruitment desk will connect within 24 business hours.`
+          `Enquiry received. Ticket Reference: ${ticket}. Our executive desk will respond within one working day.`
         );
         if (onSuccess) {
           onSuccess(ticket);
@@ -377,10 +377,10 @@ export function EnquiryForm({
           <div className="p-4 sm:p-5 rounded-xl bg-[#F6F3EE] border border-[#0E1116]/10 text-left space-y-2 text-xs sm:text-sm font-sans">
             <div className="flex items-center gap-2 font-semibold text-[#0E1116]">
               <Clock className="w-4 h-4 text-[#1F4E5F] shrink-0" aria-hidden="true" />
-              <span>24-Business-Hour Response Commitment</span>
+              <span>Response Within One Working Day</span>
             </div>
             <p className="text-[#4A5568] leading-relaxed">
-              A Lead Recruitment Partner will review your operational requirements, calibrate search parameters, and connect via telephone or email within 24 business hours.
+              Our executive desk will review your details and connect via telephone or email within one working day.
             </p>
           </div>
 
@@ -471,20 +471,42 @@ export function EnquiryForm({
         {statusMessage}
       </div>
 
-      <div className="mb-6 space-y-1.5">
+      <div className="mb-6 space-y-3">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F6F3EE] border border-[#0E1116]/10 text-xs font-semibold uppercase tracking-wider text-[#1F4E5F]">
           <Briefcase className="w-3.5 h-3.5 text-[#1F4E5F]" aria-hidden="true" />
-          <span>Employer Mandate Intake</span>
+          <span>Employer Mandate &amp; Candidate Registration</span>
         </div>
         <h3
           id="enquiry-form-title"
           className="text-xl sm:text-2xl font-heading font-medium text-[#0E1116] tracking-tight"
         >
-          Submit Executive Hiring Requirement
+          Submit an Enquiry or Profile
         </h3>
         <p className="text-xs sm:text-sm text-[#4A5568] font-sans leading-relaxed text-pretty">
-          Provide your candidate or hiring parameters below. ₹0 upfront retainer. Fee (8% to 8.33% of first-year CTC) is paid by the company only; candidates never pay.
+          Select whether you are an Employer hiring senior talent or a Candidate registering for free.
         </p>
+
+        {/* Clear Employer / Candidate Switcher at Top */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1" role="group" aria-label="Enquiry type">
+          {SERVICE_OPTIONS.map((opt) => {
+            const isSelected = formData.service === opt.value;
+            return (
+              <button
+                key={opt.value}
+                type="button"
+                onClick={() => setFormData((prev) => ({ ...prev, service: opt.value }))}
+                aria-pressed={isSelected}
+                className={`min-h-[44px] px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold text-left transition-colors ${
+                  isSelected
+                    ? "bg-[#0E1116] text-white border-[#0E1116]"
+                    : "bg-[#F6F3EE] text-[#0E1116] border-[#0E1116]/12 hover:border-[#0E1116]/30"
+                }`}
+              >
+                {opt.label}
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* Global Error Banner (if submission failed) */}

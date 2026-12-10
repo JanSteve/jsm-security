@@ -31,7 +31,7 @@ const DOSSIER_PROFILES: DossierRole[] = [
       "Cross-functional team management and compliance oversight",
       "Interviews coordinated directly through JSM after signed agreement",
     ],
-    status: "Blind Dossier Specimen",
+    status: "Illustrative Specimen",
   },
   {
     id: "defence-cso",
@@ -46,7 +46,7 @@ const DOSSIER_PROFILES: DossierRole[] = [
       "Facility administration, physical security, and crisis governance",
       "Identity and contact details disclosed only with candidate permission",
     ],
-    status: "Blind Dossier Specimen",
+    status: "Illustrative Specimen (25+ Yrs Defence)",
   },
   {
     id: "csuite-coo",
@@ -61,7 +61,7 @@ const DOSSIER_PROFILES: DossierRole[] = [
       "Multi-zone expansion across South, North, West, and East India",
       "Vetted confidentially with zero upfront retainer commitment",
     ],
-    status: "Blind Dossier Specimen",
+    status: "Illustrative Specimen",
   },
 ];
 
@@ -79,7 +79,7 @@ export function ExecutiveDossierCard() {
         <div className="px-5 py-3.5 bg-[#0E1116] text-[#F6F3EE] flex flex-wrap items-center justify-between gap-3 text-xs font-mono relative z-10">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#C8553D]" aria-hidden="true" />
-            <span className="font-semibold tracking-wider text-white">CONFIDENTIAL BLIND DOSSIER SPECIMEN</span>
+            <span className="font-semibold tracking-wider text-white">ILLUSTRATIVE BLIND DOSSIER SPECIMEN</span>
           </div>
           <div className="flex items-center gap-2 text-white/70">
             <Lock className="w-3.5 h-3.5 text-[#C8553D]" aria-hidden="true" />

@@ -148,7 +148,7 @@ export function getUnifiedKnowledgeGraph() {
         "paymentAccepted": "Cash, Credit Card, Bank Transfer, UPI, Cheque",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "D.No. 87, Plot No. 112, Gandhi Nagar, Kottapattu Block - R.V.S. Nagar 2nd Cross Road",
+          "streetAddress": "Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu",
           "addressLocality": "Tiruchirappalli",
           "addressRegion": "Tamil Nadu",
           "postalCode": "620021",
