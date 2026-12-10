@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-09T23:13:12.412Z",
-  "totalPosts": 92,
+  "lastUpdated": "2026-12-10T11:28:32.680Z",
+  "totalPosts": 93,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 4,
-    "stepIndex": 122
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 9,
+    "nextVerticalIndex": 1,
+    "stepIndex": 123
   },
   "posts": [
     {
@@ -993,6 +993,17 @@
       "location": "hosur",
       "wordCount": 1814,
       "filePath": "content/blog/security-infrastructure-hosur-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "facility-heavy-engineering-salem-operations-guide",
+      "title": "Industrial Housekeeping & Mechanized Facility Management for Heavy Engineering & Metal Fabrication Belts in Salem",
+      "date": "2026-12-10",
+      "category": "Facility Management",
+      "cluster": "facility",
+      "location": "salem",
+      "wordCount": 1801,
+      "filePath": "content/blog/facility-heavy-engineering-salem-operations-guide.md",
       "published": true
     }
   ]
