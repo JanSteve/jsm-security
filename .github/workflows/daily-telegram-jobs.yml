@@ -1,0 +1,56 @@
+name: Daily Telegram Job Updates
+
+on:
+  schedule:
+    # Runs daily at 03:30 UTC (09:00 AM IST)
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Broadcast mode (daily-jobs | commercials | spotlight | latest-article)'
+        required: false
+        default: 'daily-jobs'
+      dry_run:
+        description: 'Preview message in logs without sending to Telegram'
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  telegram-daily-jobs:
+    name: Broadcast Daily Job Update to Telegram
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate Telegram Secrets
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" != "true" ]; then
+            if [ -z "${{ secrets.TELEGRAM_BOT_TOKEN }}" ]; then
+              echo "::error::Missing TELEGRAM_BOT_TOKEN repository secret."
+              exit 1
+            fi
+            if [ -z "${{ secrets.TELEGRAM_CHANNEL_ID || secrets.TELEGRAM_CHAT_ID }}" ]; then
+              echo "::error::Missing TELEGRAM_CHANNEL_ID (or TELEGRAM_CHAT_ID) repository secret."
+              exit 1
+            fi
+          fi
+
+      - name: Broadcast Job Update to Telegram
+        run: |
+          MODE="${{ github.event.inputs.mode || 'daily-jobs' }}"
+          EXTRA_ARGS="--${MODE}"
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --dry-run"
+          fi
+          node scripts/telegram-broadcast.mjs $EXTRA_ARGS
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID || secrets.TELEGRAM_CHAT_ID }}

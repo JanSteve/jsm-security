@@ -12,8 +12,9 @@
  * 
  * Options:
  *   --latest-article    Broadcast the most recent published blog post
- *   --spotlight         Broadcast executive role spotlight (₹12L–₹1Cr)
- *   --commercials       Broadcast 100% contingency fee model guarantee
+ *   --daily-jobs        Broadcast daily senior leadership & retired Defence officer job updates
+ *   --spotlight         Broadcast executive role spotlight (₹15L–₹1Cr)
+ *   --commercials       Broadcast contingency fee model (8%–8.33%, ₹0 upfront)
  *   --dry-run           Preview formatted broadcast message without sending to Telegram
  */
 
@@ -34,6 +35,7 @@ const TARGET_CHAT_ID =
 const args = process.argv.slice(2);
 const isDryRun = args.includes("--dry-run");
 const forceLatest = args.includes("--latest-article");
+const forceDailyJobs = args.includes("--daily-jobs");
 const forceSpotlight = args.includes("--spotlight");
 const forceCommercials = args.includes("--commercials");
 
@@ -42,67 +44,88 @@ const forceCommercials = args.includes("--commercials");
  */
 const BROADCAST_TEMPLATES = [
   {
-    title: "🎯 Executive Talent Spotlight: VP Operations & Plant Leadership (₹25L–₹50L)",
-    text: `*🎯 Executive Talent Spotlight: Operations & Plant Leadership*\n\n` +
-      `Manufacturing and engineering plants across *Tamil Nadu, Karnataka, and Maharashtra* are actively securing high-impact leadership for facility expansions.\n\n` +
-      `*Positions currently in demand:*\n` +
-      `• Vice President Operations & Plant Directors\n` +
-      `• Head of Precision Engineering & Quality Assurance\n` +
-      `• Supply Chain & Multi-State Logistics Heads\n\n` +
-      `*Why Enterprise Employers Partner with JSM Integrated Services:*\n` +
-      `✅ *Zero Upfront Retainers* — 100% pure contingency success model\n` +
-      `✅ *3 Vetted Finalists* delivered within 7 business days\n` +
-      `✅ *90-Day Free Replacement Policy*\n` +
-      `✅ Confidential talent mapping across South & West India\n\n` +
-      `Are you hiring leadership or exploring confidential career transitions? Connect with our executive desk below.`,
+    title: "🎯 Daily Leadership Update: Operations, Plant & Administration Roles (₹15L–₹1Cr)",
+    text: `*🎯 JSM Daily Leadership & Job Update (₹15 LPA – ₹1 Cr)*\n\n` +
+      `Employers across *Pan-India (South, North, West, East, Central & North-East)* are actively seeking vetted senior leadership.\n\n` +
+      `*Active Senior Role Categories:*\n` +
+      `• Plant Head & Head of Operations\n` +
+      `• Head of Administration & Head of Facilities\n` +
+      `• Chief Security Officer & Head of Security\n` +
+      `• Head of Logistics, Head of Training, COO & CEO\n\n` +
+      `*For Retired Indian Defence Officers (Army, Navy, Air Force — 25+ Yrs Service):*\n` +
+      `✅ *Candidate Registration is Free* — Candidates never pay\n` +
+      `✅ *Blind Dossier First* — Name & contact shared only with your permission\n\n` +
+      `*For Employers:*\n` +
+      `✅ *₹0 Upfront Retainer* — 3 blind dossiers in 7 business days\n` +
+      `✅ *Fee:* 8% to 8.33% of first-year CTC (Day 1 invoice, Net 15, 90-day replacement)`,
     buttons: [
       [
         { text: "💼 Hire Senior Talent", url: "https://www.jsmintegratedservices.com/#enquiry" },
-        { text: "📄 Submit Profile", url: "https://www.jsmintegratedservices.com/#enquiry" }
+        { text: "📄 Submit Profile (Free)", url: "https://www.jsmintegratedservices.com/#enquiry" }
       ],
       [
         { text: "🌐 Visit JSM Website", url: "https://www.jsmintegratedservices.com" },
-        { text: "📞 Direct Desk Hotline", url: "https://wa.me/919080863448?text=Hello%20JSM%20Talent%20Desk" }
+        { text: "📞 WhatsApp Desk", url: "https://wa.me/919080863448?text=Hello%20JSM%20Talent%20Desk" }
       ]
     ]
   },
   {
-    title: "📊 The Contingency Mediation Model: Zero Upfront Retainers for Executive Hiring",
-    text: `*📊 Traditional Executive Retainers vs. JSM Pure Mediation*\n\n` +
-      `Why pay 30% to 50% non-refundable retainers before seeing a single verified candidate?\n\n` +
-      `At *JSM Integrated Services*, we align 100% with your hiring success:\n\n` +
-      `1️⃣ *Advance Retainer:* ₹0 (Zero financial risk during sourcing)\n` +
-      `2️⃣ *Placement Fee:* Standard percentage invoiced strictly on Day 1 of candidate onboarding\n` +
-      `3️⃣ *Replacement Warranty:* 90-day free candidate replacement guarantee\n` +
-      `4️⃣ *Focus Band:* ₹12 LPA to ₹1 Cr leadership roles\n` +
-      `5️⃣ *State Footprint:* Tamil Nadu, Karnataka, Maharashtra, Delhi NCR, Gujarat, Madhya Pradesh\n\n` +
-      `Calculate your placement fee with our interactive simulator:`,
+    title: "📊 JSM Contingency Model: ₹0 Upfront | 8%–8.33% Success Fee",
+    text: `*📊 JSM Integrated Services — Pure Contingency Senior Hiring*\n\n` +
+      `We mediate senior leadership hires (*₹15 LPA to ₹1 Cr*) across *Pan-India* with zero upfront retainer.\n\n` +
+      `1️⃣ *Advance Retainer:* ₹0 upfront\n` +
+      `2️⃣ *Shortlist Delivery:* 3 pre-vetted blind dossiers in 7 business days\n` +
+      `3️⃣ *Placement Fee:* 8% to 8.33% of first-year CTC (paid by company only)\n` +
+      `4️⃣ *Invoicing:* Day 1 of onboarding (Net 15)\n` +
+      `5️⃣ *Replacement:* 90-day free replacement guarantee\n\n` +
+      `*Candidates never pay.* Retired Defence officers (25+ yrs) & corporate leaders can register free:`,
     buttons: [
       [
-        { text: "💰 Calculate Placement Fee", url: "https://www.jsmintegratedservices.com/#fee-calculator" },
+        { text: "💰 View Fee Terms", url: "https://www.jsmintegratedservices.com/#fee-model" },
         { text: "💼 Submit Hiring Brief", url: "https://www.jsmintegratedservices.com/#enquiry" }
       ],
       [
-        { text: "🌐 Explore Practice Areas", url: "https://www.jsmintegratedservices.com/#services" }
+        { text: "🌐 Sectors & Roles", url: "https://www.jsmintegratedservices.com/#who-we-help" }
       ]
     ]
   },
   {
-    title: "🚀 Technical & Engineering Leadership in ₹12 LPA to ₹1 Cr Bands",
-    text: `*🚀 Sourcing High-Caliber Technical & CXO Talent*\n\n` +
-      `Finding proven leadership talent in enterprise technology, automotive systems, and advanced manufacturing requires discrete, specialized mediation.\n\n` +
-      `*Leadership Bands Brokered by JSM:*\n` +
-      `• *Mid-Senior (₹12L–₹25L):* Technical Architects, Plant Managers, Finance Controllers\n` +
-      `• *Functional Heads (₹25L–₹50L):* CTOs, VP Engineering, Legal Heads, CHROs\n` +
-      `• *C-Suite (₹50L–₹1 Cr):* Managing Directors, COOs, Chief Executives\n\n` +
-      `Join our growing network of senior executives and enterprise hiring managers:`,
+    title: "🎖️ Retired Defence Officers & Senior Leaders: ₹15 LPA to ₹1 Cr Opportunities",
+    text: `*🎖️ Senior Leadership & Defence Transition Desk (Pan-India)*\n\n` +
+      `JSM connects retired Indian Defence Services officers (Army, Navy, Air Force — 25+ years of service) and senior corporate leaders with formal-sector organisations.\n\n` +
+      `*Sectors Served:*\n` +
+      `Schools, Colleges, Hospitals, Hotels, Manufacturing Industries, Chemical Industries, Logistics, Aviation, Real Estate & PSUs.\n\n` +
+      `*Compensation Bands:*\n` +
+      `• *₹15–25 LPA:* Head of Security, Facilities, Admin & Training\n` +
+      `• *₹25–50 LPA:* Plant Head, Chief Security Officer, Head of Operations & Logistics\n` +
+      `• *₹50 LPA–₹1 Cr:* COO, CEO & Executive Leadership\n\n` +
+      `Registration is 100% free. Profiles are shared as blind dossiers first.`,
     buttons: [
       [
-        { text: "📄 Submit Candidate Resume", url: "https://www.jsmintegratedservices.com/#enquiry" },
+        { text: "📄 Register Profile (Free)", url: "https://www.jsmintegratedservices.com/#enquiry" },
         { text: "💼 Hire Leadership", url: "https://www.jsmintegratedservices.com/#enquiry" }
       ],
       [
         { text: "📞 Contact Desk (+91 90808 63448)", url: "https://wa.me/919080863448" }
+      ]
+    ]
+  },
+  {
+    title: "🏭 Pan-India Formal Sector Mandate Desk: Manufacturing, Healthcare, Education & Aviation",
+    text: `*🏭 Daily Sector Spotlight: Manufacturing, Infrastructure & Institutional Leadership*\n\n` +
+      `Organisations across *South, North, West, East, Central & North-East India* rely on JSM for confidential senior appointments (₹15 LPA – ₹1 Cr).\n\n` +
+      `*Roles in Focus Today:*\n` +
+      `• Plant Head & Head of Operations (Manufacturing & Chemical)\n` +
+      `• Head of Administration & Institutional Operations (Schools, Colleges, Hospitals)\n` +
+      `• Chief Security Officer & Head of Logistics (Aviation, Hotels, Real Estate, PSUs)\n\n` +
+      `Signed agreement required before dossier sharing or interviews. *Contact:* contact@jsmintegratedservices.com`,
+    buttons: [
+      [
+        { text: "💼 Request 3 Blind Dossiers", url: "https://www.jsmintegratedservices.com/#enquiry" },
+        { text: "📄 Candidate Registration", url: "https://www.jsmintegratedservices.com/#enquiry" }
+      ],
+      [
+        { text: "🌐 Visit JSM Website", url: "https://www.jsmintegratedservices.com" }
       ]
     ]
   }
@@ -112,8 +135,23 @@ const BROADCAST_TEMPLATES = [
  * Resolves content to broadcast
  */
 function resolveBroadcastContent() {
+  if (forceDailyJobs) {
+    const now = new Date();
+    const startOfYear = new Date(now.getFullYear(), 0, 0);
+    const dayOfYear = Math.floor((now - startOfYear) / 86400000);
+    return BROADCAST_TEMPLATES[dayOfYear % BROADCAST_TEMPLATES.length];
+  }
+
+  if (forceSpotlight) {
+    return BROADCAST_TEMPLATES[2];
+  }
+
+  if (forceCommercials) {
+    return BROADCAST_TEMPLATES[1];
+  }
+
   // If latest article requested or exists in manifest
-  if (forceLatest || (!forceSpotlight && !forceCommercials && fs.existsSync(MANIFEST_PATH))) {
+  if (forceLatest || fs.existsSync(MANIFEST_PATH)) {
     try {
       const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8"));
       if (manifest.posts && manifest.posts.length > 0) {
@@ -122,10 +160,10 @@ function resolveBroadcastContent() {
           title: latest.title,
           text: `📰 *NEW INDUSTRY INTELLIGENCE & TALENT BRIEFING*\n\n` +
             `*${latest.title}*\n\n` +
-            `${latest.excerpt || "Read our latest operational briefing on executive talent mediation, statutory compliance, and leadership sourcing across India's industrial corridors."}\n\n` +
-            `*Key Focus:* ${latest.category} &bull; ${latest.readTime || "5 min read"}\n` +
-            `*Target Corridors:* South & Western Industrial Belts\n\n` +
-            `Read the complete publication and connect with our recruitment desk:`,
+            `${latest.excerpt || "Read our latest operational briefing on executive talent mediation and leadership sourcing across India."}\n\n` +
+            `*Key Focus:* ${latest.category} • ${latest.readTime || "5 min read"}\n` +
+            `*Coverage:* Pan-India (₹15 LPA – ₹1 Cr)\n\n` +
+            `Read the complete publication and connect with our desk:`,
           buttons: [
             [
               { text: "📖 Read Full Article", url: `https://www.jsmintegratedservices.com/blog/${latest.slug}` },
@@ -141,10 +179,6 @@ function resolveBroadcastContent() {
     } catch (e) {
       console.warn("Could not parse manifest, falling back to template:", e.message);
     }
-  }
-
-  if (forceCommercials) {
-    return BROADCAST_TEMPLATES[1];
   }
 
   // Rotate based on day of month
