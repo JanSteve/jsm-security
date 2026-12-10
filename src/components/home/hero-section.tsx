@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ArrowRight, Calculator, ShieldCheck } from "lucide-react";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 import { DotPattern } from "@/components/ui/dot-pattern";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
 import { ExecutiveDossierCard } from "./executive-dossier-card";
@@ -70,13 +70,6 @@ export function HeroSection() {
               <span>Hire Senior Talent</span>
               <ArrowRight className="w-4 h-4 ml-1" aria-hidden="true" />
             </ShimmerButton>
-          </Link>
-          <Link
-            href="#fee-model"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white text-[#0E1116] border border-[#0E1116]/20 font-medium text-sm sm:text-base hover:bg-[#F6F3EE] hover:border-[#0E1116]/40 transition-colors min-h-[44px]"
-          >
-            <Calculator className="w-4 h-4 text-[#C8553D]" aria-hidden="true" />
-            <span>Fee Simulator</span>
           </Link>
           <Link
             href="#enquiry"

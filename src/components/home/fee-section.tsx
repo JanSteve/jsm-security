@@ -1,7 +1,6 @@
-"use client";
-
 import React from "react";
-import { FeeCalculator } from "./fee-calculator";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export function FeeSection() {
   return (
@@ -26,7 +25,24 @@ export function FeeSection() {
           </p>
         </div>
 
-        <FeeCalculator />
+        <div className="bg-[#F6F3EE] border border-[#0E1116]/10 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="space-y-2 text-xs sm:text-sm text-[#525866]">
+            <p className="text-[#0E1116] font-semibold">
+              Role Range: ₹15 LPA to ₹1 Cr per annum
+            </p>
+            <p>
+              Example at ₹25 LPA CTC: <strong className="text-[#C8553D] tabular-nums">₹2,00,000–₹2,08,250 + GST</strong>
+            </p>
+          </div>
+
+          <Link
+            href="#enquiry"
+            className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#0E1116] text-white text-xs sm:text-sm font-semibold hover:bg-[#C8553D] transition-colors shrink-0"
+          >
+            <span>Request Corporate Terms</span>
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );
