@@ -190,8 +190,8 @@ export async function POST(req: NextRequest) {
           `• *Contingency Placement Fee:* Standard corporate percentage invoiced strictly on candidate Day 1 onboarding\n` +
           `• *Payment Terms:* Net 15 days credit\n` +
           `• *Replacement Assurance:* 90-day free candidate replacement warranty\n\n` +
-          `Simulate fees on our interactive calculator:\n` +
-          `👉 https://www.jsmintegratedservices.com/#fee-calculator`
+          `View our fee terms:\n` +
+          `👉 https://www.jsmintegratedservices.com/#fee-model`
         );
       } else if (data === "cmd_states") {
         await sendTelegramMessage(
@@ -281,7 +281,7 @@ export async function POST(req: NextRequest) {
       `   VP Operations, Head of Engineering / CTO, CHRO, General Counsel\n\n` +
       `3. *Executive & C-Suite (₹50L – ₹1 Cr)*\n` +
       `   CEOs, COOs, Managing Directors, Board Advisors\n\n` +
-      `👉 Details & Calculator: https://www.jsmintegratedservices.com/#roles`
+      `👉 Roles & Coverage: https://www.jsmintegratedservices.com/#who-we-help`
     );
     return NextResponse.json({ ok: true });
   }

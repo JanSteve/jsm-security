@@ -14,7 +14,7 @@ const FeeSection = dynamic(
       <div
         className="py-16 bg-white border-b border-[#0E1116]/10 min-h-[420px] flex items-center justify-center"
         aria-busy="true"
-        aria-label="Loading fee simulator"
+        aria-label="Loading fee section"
       >
         <div className="w-8 h-8 rounded-full border-2 border-[#1F4E5F] border-t-transparent animate-spin" />
       </div>
