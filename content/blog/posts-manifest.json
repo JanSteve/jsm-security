@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-11T04:41:21.868Z",
-  "totalPosts": 94,
+  "lastUpdated": "2026-12-11T21:46:56.548Z",
+  "totalPosts": 95,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 6,
-    "stepIndex": 124
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 3,
+    "stepIndex": 125
   },
   "posts": [
     {
@@ -1015,6 +1015,17 @@
       "location": "delhi",
       "wordCount": 1857,
       "filePath": "content/blog/automation-tech-park-delhi-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "talent-textile-trichy-operations-guide",
+      "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Textile Processing & Garment Export Mills in Tiruchirappalli (Trichy)",
+      "date": "2026-12-11",
+      "category": "Talent Acquisition",
+      "cluster": "talent",
+      "location": "trichy",
+      "wordCount": 1802,
+      "filePath": "content/blog/talent-textile-trichy-operations-guide.md",
       "published": true
     }
   ]
