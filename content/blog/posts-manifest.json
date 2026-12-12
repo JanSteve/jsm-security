@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-11T21:46:56.548Z",
-  "totalPosts": 95,
+  "lastUpdated": "2026-12-12T11:45:30.070Z",
+  "totalPosts": 96,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 3,
-    "stepIndex": 125
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 7,
+    "nextVerticalIndex": 0,
+    "stepIndex": 126
   },
   "posts": [
     {
@@ -1026,6 +1026,17 @@
       "location": "trichy",
       "wordCount": 1802,
       "filePath": "content/blog/talent-textile-trichy-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "cctv-logistics-bangalore-operations-guide",
+      "title": "Industrial CCTV Surveillance & Access Control Architecture for Multi-Modal Warehousing & Logistics Parks in Bangalore",
+      "date": "2026-12-12",
+      "category": "CCTV & Access Control",
+      "cluster": "cctv",
+      "location": "bangalore",
+      "wordCount": 1796,
+      "filePath": "content/blog/cctv-logistics-bangalore-operations-guide.md",
       "published": true
     }
   ]
