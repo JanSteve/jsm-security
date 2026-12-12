@@ -113,10 +113,10 @@ export async function POST(req: NextRequest) {
       }
     }
 
-    // 7. Target Notification Recipients (Primary: contact@jsmintegratedservices.com & jsmintegratedservices@outlook.com)
+    // 7. Target Notification Recipients (Primary: contact@jsmintegratedservices.com)
     const targetRecipients = process.env.CONTACT_NOTIFICATION_EMAIL
-      ? [process.env.CONTACT_NOTIFICATION_EMAIL, 'jsmintegratedservices@outlook.com']
-      : ['contact@jsmintegratedservices.com', 'jsmintegratedservices@outlook.com', 'sales@jsmintegratedservices.com'];
+      ? Array.from(new Set([process.env.CONTACT_NOTIFICATION_EMAIL.trim(), 'contact@jsmintegratedservices.com']))
+      : ['contact@jsmintegratedservices.com'];
 
     // 8. HTML Notification Template for JSM Executive Desk
     const htmlEmail = `
@@ -222,7 +222,7 @@ export async function POST(req: NextRequest) {
 
             <div class="footer">
               Submitted on ${timestamp} via jsmintegratedservices.com<br>
-              JSM Integrated Services • Tiruchirappalli Headquarters • Tamil Nadu
+              JSM Integrated Services • Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli 620021, Tamil Nadu
             </div>
           </div>
         </body>
@@ -278,31 +278,31 @@ Sent from jsmintegratedservices.com
               <p>Thank you for initiating your corporate requirement with JSM Integrated Services. Your enquiry has been registered under ticket reference <strong>${ticketRef}</strong>.</p>
               
               <div class="card">
-                <span class="badge">Mandate Registration</span><br>
-                <strong>Service Domain:</strong> ${service || 'Executive Talent Acquisition'}<br>
+                <span class="badge">Enquiry Registration</span><br>
+                <strong>Service Domain:</strong> ${service || 'Senior Leadership Hiring'}<br>
                 ${company ? `<strong>Company:</strong> ${company}<br>` : ''}
                 ${roleBand ? `<strong>Target CTC Band:</strong> ${roleBand}<br>` : ''}
-                <strong>Operational Corridor:</strong> ${location || 'South / West India'}<br>
-                <strong>Commercial Model:</strong> 100% Contingency (₹0 Advance, 8.33% Placement Fee upon Joining, 90-Day Free Replacement Guarantee)
+                <strong>Coverage:</strong> ${location || 'Pan-India'}<br>
+                <strong>Commercial Terms:</strong> ₹0 upfront, 8% to 8.33% of first-year CTC (paid by company only; candidates never pay), Day 1 invoice (Net 15), 90-day free replacement
               </div>
 
-              <h3 style="font-size: 15px; color: #0E1116; margin-top: 20px;">Immediate Next Steps:</h3>
+              <h3 style="font-size: 15px; color: #0E1116; margin-top: 20px;">Next Steps:</h3>
               <ol style="padding-left: 20px; margin: 10px 0;">
-                <li><strong>Mandate Review:</strong> Our Senior Principal Consultant is calibrating your requirement against our active, pre-vetted executive talent pipeline.</li>
-                <li><strong>Exploratory Call:</strong> You will receive a direct briefing within <strong>30 to 60 minutes</strong> to discuss matching candidate availability and notice periods.</li>
-                <li><strong>Confidential Dossiers:</strong> We present 3 pre-screened blind finalist dossiers with zero advance financial commitment.</li>
+                <li><strong>Desk Review:</strong> Our desk is reviewing your submission.</li>
+                <li><strong>Direct Response:</strong> We will respond within <strong>one working day</strong> (Mon–Sat, 9:00 AM–7:00 PM IST).</li>
+                <li><strong>Confidential Dossiers:</strong> Candidate profiles are shared as blind dossiers first; name and contact details are shared only after signed agreement and candidate permission.</li>
               </ol>
 
-              <p style="margin-top: 24px;">For urgent executive queries, connect directly with our desk:</p>
+              <p style="margin-top: 24px;">For direct enquiries:</p>
               <p>
-                📞 <strong>Direct Desk:</strong> <a href="tel:+919080863448" style="color: #1F4E5F; text-decoration: none;">+91 90808 63448</a><br>
-                ✉️ <strong>Executive Inbox:</strong> <a href="mailto:jsmintegratedservices@outlook.com" style="color: #1F4E5F; text-decoration: none;">jsmintegratedservices@outlook.com</a><br>
+                📞 <strong>Phone:</strong> <a href="tel:+919080863448" style="color: #1F4E5F; text-decoration: none;">+91 90808 63448</a><br>
+                ✉️ <strong>Email:</strong> <a href="mailto:contact@jsmintegratedservices.com" style="color: #1F4E5F; text-decoration: none;">contact@jsmintegratedservices.com</a><br>
                 🌐 <strong>Website:</strong> <a href="https://jsmintegratedservices.com" style="color: #1F4E5F; text-decoration: none;">jsmintegratedservices.com</a>
               </p>
             </div>
             <div class="footer">
-              JSM Integrated Services • Executive Talent Acquisition & Enterprise Operations<br>
-              Headquarters: Tiruchirappalli, Tamil Nadu • Regional Coverage: Chennai, Hosur, Coimbatore, Bengaluru, Pune
+              JSM Integrated Services • Senior Leadership Hiring (₹15 LPA – ₹1 Cr)<br>
+              Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli 620021, Tamil Nadu • Pan-India Coverage
             </div>
           </div>
         </body>
@@ -313,13 +313,13 @@ Sent from jsmintegratedservices.com
 Thank you for reaching out to JSM Integrated Services.
 Reference: ${ticketRef}
 
-We have registered your requirement:
-- Service: ${service || 'Executive Talent Acquisition'}
-${company ? `- Company: ${company}\n` : ''}${roleBand ? `- Target Band: ${roleBand}\n` : ''}- Location: ${location || 'South / West India'}
-- Commercial Terms: 100% Contingency (₹0 Advance, 8.33% Fee on Joining, 90-Day Free Replacement)
+We have registered your enquiry:
+- Service: ${service || 'Senior Leadership Hiring'}
+${company ? `- Company: ${company}\n` : ''}${roleBand ? `- Target Band: ${roleBand}\n` : ''}- Location: ${location || 'Pan-India'}
+- Commercial Terms: ₹0 upfront, 8% to 8.33% of first-year CTC (paid by company only; candidates never pay), Day 1 invoice (Net 15), 90-day free replacement.
 
-Our Senior Principal Consultant will connect with you within 30 to 60 minutes.
-Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
+Our desk will respond within one working day (Mon–Sat, 9:00 AM–7:00 PM IST).
+Direct Desk: +91 90808 63448 | contact@jsmintegratedservices.com
     `.trim();
 
     const resendApiKey = process.env.RESEND_API_KEY;
@@ -354,9 +354,9 @@ Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
             },
             body: JSON.stringify({
               from: 'JSM Executive Desk <contact@jsmintegratedservices.com>',
-              reply_to: 'jsmintegratedservices@outlook.com',
+              reply_to: 'contact@jsmintegratedservices.com',
               to: [email],
-              subject: `Mandate Received: ${service} [${ticketRef}] — JSM Integrated Services`,
+              subject: `Enquiry Received: ${service} [${ticketRef}] — JSM Integrated Services`,
               text: prospectTextEmail,
               html: prospectHtmlEmail,
             }),
@@ -369,6 +369,9 @@ Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
             referenceId: ticketRef,
             message: 'Enquiry received successfully. Our executive desk will respond within one working day.',
           });
+        } else {
+          const errBody = await res.text().catch(() => '');
+          console.error(`Resend API error (${res.status}):`, errBody);
         }
       } catch (err) {
         console.warn('Resend primary dispatch failed, falling back to SMTP:', err);
@@ -405,8 +408,8 @@ Direct Desk: +91 90808 63448 | jsmintegratedservices@outlook.com
           transporter.sendMail({
             from: `"JSM Executive Desk" <${process.env.OUTLOOK_EMAIL}>`,
             to: email,
-            replyTo: 'jsmintegratedservices@outlook.com',
-            subject: `Mandate Received: ${service} [${ticketRef}] — JSM Integrated Services`,
+            replyTo: 'contact@jsmintegratedservices.com',
+            subject: `Enquiry Received: ${service} [${ticketRef}] — JSM Integrated Services`,
             text: prospectTextEmail,
             html: prospectHtmlEmail,
           }).catch((err) => console.warn('SMTP prospect nurture email failed:', err));

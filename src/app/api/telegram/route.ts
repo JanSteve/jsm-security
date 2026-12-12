@@ -154,57 +154,56 @@ export async function POST(req: NextRequest) {
         await sendTelegramMessage(
           token,
           chatId,
-          `*💼 Hire Executive & Senior Talent (₹12 LPA to ₹1 Cr)*\n\n` +
-          `JSM operates as a pure mediator on a *100% contingency success model*:\n` +
-          `• *Zero Upfront Retainers* — Pay only when your candidate joins\n` +
-          `• *3 Vetted Finalists* delivered within 7 business days\n` +
-          `• *90-Day Free Replacement Guarantee*\n\n` +
-          `To initiate a search mandate, please reply directly with:\n` +
+          `*💼 Hire Senior Leadership Talent (₹15 LPA to ₹1 Cr)*\n\n` +
+          `JSM operates on a *pure contingency model* across Pan-India:\n` +
+          `• *₹0 Upfront Retainer* — Fee is 8% to 8.33% of first-year CTC\n` +
+          `• *3 Blind Dossiers* delivered in 7 business days\n` +
+          `• *Day 1 Invoice (Net 15)* & *90-Day Free Replacement*\n\n` +
+          `To initiate a search mandate, please reply with:\n` +
           `1. Your Name & Company\n` +
-          `2. Target Role & Compensation Band (e.g., ₹25L–₹50L)\n` +
+          `2. Target Role & CTC Band (₹15–25L, ₹25–50L, or ₹50L–₹1 Cr)\n` +
           `3. Location / State\n` +
-          `4. Phone number or email\n\n` +
-          `_Our executive recruitment desk will connect with you within 24 business hours._`
+          `4. Phone number or corporate email\n\n` +
+          `_Our desk will respond within one working day._`
         );
       } else if (data === "cmd_candidate") {
         await sendTelegramMessage(
           token,
           chatId,
-          `*📄 Submit Senior Candidate Profile*\n\n` +
-          `We place senior professionals (₹12 LPA to ₹1 Cr) across South and West India in confidential roles.\n\n` +
-          `To submit your profile for confidential leadership mandates, reply with:\n` +
-          `1. Your Full Name\n` +
-          `2. Current Designation & Industry\n` +
+          `*📄 Submit Senior Candidate Profile (Free)*\n\n` +
+          `For retired Indian Defence Services officers (Army, Navy, Air Force — 25+ years of service) and senior corporate leaders (*₹15 LPA to ₹1 Cr*, Pan-India).\n\n` +
+          `*Registration is free. Candidates never pay.*\n` +
+          `Your profile is shared first as a blind dossier; your name and contact details are shared only with your permission.\n\n` +
+          `Reply with:\n` +
+          `1. Full Name & Service/Corporate Background\n` +
+          `2. Target Role (e.g., Plant Head, Operations, Admin, Facilities, CSO, Logistics)\n` +
           `3. Total Years of Experience\n` +
-          `4. Current & Expected CTC\n` +
-          `5. Preferred States (TN, KA, MH, DL, MP, GJ)\n` +
-          `6. Mobile number / LinkedIn URL\n\n` +
-          `_All submissions are treated with strict executive confidentiality._`
+          `4. Expected CTC & Preferred Locations\n` +
+          `5. Mobile number / Email\n\n` +
+          `_Contact: contact@jsmintegratedservices.com_`
         );
       } else if (data === "cmd_fees") {
         await sendTelegramMessage(
           token,
           chatId,
-          `*💰 JSM Commercial Fee Architecture*\n\n` +
-          `• *Upfront Advance:* ₹0 (Zero upfront exposure)\n` +
-          `• *Contingency Placement Fee:* Standard corporate percentage invoiced strictly on candidate Day 1 onboarding\n` +
-          `• *Payment Terms:* Net 15 days credit\n` +
-          `• *Replacement Assurance:* 90-day free candidate replacement warranty\n\n` +
-          `View our fee terms:\n` +
+          `*💰 JSM Commercial Fee Terms*\n\n` +
+          `• *Upfront Retainer:* ₹0\n` +
+          `• *Placement Fee:* 8% to 8.33% of first-year CTC (paid by company only; candidates never pay)\n` +
+          `• *Invoicing:* Day 1 of onboarding, Net 15\n` +
+          `• *Replacement:* 90-day free replacement guarantee\n\n` +
+          `View full fee terms:\n` +
           `👉 https://www.jsmintegratedservices.com/#fee-model`
         );
       } else if (data === "cmd_states") {
         await sendTelegramMessage(
           token,
           chatId,
-          `*📍 Active Practice Footprint (6 Focus States)*\n\n` +
-          `1. *Tamil Nadu* — Central Command HQ (Chennai, Coimbatore, Trichy, Hosur)\n` +
-          `2. *Karnataka* — Bengaluru Tech & Manufacturing Corridor\n` +
-          `3. *Maharashtra* — Mumbai BFSI & Pune Automotive Hub\n` +
-          `4. *Delhi NCR* — Enterprise SaaS & Corporate Headquarters\n` +
-          `5. *Gujarat* — Ahmedabad & Vadodara Industrial Belt\n` +
-          `6. *Madhya Pradesh* — Indore & Pithampur Industrial Corridor\n\n` +
-          `👉 https://www.jsmintegratedservices.com/#roles`
+          `*📍 Pan-India Coverage*\n\n` +
+          `• *South:* Tamil Nadu, Karnataka, Telangana, Kerala, Andhra Pradesh\n` +
+          `• *West:* Maharashtra, Gujarat, Goa\n` +
+          `• *North:* Delhi NCR, Haryana, Uttar Pradesh, Punjab, Rajasthan\n` +
+          `• *East, Central & North-East:* West Bengal, Odisha, Madhya Pradesh, Chhattisgarh & North-East states\n\n` +
+          `👉 https://www.jsmintegratedservices.com/#who-we-help`
         );
       }
     }
@@ -234,7 +233,7 @@ export async function POST(req: NextRequest) {
         token,
         chatId,
         `👋 Welcome ${welcomeName} to the group!\n\n` +
-        `This community is supported by *JSM Integrated Services* — Executive Talent Mediator for ₹12 LPA to ₹1 Cr leadership roles across South and West India.\n\n` +
+        `This community is supported by *JSM Integrated Services* — Senior Leadership Hiring (₹15 LPA to ₹1 Cr) across Pan-India, including retired Indian Defence officers.\n\n` +
         `Looking to hire senior talent or explore leadership opportunities? Click below to connect with our desk directly:`,
         getMainKeyboard()
       );
@@ -248,11 +247,11 @@ export async function POST(req: NextRequest) {
       token,
       chatId,
       `🎯 *Welcome to JSM Integrated Services Executive Desk*\n\n` +
-      `We act as the confidential talent mediator between leading enterprises and proven senior leadership talent (*₹12 LPA to ₹1 Cr*) across Tamil Nadu, Karnataka, Maharashtra, Delhi, Madhya Pradesh, and Gujarat.\n\n` +
-      `*Our Core Guarantees:*\n` +
-      `✅ *Zero Upfront Retainers* (100% Contingency Success Model)\n` +
-      `✅ *Vetted Finalists in 7 Days*\n` +
-      `✅ *90-Day Free Replacement Policy*\n\n` +
+      `We connect formal-sector organisations across *Pan-India* with senior leaders (*₹15 LPA to ₹1 Cr*), including retired Indian Army, Navy & Air Force officers (25+ years of service).\n\n` +
+      `*Key Terms:*\n` +
+      `✅ *₹0 Upfront Retainer* (8%–8.33% fee paid by company only)\n` +
+      `✅ *3 Blind Dossiers in 7 Business Days*\n` +
+      `✅ *90-Day Free Replacement* | *Candidates Never Pay*\n\n` +
       `How can our executive recruitment desk assist you today?`,
       getMainKeyboard()
     );
@@ -264,7 +263,7 @@ export async function POST(req: NextRequest) {
     await sendTelegramMessage(
       token,
       chatId,
-      `*💼 Executive Search & Senior Hiring Intake*\n\nPlease reply with your requirement (Company, Target Role Band, Location, Phone Number) and our desk will contact you within 24 hours.`
+      `*💼 Senior Leadership Hiring Intake*\n\nPlease reply with your requirement (Company, Target Role, CTC Band, Location, Phone/Email) and our desk will respond within one working day.`
     );
     return NextResponse.json({ ok: true });
   }
@@ -274,13 +273,10 @@ export async function POST(req: NextRequest) {
     await sendTelegramMessage(
       token,
       chatId,
-      `*🎯 Roles & Compensation Horizons Mediated by JSM:*\n\n` +
-      `1. *Mid-Senior Leadership (₹12L – ₹25L)*\n` +
-      `   Plant & Operations Managers, Tech Architects, Regional Sales Heads\n\n` +
-      `2. *Functional Heads & Directors (₹25L – ₹50L)* [Highest Demand]\n` +
-      `   VP Operations, Head of Engineering / CTO, CHRO, General Counsel\n\n` +
-      `3. *Executive & C-Suite (₹50L – ₹1 Cr)*\n` +
-      `   CEOs, COOs, Managing Directors, Board Advisors\n\n` +
+      `*🎯 Roles & CTC Bands (₹15 LPA – ₹1 Cr):*\n\n` +
+      `1. *₹15–25 LPA:* Head of Security, Facilities, Admin & Training\n` +
+      `2. *₹25–50 LPA:* Plant Head, Chief Security Officer, Head of Operations & Logistics\n` +
+      `3. *₹50 LPA–₹1 Cr:* COO, CEO & Executive Leadership\n\n` +
       `👉 Roles & Coverage: https://www.jsmintegratedservices.com/#who-we-help`
     );
     return NextResponse.json({ ok: true });
@@ -294,7 +290,7 @@ export async function POST(req: NextRequest) {
       chatId,
       `✅ *Thank you, ${senderName}! Your message has been received by JSM Executive Desk.*\n\n` +
       `Reference ID: \`JSM-TG-${Math.floor(1000 + Math.random() * 9000)}\`\n` +
-      `Our recruitment director will review your details and connect within 24 business hours.\n\n` +
+      `Our desk will review your details and respond within one working day.\n\n` +
       `For urgent CXO mandates, call directly at [+91 90808 63448](tel:+919080863448).`,
       getMainKeyboard()
     );
