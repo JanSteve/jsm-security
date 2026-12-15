@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-14T08:42:37.205Z",
-  "totalPosts": 99,
+  "lastUpdated": "2026-12-15T06:20:03.715Z",
+  "totalPosts": 100,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 7,
-    "stepIndex": 129
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 4,
+    "stepIndex": 130
   },
   "posts": [
     {
@@ -1070,6 +1070,17 @@
       "location": "chennai",
       "wordCount": 1842,
       "filePath": "content/blog/automation-healthcare-chennai-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "talent-infrastructure-bangalore-operations-guide",
+      "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Civil Aviation, Transit Terminals & Public Infrastructure in Bangalore",
+      "date": "2026-12-15",
+      "category": "Talent Acquisition",
+      "cluster": "talent",
+      "location": "bangalore",
+      "wordCount": 1789,
+      "filePath": "content/blog/talent-infrastructure-bangalore-operations-guide.md",
       "published": true
     }
   ]
