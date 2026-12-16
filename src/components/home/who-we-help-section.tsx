@@ -57,7 +57,7 @@ export function WhoWeHelpSection() {
             Sectors, senior roles, and Pan-India coverage
           </h2>
           <p className="text-sm sm:text-base text-[#525866] leading-relaxed">
-            We place experienced corporate leaders and retired Army, Navy, and Air Force officers (25+ years of service) in ₹15 LPA to ₹1 Cr roles across India.
+            We place senior corporate leaders and retired Army, Navy, and Air Force officers (20+ years of service) in ₹15 LPA to ₹1 Cr roles across India.
           </p>
         </div>
 

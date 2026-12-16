@@ -38,15 +38,15 @@ const DOSSIER_PROFILES: DossierRole[] = [
     tabLabel: "CSO / Head of Admin",
     designation: "Chief Security Officer / Head of Administration",
     compensation: "₹25 LPA – ₹45 LPA",
-    experience: "25+ Years Retired Indian Defence Services Officer",
+    experience: "20+ Years Retired Indian Defence Services Officer",
     sectors: "Aviation · Logistics · PSUs · Schools, Colleges & Hospitals",
     confidentialId: "SPECIMEN-DEF-02",
     highlights: [
-      "Retired Army, Navy, or Air Force officer with 25+ years of service",
+      "Retired Army, Navy, or Air Force officer with 20+ years of service",
       "Facility administration, physical security, and crisis governance",
       "Identity and contact details disclosed only with candidate permission",
     ],
-    status: "Illustrative Specimen (25+ Yrs Defence)",
+    status: "Illustrative Specimen (20+ Yrs Defence)",
   },
   {
     id: "csuite-coo",

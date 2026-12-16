@@ -52,7 +52,7 @@ const BROADCAST_TEMPLATES = [
       `• Head of Administration & Head of Facilities\n` +
       `• Chief Security Officer & Head of Security\n` +
       `• Head of Logistics, Head of Training, COO & CEO\n\n` +
-      `*For Retired Indian Defence Officers (Army, Navy, Air Force — 25+ Yrs Service):*\n` +
+      `*For Retired Indian Defence Officers (Army, Navy, Air Force — 20+ Yrs Service):*\n` +
       `✅ *Candidate Registration is Free* — Candidates never pay\n` +
       `✅ *Blind Dossier First* — Name & contact shared only with your permission\n\n` +
       `*For Employers:*\n` +
@@ -78,7 +78,7 @@ const BROADCAST_TEMPLATES = [
       `3️⃣ *Placement Fee:* Paid strictly by the hiring company only after joining (disclosed on employer enquiry)\n` +
       `4️⃣ *Invoicing:* After joining period (Net 15)\n` +
       `5️⃣ *Replacement:* 90-day free replacement guarantee\n\n` +
-      `*Defence personnel & candidates never pay.* Retired Defence officers (25+ yrs) & corporate leaders can register free:`,
+      `*Defence personnel & candidates never pay.* Retired Defence officers (20+ yrs) & corporate leaders can register free:`,
     buttons: [
       [
         { text: "💼 Submit Employer Enquiry", url: "https://www.jsmintegratedservices.com/#enquiry" },
@@ -92,7 +92,7 @@ const BROADCAST_TEMPLATES = [
   {
     title: "🎖️ Retired Defence Officers & Senior Leaders: ₹15 LPA to ₹1 Cr Opportunities",
     text: `*🎖️ Senior Leadership & Defence Transition Desk (Pan-India)*\n\n` +
-      `JSM connects retired Indian Defence Services officers (Army, Navy, Air Force — 25+ years of service) and senior corporate leaders with formal-sector organisations.\n\n` +
+      `JSM connects retired Indian Defence Services officers (Army, Navy, Air Force — 20+ years of service) and senior corporate leaders with formal-sector organisations.\n\n` +
       `*Sectors Served:*\n` +
       `Schools, Colleges, Hospitals, Hotels, Manufacturing Industries, Chemical Industries, Logistics, Aviation, Real Estate & PSUs.\n\n` +
       `*Compensation Bands:*\n` +

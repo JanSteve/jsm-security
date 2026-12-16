@@ -6,6 +6,7 @@ import { brandData } from "@/data/brand";
 import { HeroSection } from "@/components/home/hero-section";
 import { WhoWeHelpSection } from "@/components/home/who-we-help-section";
 import { ProcessSection } from "@/components/home/process-section";
+import { QuickContactCookie } from "@/components/home/quick-contact-cookie";
 
 const ModelComparisonMatrix = dynamic(
   () => import("@/components/home/model-comparison-matrix").then((mod) => mod.ModelComparisonMatrix),
@@ -110,7 +111,7 @@ function generateStructuredData() {
         },
         "image": `${domain}/images/jsm_logo_black.png`,
         "description":
-          "Pan-India senior leadership recruitment for ₹15 LPA to ₹1 Cr roles, including retired Indian Army, Navy, and Air Force officers with 25+ years of service.",
+          "Pan-India senior leadership recruitment for ₹15 LPA to ₹1 Cr roles, including retired Indian Army, Navy, and Air Force officers with 20+ years of service.",
         "telephone": "+91 90808 63448",
         "email": "contact@jsmintegratedservices.com",
         "currenciesAccepted": "INR",
@@ -308,6 +309,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* 6. Quick Contact Cookie Card */}
+      <QuickContactCookie />
     </div>
   );
 }

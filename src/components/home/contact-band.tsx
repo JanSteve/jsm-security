@@ -36,7 +36,7 @@ export function ContactBand() {
               Ready to hire or explore confidential senior roles?
             </h2>
             <p className="text-sm sm:text-base font-sans text-white/85 max-w-xl leading-relaxed">
-              We connect hiring leaders, senior executives, and retired Indian Defence officers (25+ years of service) across Pan-India — South, North, West, and East zones.
+              We connect hiring leaders, senior executives, and retired Indian Defence officers (20+ years of service) across Pan-India — South, North, West, and East zones.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-3">

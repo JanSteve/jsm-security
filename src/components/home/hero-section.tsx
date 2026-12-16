@@ -37,7 +37,7 @@ export function HeroSection() {
 
         {/* 2. One Short Paragraph */}
         <p className="font-sans text-base sm:text-lg text-[#525866] max-w-2xl mx-auto text-pretty leading-relaxed mb-7">
-          JSM Integrated Services connects formal-sector employers across India with senior corporate leaders and retired Indian Defence Services officers (25+ years of service).
+          We connect companies across India with senior leaders and retired Army, Navy, and Air Force officers (20+ years of service).
         </p>
 
         {/* 3. Four Facts Only (Static, Immediate) */}

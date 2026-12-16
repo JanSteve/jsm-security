@@ -171,7 +171,7 @@ export async function POST(req: NextRequest) {
           token,
           chatId,
           `*📄 Submit Senior Candidate Profile (Free)*\n\n` +
-          `For retired Indian Defence Services officers (Army, Navy, Air Force — 25+ years of service) and senior corporate leaders (*₹15 LPA to ₹1 Cr*, Pan-India).\n\n` +
+          `For retired Indian Defence Services officers (Army, Navy, Air Force — 20+ years of service) and senior corporate leaders (*₹15 LPA to ₹1 Cr*, Pan-India).\n\n` +
           `*Registration is free. Candidates never pay.*\n` +
           `Your profile is shared first as a blind dossier; your name and contact details are shared only with your permission.\n\n` +
           `Reply with:\n` +
@@ -247,7 +247,7 @@ export async function POST(req: NextRequest) {
       token,
       chatId,
       `🎯 *Welcome to JSM Integrated Services Executive Desk*\n\n` +
-      `We connect formal-sector organisations across *Pan-India* with senior leaders (*₹15 LPA to ₹1 Cr*), including retired Indian Army, Navy & Air Force officers (25+ years of service).\n\n` +
+      `We connect formal-sector organisations across *Pan-India* with senior leaders (*₹15 LPA to ₹1 Cr*), including retired Indian Army, Navy & Air Force officers (20+ years of service).\n\n` +
       `*Key Terms:*\n` +
       `✅ *₹0 Upfront Retainer* (100% Free for Defence Personnel & Candidates)\n` +
       `✅ *3 Blind Dossiers in 7 Business Days*\n` +
