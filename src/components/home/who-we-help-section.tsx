@@ -57,7 +57,7 @@ export function WhoWeHelpSection() {
             Sectors, senior roles, and Pan-India coverage
           </h2>
           <p className="text-sm sm:text-base text-[#525866] leading-relaxed">
-            Headquartered in Tiruchirappalli and operating Pan-India, we place senior corporate leaders and retired Army, Navy, and Air Force officers (20+ years of service) in ₹15 LPA to ₹1 Cr roles.
+            Headquartered in Tiruchirappalli and operating Pan-India, we connect private and government/PSU organisations with senior &amp; junior leadership talent and retired Army, Navy, and Air Force officers (20+ years of service).
           </p>
         </div>
 

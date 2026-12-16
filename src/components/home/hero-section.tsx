@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowRight, ShieldCheck } from "lucide-react";
 import { DotPattern } from "@/components/ui/dot-pattern";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
-import { ExecutiveDossierCard } from "./executive-dossier-card";
 
 const HERO_FACTS = [
   { label: "Upfront Retainer", value: "₹0" },
@@ -32,12 +31,12 @@ export function HeroSection() {
       <div className="max-w-[1180px] w-[92%] mx-auto text-center px-4 sm:px-6 relative z-10">
         {/* 1. Headline */}
         <h1 className="font-heading font-bold text-[#0E1116] text-[clamp(2.2rem,4.4vw+0.75rem,3.85rem)] leading-[1.08] tracking-[-0.03em] max-w-4xl mx-auto text-balance mb-5">
-          Senior Leadership Hiring for ₹15 LPA to ₹1 Cr Roles, Pan-India
+          Senior &amp; Junior Leadership Hiring, Pan-India
         </h1>
 
         {/* 2. One Short Paragraph */}
         <p className="font-sans text-base sm:text-lg text-[#525866] max-w-2xl mx-auto text-pretty leading-relaxed mb-7">
-          We connect companies across India with senior leaders and retired Army, Navy, and Air Force officers (20+ years of service).
+          We connect private companies and government/PSU organisations across India with senior &amp; junior leaders and retired Indian Defence Services officers (20+ years of service).
         </p>
 
         {/* 3. Four Facts Only (Static, Immediate) */}
@@ -64,7 +63,7 @@ export function HeroSection() {
         </p>
 
         {/* 5. CTAs */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-10">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
           <Link href="#enquiry" className="w-full sm:w-auto block">
             <ShimmerButton className="w-full sm:w-auto gap-2 px-7 py-3.5 text-sm sm:text-base font-medium shadow-sm">
               <span>Hire Senior Talent</span>
@@ -78,9 +77,6 @@ export function HeroSection() {
             <span>Submit Candidate Profile</span>
           </Link>
         </div>
-
-        {/* 6. Static Blind Dossier Specimen */}
-        <ExecutiveDossierCard />
       </div>
     </section>
   );

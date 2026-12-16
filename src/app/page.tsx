@@ -277,8 +277,14 @@ export default function Home() {
                 <Mail className="w-4 h-4 text-[#C8553D] shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
                   <span className="text-[#525866] block text-xs">Email</span>
-                  <a href="mailto:contact@jsmintegratedservices.com" className="font-semibold text-[#0E1116] hover:text-[#C8553D] break-all">
+                  <a href="mailto:contact@jsmintegratedservices.com" className="font-semibold text-[#0E1116] hover:text-[#C8553D] break-all block">
                     contact@jsmintegratedservices.com
+                  </a>
+                  <a href="mailto:info@jsmintegratedservices.com" className="text-xs text-[#525866] hover:text-[#C8553D] break-all block mt-1">
+                    info@jsmintegratedservices.com
+                  </a>
+                  <a href="mailto:help@jsmintegratedservices.com" className="text-xs text-[#525866] hover:text-[#C8553D] break-all block mt-0.5">
+                    help@jsmintegratedservices.com
                   </a>
                 </div>
               </div>

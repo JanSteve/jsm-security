@@ -113,16 +113,23 @@ export async function POST(req: NextRequest) {
       }
     }
 
-    // 7. Target Notification Recipients (Primary: contact@jsmintegratedservices.com & jsmintegratedservices@outlook.com)
+    // 7. Target Notification Recipients (contact@, info@, help@ + Outlook)
     const targetRecipients = process.env.CONTACT_NOTIFICATION_EMAIL
       ? Array.from(
           new Set([
             process.env.CONTACT_NOTIFICATION_EMAIL.trim(),
             'contact@jsmintegratedservices.com',
+            'info@jsmintegratedservices.com',
+            'help@jsmintegratedservices.com',
             'jsmintegratedservices@outlook.com',
           ])
         )
-      : ['contact@jsmintegratedservices.com', 'jsmintegratedservices@outlook.com'];
+      : [
+          'contact@jsmintegratedservices.com',
+          'info@jsmintegratedservices.com',
+          'help@jsmintegratedservices.com',
+          'jsmintegratedservices@outlook.com',
+        ];
 
     // 8. HTML Notification Template for JSM Executive Desk
     const isEmployerEnquiry = service === 'talent-acquisition';
