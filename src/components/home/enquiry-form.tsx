@@ -859,9 +859,9 @@ export function EnquiryForm({
                 className="mt-1 h-4 w-4 rounded border-[#0E1116]/30 text-[#1F4E5F] focus:ring-[#C8553D]"
               />
               <span>
-                <strong>Optional Paid Candidate Readiness Module:</strong> Add{" "}
-                <strong>3-round mock interview preparation</strong> (how companies work, role prep) &amp;{" "}
-                <strong>executive resume packaging</strong>.{" "}
+                <strong>Optional Paid Candidate Package:</strong> Add{" "}
+                <strong>3-round mock interviews</strong>, <strong>resume building</strong> &amp;{" "}
+                <strong>demo company walkthroughs</strong>.{" "}
                 <span className="text-[#525866]">(Not required for free job placement or direct interviews.)</span>
               </span>
             </label>
@@ -901,6 +901,11 @@ export function EnquiryForm({
               <span>{errors.notes}</span>
             </p>
           )}
+        </div>
+
+        {/* Strong Non-Guarantee & Bridging Source Disclaimer before Submission */}
+        <div className="p-3.5 rounded-xl bg-[#F6F3EE] border border-[#0E1116]/15 text-xs text-[#374151] leading-relaxed">
+          <strong className="text-[#0E1116]">Important Disclaimer (Employers &amp; Candidates):</strong> JSM Integrated Services acts strictly as a <strong>bridging source</strong> connecting both sides so employers and candidates cross through us. Submitting this form, using our preparation package (mock interviews, resume building, demo company sessions), or attending any interview <strong>does not guarantee a job or a confirmed hire</strong>.
         </div>
 
         {/* Form Submission Actions */}

@@ -4,13 +4,13 @@ const LEADERSHIP = [
   {
     initials: "SJ",
     name: "Sweety J",
-    role: "Proprietor & Managing Director",
+    role: "Proprietor",
     line: "Leads client mandates, engagement agreements, and Tiruchirappalli-headquartered Pan-India placement governance.",
   },
   {
     initials: "AD",
     name: "Major A. Richard Devadoss (Retd.)",
-    role: "Senior Consultant",
+    role: "Consultant",
     line: "Guides senior leadership vetting and retired Army, Navy, and Air Force officer transitions.",
   },
 ] as const;

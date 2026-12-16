@@ -37,9 +37,9 @@ const FAQS: FAQItem[] = [
   },
   {
     id: "faq-confidentiality",
-    question: "How do blind dossiers and confidentiality work?",
+    question: "How do blind dossiers, MOUs, and confidentiality work?",
     answer:
-      "Candidate profiles are shared first as blind dossiers. A signed client agreement is required before dossier sharing or interviews, and a candidate's name and contact details are shared only with their permission.",
+      "Candidate profiles are shared first as blind dossiers. Both sides must sign an MOU/agreement so neither party bypasses JSM. Company identity is revealed to the candidate only after the company confirms the blind dossier and signs the MOU; candidate identity is introduced to the company only after the blind dossier is accepted and coordinated interviews through JSM are completed.",
   },
 ];
 

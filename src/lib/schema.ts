@@ -73,7 +73,7 @@ export function getUnifiedKnowledgeGraph() {
         "founder": {
           "@type": "Person",
           "name": "Sweety J",
-          "jobTitle": "Proprietor & Managing Director",
+          "jobTitle": "Proprietor",
           "image": `${domain}/images/leadership/sweety-j.jpg`,
           "worksFor": { "@id": orgId }
         },
@@ -81,7 +81,7 @@ export function getUnifiedKnowledgeGraph() {
           {
             "@type": "Person",
             "name": "Major A. Richard Devadoss (Retd.)",
-            "jobTitle": "Senior Consultant",
+            "jobTitle": "Consultant",
             "worksFor": { "@id": orgId }
           }
         ],

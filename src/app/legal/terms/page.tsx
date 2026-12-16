@@ -38,10 +38,10 @@ export default function TermsOfEngagementPage() {
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              2. Signed Agreement &amp; Blind Dossiers
+              2. Signed Mutual MOU &amp; Blind Dossiers
             </h2>
             <p>
-              JSM operates with a <strong>₹0 upfront retainer</strong> and delivers 3 pre-vetted blind dossiers in 7 business days. A signed client engagement agreement is required before full dossier disclosure or interview scheduling. Candidate names and contact details are shared only after the agreement is signed and with the candidate&apos;s permission. All interviews are coordinated through JSM.
+              JSM operates with a <strong>₹0 upfront retainer</strong> and delivers 3 pre-vetted blind dossiers in 7 business days. A <strong>signed MOU / agreement is required from both sides</strong> (the hiring company and the candidate) to prevent bypassing. The hiring company&apos;s identity is revealed to a candidate only after the company confirms the blind dossier and signs the MOU. Likewise, a candidate&apos;s full identity and contact details are introduced to the company only after the blind dossier is accepted, coordinated interviews through JSM are completed, and mutual MOUs are signed.
             </p>
           </section>
 
@@ -65,23 +65,32 @@ export default function TermsOfEngagementPage() {
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              5. 12-Month Non-Circumvention
+              5. 12-Month Non-Circumvention (Anti-Bypass)
             </h2>
             <p>
-              For a period of <strong>12 months</strong> from the date JSM introduces a candidate (whether by blind dossier or disclosed profile), the client company agrees not to bypass JSM by hiring, contracting, or engaging that candidate directly or through an affiliate without settling the applicable placement fee.
+              Under the mutual MOU, for a period of <strong>12 months</strong> from the date JSM introduces a candidate or company, neither the client company nor the candidate may bypass JSM by engaging, hiring, or contracting directly or through affiliates outside JSM&apos;s bridge without settling applicable commercial terms.
             </p>
           </section>
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              6. Governing Jurisdiction &amp; Contact
+              6. Bridging Source Only — No Guarantee of Job or Placement
+            </h2>
+            <p>
+              JSM Integrated Services acts strictly as a <strong>bridging source</strong> connecting hiring companies and candidates so both sides cross through us. Submitting an enquiry or profile, participating in mock interviews, resume building, or demo company sessions, or attending company interviews <strong>does not guarantee a job offer to any candidate or a confirmed hire to any employer</strong>. Both parties independently make final selection and joining decisions.
+            </p>
+          </section>
+
+          <section className="space-y-2">
+            <h2 className="font-heading text-xl font-medium text-[#0E1116]">
+              7. Governing Jurisdiction &amp; Contact
             </h2>
             <p>
               These terms are governed by the laws of India, subject to the jurisdiction of courts in Tiruchirappalli, Tamil Nadu.
             </p>
             <ul className="list-disc pl-5 space-y-1 text-sm text-[#0E1116]">
-              <li><strong>Proprietor &amp; Managing Director:</strong> Sweety J</li>
-              <li><strong>Senior Consultant:</strong> Major A. Richard Devadoss (Retd.)</li>
+              <li><strong>Proprietor:</strong> Sweety J</li>
+              <li><strong>Consultant:</strong> Major A. Richard Devadoss (Retd.)</li>
               <li><strong>Email:</strong> contact@jsmintegratedservices.com</li>
               <li><strong>Phone:</strong> +91 90808 63448 (Mon–Sat, 9:00 AM–7:00 PM IST)</li>
               <li><strong>Registered Office:</strong> Door No. 87, Plot No. 112, Gandhi Nagar, Kottapattu, Tiruchirappalli 620021, Tamil Nadu</li>

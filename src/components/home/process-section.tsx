@@ -12,16 +12,16 @@ const STEPS = [
   },
   {
     step: "02",
-    title: "Blind Mapping & 3 Dossiers in 7 Days",
+    title: "Blind Dossier & Mutual MOU",
     description:
-      "We source senior leaders and retired Defence officers Pan-India and deliver 3 pre-vetted blind dossiers in 7 business days. Candidate identity is shared only with permission.",
+      "We deliver 3 pre-vetted blind dossiers in 7 business days. Company details are shared with candidates only after the company confirms the blind dossier and signs the MOU; candidate identity is shared with the company only after the blind dossier is accepted and mutual MOUs are signed.",
     icon: FileText,
   },
   {
     step: "03",
-    title: "Interview, Joining & Post-Joining Support",
+    title: "Coordinated Interviews & Final Selection",
     description:
-      "All interviews are coordinated through JSM. Placement is 100% free for defence personnel and candidates; corporate commercial terms apply strictly to hiring companies after joining, backed by a 90-day free replacement guarantee.",
+      "All interviews go strictly through JSM, with initial screening conducted on behalf of the company. After final interviews conclude through us and mutual MOUs are in place to prevent bypassing, formal introduction proceeds. Placement is 100% free for defence personnel and candidates.",
     icon: ShieldCheck,
   },
 ] as const;
@@ -112,13 +112,13 @@ export function ProcessSection() {
               3-Round Mock Interview &amp; Resume Package
             </h3>
             <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
-              Candidates who want structured corporate readiness before interviews can opt for our paid preparation package: <strong>3 rounds of mock interviews</strong> (how target companies work, role expectations, and interview prep) plus <strong>executive resume &amp; profile packaging</strong> to explore civilian leadership roles.
+              Candidates who want structured corporate readiness before interviews can opt for our paid package: <strong>3 rounds of mock interviews</strong>, <strong>resume building</strong>, and <strong>demo company walkthroughs</strong> (how companies work, role expectations, and interview prep) to explore civilian leadership roles.
             </p>
           </div>
         </div>
         {/* Bridge Role & No-Job-Guarantee Disclaimer */}
         <div className="mt-6 p-4 sm:p-5 rounded-2xl bg-[#1F4E5F]/6 border border-[#1F4E5F]/20 text-xs sm:text-sm text-[#374151] leading-relaxed">
-          <strong className="text-[#0E1116]">Bridge Role &amp; Disclaimer:</strong> JSM Integrated Services acts strictly as a bridge between hiring companies and candidates so both sides connect through us. Submitting a form, attending mock or screening interviews, or interviewing with a company does <strong>not</strong> guarantee a job offer. Final selection decisions rest solely with the hiring company.
+          <strong className="text-[#0E1116]">Bridging Source &amp; Non-Guarantee Disclaimer:</strong> JSM Integrated Services acts strictly as a <strong>bridging source</strong> between hiring companies and candidates so both sides cross through us. Submitting a form, completing mock interviews or resume building, or attending company interviews does <strong>not</strong> guarantee a job offer to any candidate or a confirmed hire to any employer.
         </div>
       </div>
     </section>

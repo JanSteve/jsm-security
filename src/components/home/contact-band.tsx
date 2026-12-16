@@ -109,8 +109,8 @@ export function ContactBand() {
                   </div>
                   <div>
                     <span className="text-white/70 block text-[11px]">Leadership &amp; Advisory</span>
-                    <span className="text-white font-semibold block">Sweety J — Proprietor &amp; Managing Director</span>
-                    <span className="text-white/90 block">Major A. Richard Devadoss (Retd.) — Senior Consultant</span>
+                    <span className="text-white font-semibold block">Sweety J — Proprietor</span>
+                    <span className="text-white/90 block">Major A. Richard Devadoss (Retd.) — Consultant</span>
                   </div>
                 </div>
 
