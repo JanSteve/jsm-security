@@ -12,16 +12,16 @@ interface FAQItem {
 
 const FAQS: FAQItem[] = [
   {
-    id: "faq-fee",
-    question: "What is JSM's placement fee?",
+    id: "faq-model",
+    question: "How does JSM's engagement model work?",
     answer:
-      "Our fee is 8% to 8.33% of the placed candidate's first-year CTC, paid by the hiring company only, with ₹0 upfront retainer.",
+      "JSM works on a pure success-based model with ₹0 upfront retainer. Registration and placement are 100% free for defence personnel and candidates. Corporate commercial terms apply strictly to hiring companies after joining.",
   },
   {
-    id: "faq-invoice",
-    question: "When is the invoice raised and due?",
+    id: "faq-when-payable",
+    question: "When do corporate commercial terms apply?",
     answer:
-      "The invoice is raised on Day 1 of candidate onboarding, with 15 days to pay (Net 15).",
+      "Corporate commercial terms apply strictly to the hiring company only after the placed candidate's joining period is completed.",
   },
   {
     id: "faq-replacement",
@@ -31,9 +31,9 @@ const FAQS: FAQItem[] = [
   },
   {
     id: "faq-candidates",
-    question: "Do candidates pay anything to register or get placed?",
+    question: "Do defence personnel or candidates pay anything?",
     answer:
-      "No. Candidate registration is free, and candidates never pay. The fee is paid by the company only.",
+      "No. Registration and placement are 100% free for retired Indian Defence Services officers (Army, Navy, Air Force) and all candidates. Candidates never pay.",
   },
   {
     id: "faq-confidentiality",
@@ -44,7 +44,7 @@ const FAQS: FAQItem[] = [
 ];
 
 export function ExecutiveFAQSection() {
-  const [openId, setOpenId] = React.useState<string | null>("faq-fee");
+  const [openId, setOpenId] = React.useState<string | null>("faq-model");
 
   return (
     <section

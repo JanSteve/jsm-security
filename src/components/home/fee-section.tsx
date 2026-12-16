@@ -18,10 +18,10 @@ export function FeeSection() {
             id="fee-model-heading"
             className="font-heading font-medium text-2xl sm:text-3xl md:text-4xl leading-tight mb-3"
           >
-            8% to 8.33% of first-year CTC. ₹0 upfront.
+            10% of first-year CTC. ₹0 upfront.
           </h2>
           <p className="text-sm sm:text-base text-[#525866] leading-relaxed">
-            Paid by the company only; candidates never pay. Invoiced on Day 1 of onboarding, with 15 days to pay (Net 15), and backed by a 90-day free replacement guarantee.
+            Paid by the company only after the candidate&apos;s joining period; defence personnel and candidates never pay. Backed by a 90-day free replacement guarantee.
           </p>
         </div>
 
@@ -31,7 +31,7 @@ export function FeeSection() {
               Role Range: ₹15 LPA to ₹1 Cr per annum
             </p>
             <p>
-              Example at ₹25 LPA CTC: <strong className="text-[#C8553D] tabular-nums">₹2,00,000–₹2,08,250 + GST</strong>
+              Corporate fee: <strong className="text-[#C8553D] tabular-nums">10% of first-year CTC + GST</strong> (payable after joining)
             </p>
           </div>
 

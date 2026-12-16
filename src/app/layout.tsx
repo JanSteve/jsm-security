@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   publisher: brandData.name,
   openGraph: {
     title: `JSM Integrated Services | Executive Recruitment & Senior Talent Acquisition`,
-    description: `Connecting employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India on an 8% to 8.33% success fee model.`,
+    description: `Connecting formal-sector employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India. 100% free for defence personnel and candidates.`,
     url: brandData.domain,
     siteName: brandData.name,
     locale: "en_IN",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `JSM Integrated Services | Executive Recruitment & Senior Talent Acquisition`,
-    description: `Connecting employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India on an 8% to 8.33% success fee model.`,
+    description: `Connecting formal-sector employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India. 100% free for defence personnel and candidates.`,
     site: "@jsmintegrated",
     creator: "@jsmintegrated",
     images: [`${brandData.domain}/images/jsm_logo_black.png`],

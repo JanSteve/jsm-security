@@ -18,9 +18,9 @@ const STEPS = [
   },
   {
     step: "03",
-    title: "Interview, Joining & Day 1 Invoice",
+    title: "Interview, Joining & Post-Joining Support",
     description:
-      "All interviews are coordinated through JSM. On candidate joining, we raise a Day 1 invoice with 15 days to pay (Net 15), backed by a 90-day free replacement guarantee.",
+      "All interviews are coordinated through JSM. Placement is 100% free for defence personnel and candidates; corporate commercial terms apply strictly to hiring companies after joining, backed by a 90-day free replacement guarantee.",
     icon: ShieldCheck,
   },
 ] as const;

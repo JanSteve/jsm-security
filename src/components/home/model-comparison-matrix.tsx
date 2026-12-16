@@ -24,10 +24,10 @@ const COMPARISON_ROWS: MatrixRow[] = [
     jsm: "3 pre-vetted blind dossiers in 7 business days",
   },
   {
-    dimension: "Fee & Invoicing",
-    retained: "Often uses milestone billing before final joining",
+    dimension: "Commercial Terms",
+    retained: "Often requires milestone billing before final joining",
     jobPortals: "Typically offers no placement outcome guarantee",
-    jsm: "8% to 8.33% of first-year CTC; Day 1 invoice (Net 15)",
+    jsm: "Free for candidates; company-paid success fee after joining",
   },
   {
     dimension: "Replacement & Privacy",

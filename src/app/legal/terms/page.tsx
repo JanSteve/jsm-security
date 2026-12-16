@@ -29,10 +29,10 @@ export default function TermsOfEngagementPage() {
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              1. Company Pays the Fee — Candidates Never Pay
+              1. Company Pays the Fee — Defence Personnel &amp; Candidates Never Pay
             </h2>
             <p>
-              Our placement fee is <strong>8% to 8.33% of the placed candidate&apos;s first-year CTC</strong>, payable strictly by the hiring company. Candidate registration is free, and candidates never pay any fee or commission.
+              Our corporate placement fee is <strong>10% of the placed candidate&apos;s first-year CTC</strong>, payable strictly by the hiring company only after the candidate&apos;s joining period. Registration and placement for retired Indian Defence Services personnel and all candidates are <strong>100% free</strong>—candidates never pay any fee or commission.
             </p>
           </section>
 
@@ -47,10 +47,10 @@ export default function TermsOfEngagementPage() {
 
           <section className="space-y-2">
             <h2 className="font-heading text-xl font-medium text-[#0E1116]">
-              3. Day 1 Invoicing, GST &amp; Late Payment
+              3. Post-Joining Invoicing, GST &amp; Late Payment
             </h2>
             <p>
-              The placement fee is <strong>invoiced on Day 1 of candidate onboarding, with 15 days to pay (Net 15)</strong>. Goods and Services Tax (<strong>GST</strong>) is payable in addition to the placement fee at the applicable statutory rate. If an invoice remains unpaid beyond Net 15, JSM may charge applicable overdue interest and suspend active searches or replacement coverage until the overdue balance is cleared.
+              The corporate placement fee is <strong>invoiced only after the candidate&apos;s joining period, with 15 days to pay (Net 15)</strong>. Goods and Services Tax (<strong>GST</strong>) is payable in addition to the placement fee at the applicable statutory rate. If an invoice remains unpaid beyond Net 15, JSM may charge applicable overdue interest and suspend active searches or replacement coverage until the overdue balance is cleared.
             </p>
           </section>
 

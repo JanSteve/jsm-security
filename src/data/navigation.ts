@@ -14,10 +14,6 @@ export const navigationData: NavItem[] = [
     href: "/#how-it-works",
   },
   {
-    title: "Fee",
-    href: "/#fee-model",
-  },
-  {
     title: "Why JSM",
     href: "/#why-jsm",
   },

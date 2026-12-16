@@ -177,8 +177,8 @@ export function ExecutiveDossierCard() {
             {/* Action Banner: Commercial Terms & Direct Request */}
             <div className="pt-4 border-t border-[#0E1116]/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="text-xs text-[#525866]">
-                <span className="font-semibold text-[#0E1116] block">₹0 Upfront Retainer · 8% to 8.33% of First-Year CTC</span>
-                <span>Invoiced on Day 1 of candidate onboarding (Net 15). 90-day free replacement guarantee.</span>
+                <span className="font-semibold text-[#0E1116] block">100% Free for Defence Personnel &amp; Candidates · ₹0 Upfront for Employers</span>
+                <span>Blind dossier shared first; identity shared only with candidate permission. 90-day free replacement guarantee.</span>
               </div>
 
               <Link

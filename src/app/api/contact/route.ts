@@ -283,7 +283,7 @@ Sent from jsmintegratedservices.com
                 ${company ? `<strong>Company:</strong> ${company}<br>` : ''}
                 ${roleBand ? `<strong>Target CTC Band:</strong> ${roleBand}<br>` : ''}
                 <strong>Coverage:</strong> ${location || 'Pan-India'}<br>
-                <strong>Commercial Terms:</strong> ₹0 upfront, 8% to 8.33% of first-year CTC (paid by company only; candidates never pay), Day 1 invoice (Net 15), 90-day free replacement
+                <strong>Commercial Terms:</strong> ₹0 upfront; 100% free for defence personnel and candidates. Corporate terms apply strictly to hiring companies after joining.
               </div>
 
               <h3 style="font-size: 15px; color: #0E1116; margin-top: 20px;">Next Steps:</h3>
@@ -316,7 +316,7 @@ Reference: ${ticketRef}
 We have registered your enquiry:
 - Service: ${service || 'Senior Leadership Hiring'}
 ${company ? `- Company: ${company}\n` : ''}${roleBand ? `- Target Band: ${roleBand}\n` : ''}- Location: ${location || 'Pan-India'}
-- Commercial Terms: ₹0 upfront, 8% to 8.33% of first-year CTC (paid by company only; candidates never pay), Day 1 invoice (Net 15), 90-day free replacement.
+- Commercial Terms: ₹0 upfront; 100% free for defence personnel and candidates. Corporate terms apply strictly to hiring companies after joining.
 
 Our desk will respond within one working day (Mon–Sat, 9:00 AM–7:00 PM IST).
 Direct Desk: +91 90808 63448 | contact@jsmintegratedservices.com

@@ -57,7 +57,7 @@ const BROADCAST_TEMPLATES = [
       `✅ *Blind Dossier First* — Name & contact shared only with your permission\n\n` +
       `*For Employers:*\n` +
       `✅ *₹0 Upfront Retainer* — 3 blind dossiers in 7 business days\n` +
-      `✅ *Fee:* 8% to 8.33% of first-year CTC (Day 1 invoice, Net 15, 90-day replacement)`,
+      `✅ *100% Free for Defence Personnel & Candidates* — Company-paid corporate terms apply only after joining`,
     buttons: [
       [
         { text: "💼 Hire Senior Talent", url: "https://www.jsmintegratedservices.com/#enquiry" },
@@ -75,13 +75,13 @@ const BROADCAST_TEMPLATES = [
       `We mediate senior leadership hires (*₹15 LPA to ₹1 Cr*) across *Pan-India* with zero upfront retainer.\n\n` +
       `1️⃣ *Advance Retainer:* ₹0 upfront\n` +
       `2️⃣ *Shortlist Delivery:* 3 pre-vetted blind dossiers in 7 business days\n` +
-      `3️⃣ *Placement Fee:* 8% to 8.33% of first-year CTC (paid by company only)\n` +
-      `4️⃣ *Invoicing:* Day 1 of onboarding (Net 15)\n` +
+      `3️⃣ *Placement Fee:* 10% of first-year CTC (paid by company only after joining)\n` +
+      `4️⃣ *Invoicing:* After joining period (Net 15)\n` +
       `5️⃣ *Replacement:* 90-day free replacement guarantee\n\n` +
-      `*Candidates never pay.* Retired Defence officers (25+ yrs) & corporate leaders can register free:`,
+      `*Defence personnel & candidates never pay.* Retired Defence officers (25+ yrs) & corporate leaders can register free:`,
     buttons: [
       [
-        { text: "💰 View Fee Terms", url: "https://www.jsmintegratedservices.com/#fee-model" },
+        { text: "💰 View Corporate Terms", url: "https://www.jsmintegratedservices.com/corporate-terms" },
         { text: "💼 Submit Hiring Brief", url: "https://www.jsmintegratedservices.com/#enquiry" }
       ],
       [

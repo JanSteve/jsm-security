@@ -156,9 +156,9 @@ export async function POST(req: NextRequest) {
           chatId,
           `*💼 Hire Senior Leadership Talent (₹15 LPA to ₹1 Cr)*\n\n` +
           `JSM operates on a *pure contingency model* across Pan-India:\n` +
-          `• *₹0 Upfront Retainer* — Fee is 8% to 8.33% of first-year CTC\n` +
+          `• *₹0 Upfront Retainer* — Corporate fee (10% of first-year CTC) payable only after joining\n` +
           `• *3 Blind Dossiers* delivered in 7 business days\n` +
-          `• *Day 1 Invoice (Net 15)* & *90-Day Free Replacement*\n\n` +
+          `• *100% Free for Defence Personnel & Candidates* & *90-Day Free Replacement*\n\n` +
           `To initiate a search mandate, please reply with:\n` +
           `1. Your Name & Company\n` +
           `2. Target Role & CTC Band (₹15–25L, ₹25–50L, or ₹50L–₹1 Cr)\n` +
@@ -188,11 +188,11 @@ export async function POST(req: NextRequest) {
           chatId,
           `*💰 JSM Commercial Fee Terms*\n\n` +
           `• *Upfront Retainer:* ₹0\n` +
-          `• *Placement Fee:* 8% to 8.33% of first-year CTC (paid by company only; candidates never pay)\n` +
-          `• *Invoicing:* Day 1 of onboarding, Net 15\n` +
+          `• *Corporate Placement Fee:* 10% of first-year CTC (paid by company only after joining; defence personnel & candidates never pay)\n` +
+          `• *Invoicing:* After joining period, Net 15\n` +
           `• *Replacement:* 90-day free replacement guarantee\n\n` +
-          `View full fee terms:\n` +
-          `👉 https://www.jsmintegratedservices.com/#fee-model`
+          `View corporate fee terms:\n` +
+          `👉 https://www.jsmintegratedservices.com/corporate-terms`
         );
       } else if (data === "cmd_states") {
         await sendTelegramMessage(
@@ -249,7 +249,7 @@ export async function POST(req: NextRequest) {
       `🎯 *Welcome to JSM Integrated Services Executive Desk*\n\n` +
       `We connect formal-sector organisations across *Pan-India* with senior leaders (*₹15 LPA to ₹1 Cr*), including retired Indian Army, Navy & Air Force officers (25+ years of service).\n\n` +
       `*Key Terms:*\n` +
-      `✅ *₹0 Upfront Retainer* (8%–8.33% fee paid by company only)\n` +
+      `✅ *₹0 Upfront Retainer* (100% Free for Defence Personnel & Candidates)\n` +
       `✅ *3 Blind Dossiers in 7 Business Days*\n` +
       `✅ *90-Day Free Replacement* | *Candidates Never Pay*\n\n` +
       `How can our executive recruitment desk assist you today?`,

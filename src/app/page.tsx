@@ -7,21 +7,6 @@ import { HeroSection } from "@/components/home/hero-section";
 import { WhoWeHelpSection } from "@/components/home/who-we-help-section";
 import { ProcessSection } from "@/components/home/process-section";
 
-const FeeSection = dynamic(
-  () => import("@/components/home/fee-section").then((mod) => mod.FeeSection),
-  {
-    loading: () => (
-      <div
-        className="py-16 bg-white border-b border-[#0E1116]/10 min-h-[420px] flex items-center justify-center"
-        aria-busy="true"
-        aria-label="Loading fee section"
-      >
-        <div className="w-8 h-8 rounded-full border-2 border-[#1F4E5F] border-t-transparent animate-spin" />
-      </div>
-    ),
-  }
-);
-
 const ModelComparisonMatrix = dynamic(
   () => import("@/components/home/model-comparison-matrix").then((mod) => mod.ModelComparisonMatrix),
   {
@@ -72,14 +57,14 @@ const EnquiryForm = dynamic(
 export const metadata: Metadata = {
   title: "JSM Integrated Services | Senior Leadership Hiring (₹15 LPA–₹1 Cr)",
   description:
-    "Pan-India senior leadership hiring for ₹15 LPA to ₹1 Cr roles, including retired Indian Army, Navy, and Air Force officers. ₹0 upfront, 8% to 8.33% fee paid by company only.",
+    "Pan-India senior leadership hiring for ₹15 LPA to ₹1 Cr roles, including retired Indian Army, Navy, and Air Force officers. Registration and placement are 100% free for defence personnel and candidates.",
   alternates: {
     canonical: brandData.domain,
   },
   openGraph: {
     title: "JSM Integrated Services | Senior Leadership Hiring (₹15 LPA–₹1 Cr)",
     description:
-      "Pan-India senior leadership & retired Defence officer placement (₹15 LPA to ₹1 Cr). ₹0 upfront, 3 blind dossiers in 7 business days, 90-day free replacement.",
+      "Pan-India senior leadership & retired Defence officer placement (₹15 LPA to ₹1 Cr). 100% free for candidates and defence personnel; ₹0 upfront for employers.",
     url: brandData.domain,
     siteName: brandData.name,
     locale: "en_IN",
@@ -179,18 +164,18 @@ function generateStructuredData() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is JSM's placement fee?",
+            "name": "How does JSM's engagement model work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our fee is 8% to 8.33% of the placed candidate's first-year CTC, paid by the hiring company only, with ₹0 upfront retainer.",
+              "text": "JSM operates on a pure success-based model with ₹0 upfront retainer. Corporate terms apply strictly to hiring companies only after the candidate's joining period.",
             },
           },
           {
             "@type": "Question",
-            "name": "When is the invoice raised and due?",
+            "name": "When do corporate commercial terms apply?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The invoice is raised on Day 1 of candidate onboarding, with 15 days to pay (Net 15).",
+              "text": "Corporate commercial terms apply strictly to the hiring company only after the placed candidate's joining period is completed.",
             },
           },
           {
@@ -203,10 +188,10 @@ function generateStructuredData() {
           },
           {
             "@type": "Question",
-            "name": "Do candidates pay anything to register or get placed?",
+            "name": "Do defence personnel or candidates pay anything?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Candidate registration is free, and candidates never pay. The fee is paid by the company only.",
+              "text": "No. Registration and placement are 100% free for retired Indian Defence Services officers and all candidates. Candidates never pay.",
             },
           },
           {
@@ -242,10 +227,7 @@ export default function Home() {
       {/* 4. How It Works */}
       <ProcessSection />
 
-      {/* 5. Fee */}
-      <FeeSection />
-
-      {/* 6. Why JSM */}
+      {/* 5. Why JSM */}
       <ModelComparisonMatrix />
 
       {/* 7. People */}

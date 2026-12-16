@@ -10,7 +10,7 @@ import { ExecutiveDossierCard } from "./executive-dossier-card";
 const HERO_FACTS = [
   { label: "Upfront Retainer", value: "₹0" },
   { label: "Shortlist Delivery", value: "3 Blind Dossiers in 7 Business Days" },
-  { label: "Company-Paid Fee", value: "8% to 8.33% CTC" },
+  { label: "Defence & Candidates", value: "100% Free Placement" },
   { label: "Replacement", value: "90-Day Free" },
 ] as const;
 
