@@ -5,7 +5,7 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "Corporate Fee & Engagement Terms | JSM Integrated Services",
   description:
-    "Corporate placement fee terms for hiring companies: 10% of first-year CTC payable only after candidate joining. 100% free for defence personnel and candidates.",
+    "Corporate engagement terms for hiring companies: payable only after candidate joining. 100% free for defence personnel and candidates.",
   robots: {
     index: false,
     follow: false,
@@ -40,10 +40,10 @@ export default function CorporateTermsPage() {
             </div>
             <div>
               <span className="text-xs font-mono uppercase text-[#525866] block mb-1">
-                Corporate Fee
+                Who Pays
               </span>
               <span className="font-heading text-2xl font-bold text-[#C8553D]">
-                10% of First-Year CTC
+                Hiring Company Only
               </span>
             </div>
             <div>
@@ -58,7 +58,7 @@ export default function CorporateTermsPage() {
 
           <div className="space-y-3 text-sm sm:text-base text-[#374151] leading-relaxed">
             <p>
-              <strong>1. Payable Only by the Hiring Company:</strong> The placement fee is <strong>10% of the placed candidate&apos;s first-year CTC</strong> (+ applicable GST), payable strictly by the hiring company <strong>only after the candidate&apos;s joining period</strong> (Net 15 credit terms).
+              <strong>1. Payable Only by the Hiring Company:</strong> Corporate placement fees (+ applicable GST) are payable strictly by the hiring company <strong>only after the candidate&apos;s joining period</strong> (Net 15 credit terms). Exact fee terms are shared directly with hiring companies upon submitting an employer enquiry.
             </p>
             <p>
               <strong>2. Shortlist &amp; Confidentiality:</strong> 3 pre-vetted blind dossiers are delivered within 7 business days. A signed corporate engagement agreement is required before full dossier disclosure or interview scheduling.

@@ -75,13 +75,13 @@ const BROADCAST_TEMPLATES = [
       `We mediate senior leadership hires (*₹15 LPA to ₹1 Cr*) across *Pan-India* with zero upfront retainer.\n\n` +
       `1️⃣ *Advance Retainer:* ₹0 upfront\n` +
       `2️⃣ *Shortlist Delivery:* 3 pre-vetted blind dossiers in 7 business days\n` +
-      `3️⃣ *Placement Fee:* 10% of first-year CTC (paid by company only after joining)\n` +
+      `3️⃣ *Placement Fee:* Paid strictly by the hiring company only after joining (disclosed on employer enquiry)\n` +
       `4️⃣ *Invoicing:* After joining period (Net 15)\n` +
       `5️⃣ *Replacement:* 90-day free replacement guarantee\n\n` +
       `*Defence personnel & candidates never pay.* Retired Defence officers (25+ yrs) & corporate leaders can register free:`,
     buttons: [
       [
-        { text: "💰 View Corporate Terms", url: "https://www.jsmintegratedservices.com/corporate-terms" },
+        { text: "💼 Submit Employer Enquiry", url: "https://www.jsmintegratedservices.com/#enquiry" },
         { text: "💼 Submit Hiring Brief", url: "https://www.jsmintegratedservices.com/#enquiry" }
       ],
       [

@@ -32,7 +32,7 @@ export default function TermsOfEngagementPage() {
               1. Company Pays the Fee — Defence Personnel &amp; Candidates Never Pay
             </h2>
             <p>
-              Our corporate placement fee is <strong>10% of the placed candidate&apos;s first-year CTC</strong>, payable strictly by the hiring company only after the candidate&apos;s joining period. Registration and placement for retired Indian Defence Services personnel and all candidates are <strong>100% free</strong>—candidates never pay any fee or commission.
+              Corporate placement fees are payable strictly by the hiring company only after the candidate&apos;s joining period, with exact fee schedules disclosed to hiring companies upon submitting an employer enquiry. Registration and placement for retired Indian Defence Services personnel and all candidates are <strong>100% free</strong>—candidates never pay any fee or commission for job placement.
             </p>
           </section>
 

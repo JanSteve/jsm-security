@@ -74,6 +74,33 @@ export function ProcessSection() {
             );
           })}
         </div>
+
+        {/* Candidate Pathways: Free Direct Interviews & Optional Paid Preparation Module */}
+        <div className="mt-8 bg-white border border-[#0E1116]/10 rounded-2xl p-6 sm:p-8 shadow-2xs grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="space-y-2">
+            <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#1F4E5F] block">
+              For Defence Personnel &amp; Candidates · 100% Free
+            </span>
+            <h3 className="font-heading text-lg sm:text-xl font-medium text-[#0E1116]">
+              Direct Interviews &amp; Placement Are Always Free
+            </h3>
+            <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
+              Registration and placement are completely free for retired Indian Defence Services personnel and all candidates. All interviews—whether direct or prepared—go through JSM, and we also conduct initial screening interviews on behalf of the hiring company.
+            </p>
+          </div>
+
+          <div className="space-y-2 md:border-l md:border-[#0E1116]/10 md:pl-6">
+            <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#C8553D] block">
+              Optional Paid Preparation Module
+            </span>
+            <h3 className="font-heading text-lg sm:text-xl font-medium text-[#0E1116]">
+              3-Round Mock Interview &amp; Resume Package
+            </h3>
+            <p className="text-xs sm:text-sm text-[#525866] leading-relaxed">
+              Candidates who want structured corporate readiness before interviews can opt for our paid preparation package: <strong>3 rounds of mock interviews</strong> (how target companies work, role expectations, and interview prep) plus <strong>executive resume &amp; profile packaging</strong> to explore civilian leadership roles.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   );

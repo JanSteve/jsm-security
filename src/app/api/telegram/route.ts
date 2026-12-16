@@ -156,7 +156,7 @@ export async function POST(req: NextRequest) {
           chatId,
           `*💼 Hire Senior Leadership Talent (₹15 LPA to ₹1 Cr)*\n\n` +
           `JSM operates on a *pure contingency model* across Pan-India:\n` +
-          `• *₹0 Upfront Retainer* — Corporate fee (10% of first-year CTC) payable only after joining\n` +
+          `• *₹0 Upfront Retainer* — Corporate fee payable strictly by the hiring company only after joining\n` +
           `• *3 Blind Dossiers* delivered in 7 business days\n` +
           `• *100% Free for Defence Personnel & Candidates* & *90-Day Free Replacement*\n\n` +
           `To initiate a search mandate, please reply with:\n` +
@@ -188,11 +188,11 @@ export async function POST(req: NextRequest) {
           chatId,
           `*💰 JSM Commercial Fee Terms*\n\n` +
           `• *Upfront Retainer:* ₹0\n` +
-          `• *Corporate Placement Fee:* 10% of first-year CTC (paid by company only after joining; defence personnel & candidates never pay)\n` +
-          `• *Invoicing:* After joining period, Net 15\n` +
+          `• *Corporate Placement Fee:* Paid strictly by the hiring company only after joining (disclosed upon submitting an employer enquiry)\n` +
+          `• *For Defence Personnel & Candidates:* 100% Free Placement\n` +
           `• *Replacement:* 90-day free replacement guarantee\n\n` +
-          `View corporate fee terms:\n` +
-          `👉 https://www.jsmintegratedservices.com/corporate-terms`
+          `Submit an employer enquiry:\n` +
+          `👉 https://www.jsmintegratedservices.com/#enquiry`
         );
       } else if (data === "cmd_states") {
         await sendTelegramMessage(

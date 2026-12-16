@@ -119,8 +119,14 @@ export async function POST(req: NextRequest) {
       : ['contact@jsmintegratedservices.com'];
 
     // 8. HTML Notification Template for JSM Executive Desk
+    const isEmployerEnquiry = service === 'talent-acquisition';
+    const commercialSummaryHtml = isEmployerEnquiry
+      ? '<strong>Corporate Terms (Hiring Companies Only):</strong> ₹0 upfront retainer. While Indian market standard for senior contingency hiring is typically 12.5%–16.67% of CTC (and 20%–33% for retained CXO search), JSM&apos;s rate is <strong>10% of first-year CTC (+ applicable GST)</strong>, payable strictly by the hiring company <strong>only after the candidate&apos;s joining period</strong> (Net 15), backed by a 90-day free replacement guarantee. Candidates &amp; defence personnel never pay.'
+      : '<strong>Candidate &amp; Defence Personnel Placement:</strong> 100% free. Candidates never pay for job placement. All interviews are coordinated through JSM.';
+    const commercialSummaryText = isEmployerEnquiry
+      ? '₹0 upfront retainer. Market standard is 12.5%-16.67% of CTC; JSM rate is 10% of first-year CTC (+ GST) payable by the hiring company only after candidate joining (Net 15), 90-day free replacement. Candidates never pay.'
+      : '100% free for defence personnel and candidates. Candidates never pay for job placement.';
     const htmlEmail = `
-      <!DOCTYPE html>
       <html>
         <head>
           <meta charset="utf-8">
@@ -283,7 +289,7 @@ Sent from jsmintegratedservices.com
                 ${company ? `<strong>Company:</strong> ${company}<br>` : ''}
                 ${roleBand ? `<strong>Target CTC Band:</strong> ${roleBand}<br>` : ''}
                 <strong>Coverage:</strong> ${location || 'Pan-India'}<br>
-                <strong>Commercial Terms:</strong> ₹0 upfront; 100% free for defence personnel and candidates. Corporate terms apply strictly to hiring companies after joining.
+                ${commercialSummaryHtml}
               </div>
 
               <h3 style="font-size: 15px; color: #0E1116; margin-top: 20px;">Next Steps:</h3>
@@ -316,7 +322,7 @@ Reference: ${ticketRef}
 We have registered your enquiry:
 - Service: ${service || 'Senior Leadership Hiring'}
 ${company ? `- Company: ${company}\n` : ''}${roleBand ? `- Target Band: ${roleBand}\n` : ''}- Location: ${location || 'Pan-India'}
-- Commercial Terms: ₹0 upfront; 100% free for defence personnel and candidates. Corporate terms apply strictly to hiring companies after joining.
+- ${commercialSummaryText}
 
 Our desk will respond within one working day (Mon–Sat, 9:00 AM–7:00 PM IST).
 Direct Desk: +91 90808 63448 | contact@jsmintegratedservices.com

@@ -163,6 +163,7 @@ export function EnquiryForm({
   const [statusMessage, setStatusMessage] = useState<string>("");
   const [referenceId, setReferenceId] = useState<string>("");
   const [submittedSnapshot, setSubmittedSnapshot] = useState<EnquiryFormData | null>(null);
+  const [wantPrepModule, setWantPrepModule] = useState<boolean>(false);
 
   // Sync initial props or hash changes on client mount
   useEffect(() => {
@@ -278,6 +279,11 @@ export function EnquiryForm({
     setStatusMessage("Transmitting mandate brief to executive recruitment desk...");
 
     try {
+      const finalNotes =
+        formData.service === "candidate-registration" && wantPrepModule
+          ? `${formData.notes.trim() ? formData.notes.trim() + "\n" : ""}[Optional Paid Preparation Module Requested: 3-Round Mock Interview & Executive Resume Package]`
+          : formData.notes.trim();
+
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: {
@@ -291,7 +297,7 @@ export function EnquiryForm({
           roleBand: formData.roleBand,
           company: formData.company.trim(),
           location: formData.roleLocation.trim(),
-          notes: formData.notes.trim(),
+          notes: finalNotes,
           honeypot: formData.honeypot,
         }),
       });
@@ -342,6 +348,7 @@ export function EnquiryForm({
     setStatusMessage("");
     setReferenceId("");
     setSubmittedSnapshot(null);
+    setWantPrepModule(false);
   };
 
   // SUCCESS CONFIRMATION STATE
@@ -427,11 +434,49 @@ export function EnquiryForm({
             </div>
           )}
 
-          {/* Commercial Invariant Notice */}
-          <div className="flex items-center justify-center gap-2 text-xs font-sans text-[#525866]">
-            <ShieldCheck className="w-4 h-4 text-[#1F4E5F]" aria-hidden="true" />
-            <span>100% Contingency Model: ₹0 upfront retainer. Fee (8% to 8.33% of first-year CTC) invoiced on Day 1 of candidate onboarding (Net 15).</span>
-          </div>
+          {/* Commercial Disclosure — Commission % & Market Comparison revealed ONLY to Hiring Companies after submission */}
+          {submittedSnapshot?.service === "talent-acquisition" ? (
+            <div className="p-4 sm:p-5 rounded-xl bg-[#1F4E5F]/6 border border-[#1F4E5F]/20 text-left space-y-3 text-xs sm:text-sm font-sans">
+              <div className="flex items-center gap-2 font-semibold text-[#1F4E5F]">
+                <ShieldCheck className="w-4 h-4 text-[#C8553D] shrink-0" aria-hidden="true" />
+                <span>Corporate Commercial Terms (For Hiring Companies Only)</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <div className="p-3 rounded-lg bg-white border border-[#0E1116]/10">
+                  <span className="text-[11px] font-mono uppercase text-[#525866] block">
+                    Indian Market Standard (Senior Contingency)
+                  </span>
+                  <span className="font-heading text-base font-semibold text-[#0E1116]">
+                    12.5% – 16.67% of CTC
+                  </span>
+                  <span className="block text-[11px] text-[#525866] mt-0.5">
+                    (20%–33% for retained CXO search, often with upfront milestones)
+                  </span>
+                </div>
+                <div className="p-3 rounded-lg bg-white border border-[#C8553D]/40">
+                  <span className="text-[11px] font-mono uppercase text-[#C8553D] block">
+                    JSM Integrated Services Rate
+                  </span>
+                  <span className="font-heading text-base font-bold text-[#C8553D]">
+                    10% of First-Year CTC (+ GST)
+                  </span>
+                  <span className="block text-[11px] text-[#374151] mt-0.5">
+                    ₹0 upfront · Payable only after candidate joining (Net 15)
+                  </span>
+                </div>
+              </div>
+              <p className="text-[#374151] leading-relaxed text-xs">
+                Backed by a <strong>90-day free replacement guarantee</strong>. Registration and placement for defence personnel and candidates are <strong>100% free</strong>—companies never share fee terms with candidates.
+              </p>
+            </div>
+          ) : (
+            <div className="flex items-center justify-center gap-2 text-xs font-sans text-[#1F4E5F] bg-[#F6F3EE] border border-[#1F4E5F]/20 rounded-xl p-3.5">
+              <ShieldCheck className="w-4 h-4 text-[#C8553D] shrink-0" aria-hidden="true" />
+              <span>
+                <strong>100% Free Placement for Defence Personnel &amp; Candidates:</strong> You are never charged for job placement. All interviews go through JSM.
+              </span>
+            </div>
+          )}
 
           {/* Actions */}
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -483,7 +528,10 @@ export function EnquiryForm({
           Submit an Enquiry or Profile
         </h3>
         <p className="text-xs sm:text-sm text-[#4A5568] font-sans leading-relaxed text-pretty">
-          Select whether you are an Employer hiring senior talent or a Candidate registering for free.
+          Select whether you are an Employer hiring senior talent or a Candidate registering for free.{" "}
+          <strong className="text-[#0E1116]">
+            Placement fees are charged only to hiring companies (never to candidates).
+          </strong>
         </p>
 
         {/* Clear Employer / Candidate Switcher at Top */}
@@ -798,6 +846,27 @@ export function EnquiryForm({
             </select>
           </div>
         </div>
+
+        {/* Optional Paid Candidate Preparation Module (shown for Candidate submissions) */}
+        {formData.service === "candidate-registration" && (
+          <div className="p-3.5 rounded-xl bg-[#F6F3EE] border border-[#1F4E5F]/20 space-y-1.5">
+            <label className="flex items-start gap-2.5 cursor-pointer text-xs sm:text-sm text-[#0E1116]">
+              <input
+                type="checkbox"
+                checked={wantPrepModule}
+                onChange={(e) => setWantPrepModule(e.target.checked)}
+                disabled={status === "submitting"}
+                className="mt-1 h-4 w-4 rounded border-[#0E1116]/30 text-[#1F4E5F] focus:ring-[#C8553D]"
+              />
+              <span>
+                <strong>Optional Paid Candidate Readiness Module:</strong> Add{" "}
+                <strong>3-round mock interview preparation</strong> (how companies work, role prep) &amp;{" "}
+                <strong>executive resume packaging</strong>.{" "}
+                <span className="text-[#525866]">(Not required for free job placement or direct interviews.)</span>
+              </span>
+            </label>
+          </div>
+        )}
 
         {/* 8. Short Requirement Box */}
         <div className="space-y-1.5">
