@@ -51,7 +51,7 @@ export function ModelComparisonMatrix() {
           </span>
           <h2
             id="comparison-heading"
-            className="text-2xl sm:text-3xl md:text-4xl font-heading font-medium tracking-tight text-[#0E1116] leading-tight"
+            className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold tracking-tight text-[#0E1116] leading-tight"
           >
             Pure contingency vs. retained search and job portals
           </h2>

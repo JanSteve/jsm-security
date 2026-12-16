@@ -52,12 +52,12 @@ export function WhoWeHelpSection() {
           </span>
           <h2
             id="who-we-help-heading"
-            className="font-heading font-medium text-[#0E1116] text-2xl sm:text-3xl md:text-4xl leading-tight mb-3"
+            className="font-heading font-bold text-[#0E1116] text-2xl sm:text-3xl md:text-4xl leading-tight tracking-tight mb-3"
           >
             Sectors, senior roles, and Pan-India coverage
           </h2>
           <p className="text-sm sm:text-base text-[#525866] leading-relaxed">
-            We place senior corporate leaders and retired Army, Navy, and Air Force officers (20+ years of service) in ₹15 LPA to ₹1 Cr roles across India.
+            Headquartered in Tiruchirappalli and operating Pan-India, we place senior corporate leaders and retired Army, Navy, and Air Force officers (20+ years of service) in ₹15 LPA to ₹1 Cr roles.
           </p>
         </div>
 

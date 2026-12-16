@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Target, FileText, ShieldCheck } from "lucide-react";
 
 const STEPS = [
@@ -33,19 +34,33 @@ export function ProcessSection() {
       aria-labelledby="process-heading"
     >
       <div className="max-w-[1180px] w-[92%] mx-auto px-4 sm:px-6">
-        <div className="max-w-2xl mb-10">
-          <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#C8553D] block mb-2">
-            How It Works
-          </span>
-          <h2
-            id="process-heading"
-            className="font-heading font-medium text-[#0E1116] text-2xl sm:text-3xl md:text-4xl leading-tight mb-3"
-          >
-            Three clear steps from brief to onboarding
-          </h2>
-          <p className="text-sm sm:text-base text-[#525866] leading-relaxed">
-            A signed engagement agreement is required before dossier sharing or interviews, including a 12-month non-circumvention clause.
-          </p>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-10">
+          <div className="lg:col-span-7">
+            <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#C8553D] block mb-2">
+              How It Works
+            </span>
+            <h2
+              id="process-heading"
+              className="font-heading font-bold text-[#0E1116] text-2xl sm:text-3xl md:text-4xl leading-tight tracking-tight mb-3"
+            >
+              Three clear stages from brief to selection
+            </h2>
+            <p className="text-sm sm:text-base text-[#525866] leading-relaxed">
+              We act strictly as a bridge between hiring companies and senior candidates across India.
+            </p>
+          </div>
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-2xl border border-[#0E1116]/10 bg-white shadow-2xs">
+              <Image
+                src="/images/leadership-bridge.jpg"
+                alt="Minimalist editorial illustration of a bridge connecting Defence leadership and corporate enterprise"
+                width={960}
+                height={540}
+                loading="lazy"
+                className="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -59,7 +74,7 @@ export function ProcessSection() {
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <span className="font-mono text-xs font-bold px-2.5 py-1 rounded bg-[#1F4E5F] text-white">
-                      Step {item.step}
+                      Stage {item.step}
                     </span>
                     <Icon className="w-5 h-5 text-[#C8553D]" aria-hidden="true" />
                   </div>
@@ -100,6 +115,10 @@ export function ProcessSection() {
               Candidates who want structured corporate readiness before interviews can opt for our paid preparation package: <strong>3 rounds of mock interviews</strong> (how target companies work, role expectations, and interview prep) plus <strong>executive resume &amp; profile packaging</strong> to explore civilian leadership roles.
             </p>
           </div>
+        </div>
+        {/* Bridge Role & No-Job-Guarantee Disclaimer */}
+        <div className="mt-6 p-4 sm:p-5 rounded-2xl bg-[#1F4E5F]/6 border border-[#1F4E5F]/20 text-xs sm:text-sm text-[#374151] leading-relaxed">
+          <strong className="text-[#0E1116]">Bridge Role &amp; Disclaimer:</strong> JSM Integrated Services acts strictly as a bridge between hiring companies and candidates so both sides connect through us. Submitting a form, attending mock or screening interviews, or interviewing with a company does <strong>not</strong> guarantee a job offer. Final selection decisions rest solely with the hiring company.
         </div>
       </div>
     </section>

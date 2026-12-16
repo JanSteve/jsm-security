@@ -31,7 +31,7 @@ export function HeroSection() {
 
       <div className="max-w-[1180px] w-[92%] mx-auto text-center px-4 sm:px-6 relative z-10">
         {/* 1. Headline */}
-        <h1 className="font-heading font-medium text-[#0E1116] text-[clamp(2.1rem,4vw+0.75rem,3.65rem)] leading-[1.1] tracking-[-0.035em] max-w-4xl mx-auto text-balance mb-5">
+        <h1 className="font-heading font-bold text-[#0E1116] text-[clamp(2.2rem,4.4vw+0.75rem,3.85rem)] leading-[1.08] tracking-[-0.03em] max-w-4xl mx-auto text-balance mb-5">
           Senior Leadership Hiring for ₹15 LPA to ₹1 Cr Roles, Pan-India
         </h1>
 

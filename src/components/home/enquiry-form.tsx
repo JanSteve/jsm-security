@@ -939,8 +939,12 @@ export function EnquiryForm({
           </span>
         </div>
 
-        <p className="text-xs text-[#525866] font-sans pt-1">
-          Your details are used only to respond to this enquiry. We never share them without permission.
+        <p className="text-xs text-[#525866] font-sans pt-1 leading-relaxed">
+          Your details are used only to respond to this enquiry. We never share them without permission.{" "}
+          <strong className="text-[#0E1116]">
+            Disclaimer:
+          </strong>{" "}
+          JSM acts strictly as a bridge between employers and candidates; submitting a form or attending an interview does not guarantee a job.
         </p>
       </form>
     </div>

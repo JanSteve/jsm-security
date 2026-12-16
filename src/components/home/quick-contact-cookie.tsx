@@ -18,6 +18,7 @@ function setCookie(name: string, value: string, days = 30) {
 
 export function QuickContactCookie() {
   const [visible, setVisible] = useState(false);
+  const [roleType, setRoleType] = useState<"candidate-registration" | "talent-acquisition">("candidate-registration");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -68,8 +69,11 @@ export function QuickContactCookie() {
           name: cleanName,
           email: cleanEmail,
           phone: cleanPhone,
-          service: "quick-callback",
-          notes: "Quick callback form submission",
+          service: roleType,
+          notes:
+            roleType === "talent-acquisition"
+              ? "Quick pop-up callback request (Recruiter / Hiring Company)"
+              : "Quick pop-up callback request (Candidate / Defence Personnel)",
           honeypot: "",
         }),
       });
@@ -114,17 +118,51 @@ export function QuickContactCookie() {
       </div>
 
       {status === "success" ? (
-        <div className="py-3 flex items-start gap-2.5 text-xs sm:text-sm text-[#1F4E5F]">
-          <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
-          <p className="leading-relaxed">
-            <strong>Thank you!</strong> We received your details and will contact you soon.
-          </p>
+        <div className="py-2 space-y-2.5 text-xs sm:text-sm text-[#1F4E5F]">
+          <div className="flex items-start gap-2.5">
+            <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="leading-relaxed">
+              <strong>Thank you!</strong> We received your details and will contact you soon.
+            </p>
+          </div>
+          {roleType === "talent-acquisition" && (
+            <div className="p-2.5 rounded-xl bg-[#F6F3EE] border border-[#0E1116]/10 text-[11px] text-[#374151] leading-relaxed">
+              <strong className="text-[#C8553D]">Company Terms:</strong> ₹0 upfront. Market standard is 12.5%–16.67% of CTC; JSM rate is <strong>10% of first-year CTC (+ GST)</strong> payable only after candidate joining.
+            </div>
+          )}
         </div>
       ) : (
         <form onSubmit={handleSubmit} noValidate className="space-y-2.5">
           <p className="text-xs text-[#525866] leading-snug">
-            Share your details and our desk will call or email you.
+            Tell us who you are and our desk will contact you.
           </p>
+
+          <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="Are you a candidate or recruiter?">
+            <button
+              type="button"
+              onClick={() => setRoleType("candidate-registration")}
+              aria-pressed={roleType === "candidate-registration"}
+              className={`min-h-[40px] px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition-colors ${
+                roleType === "candidate-registration"
+                  ? "bg-[#0E1116] text-white border-[#0E1116]"
+                  : "bg-[#F6F3EE] text-[#0E1116] border-[#0E1116]/12"
+              }`}
+            >
+              Candidate
+            </button>
+            <button
+              type="button"
+              onClick={() => setRoleType("talent-acquisition")}
+              aria-pressed={roleType === "talent-acquisition"}
+              className={`min-h-[40px] px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition-colors ${
+                roleType === "talent-acquisition"
+                  ? "bg-[#0E1116] text-white border-[#0E1116]"
+                  : "bg-[#F6F3EE] text-[#0E1116] border-[#0E1116]/12"
+              }`}
+            >
+              Recruiter / Company
+            </button>
+          </div>
 
           <div>
             <label htmlFor="qc-name" className="sr-only">

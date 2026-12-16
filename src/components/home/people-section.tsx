@@ -5,7 +5,7 @@ const LEADERSHIP = [
     initials: "SJ",
     name: "Sweety J",
     role: "Proprietor & Managing Director",
-    line: "Leads client mandates, engagement agreements, and Pan-India placement governance.",
+    line: "Leads client mandates, engagement agreements, and Tiruchirappalli-headquartered Pan-India placement governance.",
   },
   {
     initials: "AD",
@@ -29,10 +29,13 @@ export function PeopleSection() {
           </span>
           <h2
             id="people-heading"
-            className="font-heading font-medium text-[#0E1116] text-2xl sm:text-3xl md:text-4xl leading-tight"
+            className="font-heading font-bold text-[#0E1116] text-2xl sm:text-3xl md:text-4xl leading-tight tracking-tight"
           >
             Leadership behind JSM Integrated Services
           </h2>
+          <p className="text-sm sm:text-base text-[#525866] mt-2 leading-relaxed">
+            Operating from Tiruchirappalli with Pan-India reach across corporate and defence transitions.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
