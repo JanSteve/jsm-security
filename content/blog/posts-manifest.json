@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T20:29:30.790Z",
+  "lastUpdated": "2026-12-17T23:49:10.053Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 6,
-    "stepIndex": 140
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 10,
+    "nextVerticalIndex": 0,
+    "stepIndex": 142
   },
   "posts": [
     {
@@ -855,7 +855,7 @@
     {
       "slug": "cctv-textile-bangalore-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Textile Processing & Garment Export Mills in Bangalore",
-      "date": "2026-11-24",
+      "date": "2026-12-17",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "bangalore",

@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Textile Processing & Garment Export Mills in Bangalore"
 slug: "cctv-textile-bangalore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Bangalore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-24"
-lastModified: "2026-11-24"
+date: "2026-12-17"
+lastModified: "2026-12-17"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
