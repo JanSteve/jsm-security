@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Heavy Engineering & Metal Fabrication Belts in Delhi NCR"
 slug: "automation-heavy-engineering-delhi-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Delhi NCR on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-23"
-lastModified: "2026-11-23"
+date: "2026-12-17"
+lastModified: "2026-12-17"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
