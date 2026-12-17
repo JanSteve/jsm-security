@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-16T22:17:29.636Z",
-  "totalPosts": 103,
+  "lastUpdated": "2026-12-17T02:42:47.253Z",
+  "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 3,
-    "nextLocationIndex": 5,
-    "nextVerticalIndex": 3,
-    "stepIndex": 133
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 0,
+    "stepIndex": 134
   },
   "posts": [
     {
@@ -1114,6 +1114,17 @@
       "location": "coimbatore",
       "wordCount": 1812,
       "filePath": "content/blog/facility-textile-coimbatore-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "automation-logistics-madurai-operations-guide",
+      "title": "Smart Digital Automation & WhatsApp CRM Systems for Multi-Modal Warehousing & Logistics Parks in Madurai",
+      "date": "2026-12-17",
+      "category": "Digital Systems",
+      "cluster": "automation",
+      "location": "madurai",
+      "wordCount": 1838,
+      "filePath": "content/blog/automation-logistics-madurai-operations-guide.md",
       "published": true
     }
   ]
