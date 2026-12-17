@@ -68,71 +68,27 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      {
-        source: '/industries/:path*',
-        destination: '/services',
-        permanent: true,
-      },
-      {
-        source: '/industries',
-        destination: '/services',
-        permanent: true,
-      },
-      {
-        source: '/locations/:path*',
-        destination: '/contact',
-        permanent: true,
-      },
-      {
-        source: '/locations',
-        destination: '/contact',
-        permanent: true,
-      },
-      {
-        source: '/knowledge/:path*',
-        destination: '/services',
-        permanent: true,
-      },
-      {
-        source: '/knowledge',
-        destination: '/services',
-        permanent: true,
-      },
-      {
-        source: '/compare/:path*',
-        destination: '/services',
-        permanent: true,
-      },
-      {
-        source: '/compare',
-        destination: '/services',
-        permanent: true,
-      },
-      {
-        source: '/security-agencies',
-        destination: '/about',
-        permanent: true,
-      },
-      {
-        source: '/careers',
-        destination: '/contact',
-        permanent: true,
-      },
-      {
-        source: '/work-opportunities',
-        destination: '/contact',
-        permanent: true,
-      },
-      {
-        source: '/whats-new',
-        destination: '/about',
-        permanent: true,
-      },
-      {
-        source: '/newsletter',
-        destination: '/about',
-        permanent: true,
-      },
+      { source: '/about', destination: '/#people', permanent: true },
+      { source: '/contact', destination: '/#enquiry', permanent: true },
+      { source: '/get-quote', destination: '/#enquiry', permanent: true },
+      { source: '/services/:path*', destination: '/', permanent: true },
+      { source: '/services', destination: '/', permanent: true },
+      { source: '/locations/:path*', destination: '/#who-we-help', permanent: true },
+      { source: '/locations', destination: '/#who-we-help', permanent: true },
+      { source: '/case-studies/:path*', destination: '/', permanent: true },
+      { source: '/case-studies', destination: '/', permanent: true },
+      { source: '/legal/cookies', destination: '/legal/privacy', permanent: true },
+      { source: '/industries/:path*', destination: '/#who-we-help', permanent: true },
+      { source: '/industries', destination: '/#who-we-help', permanent: true },
+      { source: '/knowledge/:path*', destination: '/blog', permanent: true },
+      { source: '/knowledge', destination: '/blog', permanent: true },
+      { source: '/compare/:path*', destination: '/#why-jsm', permanent: true },
+      { source: '/compare', destination: '/#why-jsm', permanent: true },
+      { source: '/security-agencies', destination: '/', permanent: true },
+      { source: '/careers', destination: '/#enquiry', permanent: true },
+      { source: '/work-opportunities', destination: '/#enquiry', permanent: true },
+      { source: '/whats-new', destination: '/blog', permanent: true },
+      { source: '/newsletter', destination: '/#enquiry', permanent: true },
     ];
   },
 };

@@ -32,7 +32,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-xs sm:text-sm text-[#F6F3EE]/80 leading-relaxed">
-              Pan-India senior leadership and retired Defence officer placement for ₹15 LPA to ₹1 Cr roles.
+              Pan-India senior &amp; junior leadership hiring and retired Defence officer placement.
             </p>
           </div>
 

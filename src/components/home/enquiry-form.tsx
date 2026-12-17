@@ -820,31 +820,33 @@ export function EnquiryForm({
             />
           </div>
 
-          {/* 7. Target Role Compensation Band */}
-          <div className="space-y-1.5 sm:col-span-2">
-            <label
-              htmlFor="enquiry-role-band"
-              id="enquiry-role-band-label"
-              className="text-xs font-semibold uppercase tracking-wider text-[#0E1116] block"
-            >
-              Target CTC Band
-            </label>
-            <select
-              id="enquiry-role-band"
-              name="roleBand"
-              value={formData.roleBand}
-              onChange={handleChange}
-              onBlur={handleBlur}
-              disabled={status === "submitting"}
-              className="h-11 min-h-[44px] w-full px-3.5 py-2 bg-white border border-[#0E1116]/18 rounded-xl text-sm text-[#0E1116] focus:border-[#C8553D] focus:ring-2 focus:ring-[#C8553D]/20 outline-none transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-            >
-              {ROLE_BAND_OPTIONS.map((opt) => (
-                <option key={opt.value} value={opt.value}>
-                  {opt.label}
-                </option>
-              ))}
-            </select>
-          </div>
+          {/* 7. Target Role Compensation Band (Employers only) */}
+          {formData.service === "talent-acquisition" && (
+            <div className="space-y-1.5 sm:col-span-2">
+              <label
+                htmlFor="enquiry-role-band"
+                id="enquiry-role-band-label"
+                className="text-xs font-semibold uppercase tracking-wider text-[#0E1116] block"
+              >
+                Target CTC Band
+              </label>
+              <select
+                id="enquiry-role-band"
+                name="roleBand"
+                value={formData.roleBand}
+                onChange={handleChange}
+                onBlur={handleBlur}
+                disabled={status === "submitting"}
+                className="h-11 min-h-[44px] w-full px-3.5 py-2 bg-white border border-[#0E1116]/18 rounded-xl text-sm text-[#0E1116] focus:border-[#C8553D] focus:ring-2 focus:ring-[#C8553D]/20 outline-none transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                {ROLE_BAND_OPTIONS.map((opt) => (
+                  <option key={opt.value} value={opt.value}>
+                    {opt.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
         </div>
 
         {/* Optional Paid Candidate Preparation Module (shown for Candidate submissions) */}

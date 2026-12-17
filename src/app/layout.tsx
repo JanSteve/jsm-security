@@ -29,20 +29,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(brandData.domain),
   title: {
     template: `%s | JSM Integrated Services`,
-    default: `JSM Integrated Services | Executive Recruitment & Leadership Talent Acquisition`,
+    default: `JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India`,
   },
-  description: `Executive recruitment and senior contingency talent acquisition across Pan-India (South, North, West, and East zones). ₹15 LPA to ₹1 Cr leadership roles on a 100% success-based fee model.`,
+  description: `Pan-India senior and junior leadership hiring across private and government/PSU sectors, including retired Indian Army, Navy, and Air Force officers (20+ years of service). 100% free placement for defence personnel and candidates.`,
   keywords: [
     "JSM Integrated Services",
-    "Executive Recruitment India",
-    "Senior Talent Acquisition",
-    "Executive Search Tamil Nadu",
-    "Leadership Hiring Karnataka",
-    "Executive Search Maharashtra",
-    "Leadership Recruitment Delhi",
-    "Executive Staffing Gujarat",
-    "Senior Hiring Madhya Pradesh",
-    "Contingency Recruitment Fee Model"
+    "Senior Leadership Hiring India",
+    "Junior Leadership Hiring India",
+    "Retired Defence Officers Placement",
+    "Ex-Servicemen Corporate Transition India",
+    "Executive Search Pan-India",
+    "Plant Head and Operations Recruitment",
+    "Tiruchirappalli Talent Acquisition"
   ],
   authors: [
     { name: "JSM Integrated Services Executive Search Desk" }
@@ -50,8 +48,8 @@ export const metadata: Metadata = {
   creator: brandData.name,
   publisher: brandData.name,
   openGraph: {
-    title: `JSM Integrated Services | Executive Recruitment & Senior Talent Acquisition`,
-    description: `Connecting formal-sector employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India. 100% free for defence personnel and candidates.`,
+    title: `JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India`,
+    description: `Connecting private and government/PSU employers across India with senior & junior leaders and retired Indian Defence officers (20+ years of service). 100% free for defence personnel and candidates.`,
     url: brandData.domain,
     siteName: brandData.name,
     locale: "en_IN",
@@ -67,8 +65,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `JSM Integrated Services | Executive Recruitment & Senior Talent Acquisition`,
-    description: `Connecting formal-sector employers hiring ₹15 LPA to ₹1 Cr roles with verified senior leaders and retired Indian Defence officers Pan-India. 100% free for defence personnel and candidates.`,
+    title: `JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India`,
+    description: `Connecting private and government/PSU employers across India with senior & junior leaders and retired Indian Defence officers (20+ years of service). 100% free for defence personnel and candidates.`,
     site: "@jsmintegrated",
     creator: "@jsmintegrated",
     images: [`${brandData.domain}/images/jsm_logo_black.png`],

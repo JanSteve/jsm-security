@@ -33,14 +33,11 @@ export function getUnifiedKnowledgeGraph() {
         "legalName": "JSM Integrated Services",
         "alternateName": [
           "JSM",
-          "JSM Security",
-          "JSM Manpower",
-          "JSMMANPOWER",
-          "JSM Integrated Services Tamil Nadu",
-          "JSM Security Trichy",
-          "JSM Facility Services"
+          "JSM Integrated Services",
+          "JSM Integrated Services India",
+          "JSM Integrated Services Tiruchirappalli"
         ],
-        "disambiguatingDescription": "JSM Integrated Services (widely searched as JSM, JSM Security, or JSM Manpower) is a premier Indian enterprise security guarding, contract industrial staffing, and commercial facility management organization headquartered in Tiruchirappalli, Tamil Nadu, India. Differentiated from unrelated hospitality, software, or accounting entities, JSM is led by Indian Armed Forces veterans and holds verified institutional civil aviation security concourse credentials with the Airports Authority of India (AAI).",
+        "disambiguatingDescription": "JSM Integrated Services is a Tiruchirappalli-headquartered Pan-India talent acquisition bridge connecting private companies and government/PSU organisations with senior and junior leadership talent, including retired Indian Army, Navy, and Air Force officers with 20+ years of service.",
         "url": domain,
         "logo": {
           "@type": "ImageObject",
@@ -48,27 +45,17 @@ export function getUnifiedKnowledgeGraph() {
           "width": 512,
           "height": 512
         },
-        "description": "Ex-Servicemen led security guarding, 100% EPF/ESIC contract manpower staffing, and facility management across Tamil Nadu.",
+        "description": "Pan-India senior and junior leadership hiring and retired Indian Defence Services officer placement, headquartered in Tiruchirappalli, Tamil Nadu.",
         "email": brandData.contact.email,
         "telephone": brandData.contact.phone,
         "foundingDate": "2024",
-        "award": "Airports Authority of India (AAI) Civil Aviation Security Concourse Operations (2024)",
         "knowsAbout": [
-          "Civil Aviation Concourse Security",
-          "Ex-Servicemen Security Guarding",
-          "Industrial Contract Labour Staffing",
-          "Mechanized Commercial Housekeeping",
-          "PSARA 2005 Compliance",
-          "100% EPF and ESIC Statutory Compliance",
-          "WhatsApp Business API Customer Automation",
-          "Smart NFC Google Review Reputation Gatekeepers",
-          "Executive Talent Acquisition",
-          "Leadership Recruitment & Search Mediation",
-          "Contingency Headhunting 8% to 8.33% Fee Model",
+          "Senior & Junior Leadership Hiring",
           "Retired Indian Defence Services Officer Placement",
-          "Pan-India Executive Search",
-          "Plant Head & Operations General Manager Recruitment",
-          "Senior Engineering & Quality Leadership Placement"
+          "Pan-India Talent Acquisition",
+          "Plant Head & Operations Leadership Recruitment",
+          "Chief Security Officer & Administration Hiring",
+          "Candidate Interview Preparation & Resume Packaging"
         ],
         "founder": {
           "@type": "Person",

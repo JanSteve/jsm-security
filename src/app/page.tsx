@@ -56,16 +56,16 @@ const EnquiryForm = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "JSM Integrated Services | Senior Leadership Hiring (₹15 LPA–₹1 Cr)",
+  title: "JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India",
   description:
-    "Pan-India senior leadership hiring for ₹15 LPA to ₹1 Cr roles, including retired Indian Army, Navy, and Air Force officers. Registration and placement are 100% free for defence personnel and candidates.",
+    "Pan-India senior and junior leadership hiring across private and government/PSU sectors, including retired Indian Army, Navy, and Air Force officers (20+ years of service). Registration and placement are 100% free for defence personnel and candidates.",
   alternates: {
     canonical: brandData.domain,
   },
   openGraph: {
-    title: "JSM Integrated Services | Senior Leadership Hiring (₹15 LPA–₹1 Cr)",
+    title: "JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India",
     description:
-      "Pan-India senior leadership & retired Defence officer placement (₹15 LPA to ₹1 Cr). 100% free for candidates and defence personnel; ₹0 upfront for employers.",
+      "Pan-India senior and junior leadership & retired Defence officer placement across private and government/PSU sectors. 100% free for candidates and defence personnel.",
     url: brandData.domain,
     siteName: brandData.name,
     locale: "en_IN",
@@ -81,9 +81,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "JSM Integrated Services | Senior Leadership Hiring (₹15 LPA–₹1 Cr)",
+    title: "JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India",
     description:
-      "Pan-India senior leadership & retired Defence officer placement (₹15 LPA to ₹1 Cr). ₹0 upfront, 90-day free replacement.",
+      "Pan-India senior and junior leadership & retired Defence officer placement. 100% free for defence personnel and candidates.",
     images: [`${brandData.domain}/images/jsm_logo_black.png`],
   },
 };
@@ -111,7 +111,7 @@ function generateStructuredData() {
         },
         "image": `${domain}/images/jsm_logo_black.png`,
         "description":
-          "Pan-India senior leadership recruitment for ₹15 LPA to ₹1 Cr roles, including retired Indian Army, Navy, and Air Force officers with 20+ years of service.",
+          "Pan-India senior and junior leadership recruitment across private and government/PSU sectors, including retired Indian Army, Navy, and Air Force officers with 20+ years of service.",
         "telephone": "+91 90808 63448",
         "email": "contact@jsmintegratedservices.com",
         "currenciesAccepted": "INR",
@@ -154,7 +154,7 @@ function generateStructuredData() {
         "@type": "WebPage",
         "@id": webpageId,
         "url": domain,
-        "name": "JSM Integrated Services | Senior Leadership Hiring (₹15 LPA–₹1 Cr)",
+        "name": "JSM Integrated Services | Senior & Junior Leadership Hiring, Pan-India",
         "isPartOf": { "@id": websiteId },
         "about": { "@id": agencyId },
         "inLanguage": "en-IN",
