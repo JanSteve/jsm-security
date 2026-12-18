@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-18T04:35:59.502Z",
+  "lastUpdated": "2026-12-18T10:59:48.229Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 2,
-    "stepIndex": 144
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 11,
+    "nextVerticalIndex": 4,
+    "stepIndex": 146
   },
   "posts": [
     {
@@ -899,7 +899,7 @@
     {
       "slug": "talent-healthcare-bangalore-operations-guide",
       "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Hospitals & Super-Specialty Medical Facilities in Bangalore",
-      "date": "2026-11-25",
+      "date": "2026-12-18",
       "category": "Talent Acquisition",
       "cluster": "talent",
       "location": "bangalore",
