@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-17T23:49:10.053Z",
+  "lastUpdated": "2026-12-18T04:35:59.502Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 10,
-    "nextVerticalIndex": 0,
-    "stepIndex": 142
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 2,
+    "stepIndex": 144
   },
   "posts": [
     {
@@ -877,7 +877,7 @@
     {
       "slug": "facility-automotive-gujarat-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Automotive & Heavy Component Manufacturing in Ahmedabad & Vadodara",
-      "date": "2026-11-24",
+      "date": "2026-12-18",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "gujarat",

@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Automotive & Heavy Component Manufacturing in Ahmedabad & Vadodara"
 slug: "facility-automotive-gujarat-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Ahmedabad & Vadodara on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-24"
-lastModified: "2026-11-24"
+date: "2026-12-18"
+lastModified: "2026-12-18"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
