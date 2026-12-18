@@ -2,8 +2,8 @@
 title: "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Heavy Engineering & Metal Fabrication Belts in Indore & Pithampur"
 slug: "security-heavy-engineering-indore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Indore & Pithampur on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-26"
-lastModified: "2026-11-26"
+date: "2026-12-18"
+lastModified: "2026-12-18"
 author:
   name: "Major AR Devadoss (Retd.)"
   role: "Head of Operations & Audits, JSM Integrated Services"
