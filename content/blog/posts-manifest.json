@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-18T16:43:55.239Z",
+  "lastUpdated": "2026-12-18T20:59:14.563Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 3,
-    "nextLocationIndex": 5,
-    "nextVerticalIndex": 6,
-    "stepIndex": 148
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 0,
+    "stepIndex": 150
   },
   "posts": [
     {
@@ -943,7 +943,7 @@
     {
       "slug": "automation-textile-madurai-operations-guide",
       "title": "Smart Digital Automation & WhatsApp CRM Systems for Textile Processing & Garment Export Mills in Madurai",
-      "date": "2026-11-27",
+      "date": "2026-12-18",
       "category": "Digital Systems",
       "cluster": "automation",
       "location": "madurai",

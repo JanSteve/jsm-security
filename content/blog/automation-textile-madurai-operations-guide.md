@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Textile Processing & Garment Export Mills in Madurai"
 slug: "automation-textile-madurai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Madurai on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-27"
-lastModified: "2026-11-27"
+date: "2026-12-18"
+lastModified: "2026-12-18"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
