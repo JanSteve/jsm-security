@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-19T20:06:50.532Z",
+  "lastUpdated": "2026-12-19T23:20:02.065Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 8,
-    "nextVerticalIndex": 2,
-    "stepIndex": 160
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 2,
+    "nextVerticalIndex": 4,
+    "stepIndex": 162
   },
   "posts": [
     {
@@ -250,7 +250,7 @@
     {
       "slug": "cctv-healthcare-mumbai-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Hospitals & Super-Specialty Medical Facilities in Mumbai & Pune",
-      "date": "2026-11-07",
+      "date": "2026-12-19",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "mumbai",

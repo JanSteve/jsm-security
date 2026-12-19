@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Hospitals & Super-Specialty Medical Facilities in Mumbai & Pune"
 slug: "cctv-healthcare-mumbai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Mumbai & Pune on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-07"
-lastModified: "2026-11-07"
+date: "2026-12-19"
+lastModified: "2026-12-19"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
