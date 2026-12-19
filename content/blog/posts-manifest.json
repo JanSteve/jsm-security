@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-19T00:19:16.011Z",
+  "lastUpdated": "2026-12-19T05:38:20.279Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 2,
-    "stepIndex": 152
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 4,
+    "stepIndex": 154
   },
   "posts": [
     {
@@ -162,7 +162,7 @@
     {
       "slug": "facility-healthcare-salem-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Hospitals & Super-Specialty Medical Facilities in Salem",
-      "date": "2026-11-05",
+      "date": "2026-12-19",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "salem",

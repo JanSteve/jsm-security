@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Hospitals & Super-Specialty Medical Facilities in Salem"
 slug: "facility-healthcare-salem-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Salem on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-05"
-lastModified: "2026-11-05"
+date: "2026-12-19"
+lastModified: "2026-12-19"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
