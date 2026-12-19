@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-19T05:38:20.279Z",
+  "lastUpdated": "2026-12-19T11:40:56.381Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 4,
-    "stepIndex": 154
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 7,
+    "nextVerticalIndex": 6,
+    "stepIndex": 156
   },
   "posts": [
     {
@@ -184,7 +184,7 @@
     {
       "slug": "talent-heavy-engineering-trichy-operations-guide",
       "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Heavy Engineering & Metal Fabrication Belts in Tiruchirappalli (Trichy)",
-      "date": "2026-11-06",
+      "date": "2026-12-19",
       "category": "Talent Acquisition",
       "cluster": "talent",
       "location": "trichy",

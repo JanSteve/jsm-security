@@ -2,8 +2,8 @@
 title: "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Heavy Engineering & Metal Fabrication Belts in Tiruchirappalli (Trichy)"
 slug: "talent-heavy-engineering-trichy-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Tiruchirappalli (Trichy) on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-06"
-lastModified: "2026-11-06"
+date: "2026-12-19"
+lastModified: "2026-12-19"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
