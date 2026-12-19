@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Automotive & Heavy Component Manufacturing in Chennai"
 slug: "automation-automotive-chennai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Chennai on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-07"
-lastModified: "2026-11-07"
+date: "2026-12-19"
+lastModified: "2026-12-19"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
