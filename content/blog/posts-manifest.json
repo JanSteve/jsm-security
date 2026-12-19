@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-18T20:59:14.563Z",
+  "lastUpdated": "2026-12-19T00:19:16.011Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 0,
-    "stepIndex": 150
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 6,
+    "nextVerticalIndex": 2,
+    "stepIndex": 152
   },
   "posts": [
     {
@@ -965,7 +965,7 @@
     {
       "slug": "cctv-automotive-trichy-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Automotive & Heavy Component Manufacturing in Tiruchirappalli (Trichy)",
-      "date": "2026-11-28",
+      "date": "2026-12-19",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "trichy",

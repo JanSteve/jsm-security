@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Automotive & Heavy Component Manufacturing in Tiruchirappalli (Trichy)"
 slug: "cctv-automotive-trichy-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Tiruchirappalli (Trichy) on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-28"
-lastModified: "2026-11-28"
+date: "2026-12-19"
+lastModified: "2026-12-19"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
