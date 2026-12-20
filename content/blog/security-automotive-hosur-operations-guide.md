@@ -2,8 +2,8 @@
 title: "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Automotive & Heavy Component Manufacturing in Hosur"
 slug: "security-automotive-hosur-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Hosur on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-08"
-lastModified: "2026-11-08"
+date: "2026-12-20"
+lastModified: "2026-12-20"
 author:
   name: "Major AR Devadoss (Retd.)"
   role: "Head of Operations & Audits, JSM Integrated Services"
