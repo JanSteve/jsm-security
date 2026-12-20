@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-19T23:20:02.065Z",
+  "lastUpdated": "2026-12-20T02:12:38.413Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 2,
-    "nextVerticalIndex": 4,
-    "stepIndex": 162
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 6,
+    "stepIndex": 164
   },
   "posts": [
     {
@@ -272,7 +272,7 @@
     {
       "slug": "facility-heavy-engineering-coimbatore-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Heavy Engineering & Metal Fabrication Belts in Coimbatore",
-      "date": "2026-11-08",
+      "date": "2026-12-20",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "coimbatore",

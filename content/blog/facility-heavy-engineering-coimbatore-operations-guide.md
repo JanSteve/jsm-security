@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Heavy Engineering & Metal Fabrication Belts in Coimbatore"
 slug: "facility-heavy-engineering-coimbatore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Coimbatore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-08"
-lastModified: "2026-11-08"
+date: "2026-12-20"
+lastModified: "2026-12-20"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
