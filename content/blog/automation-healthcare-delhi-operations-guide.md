@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Hospitals & Super-Specialty Medical Facilities in Delhi NCR"
 slug: "automation-healthcare-delhi-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Delhi NCR on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-09"
-lastModified: "2026-11-09"
+date: "2026-12-20"
+lastModified: "2026-12-20"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
