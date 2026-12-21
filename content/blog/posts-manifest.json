@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-21T01:54:49.752Z",
+  "lastUpdated": "2026-12-21T08:35:27.385Z",
   "totalPosts": 104,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 0,
-    "stepIndex": 174
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 11,
+    "nextVerticalIndex": 2,
+    "stepIndex": 176
   },
   "posts": [
     {
@@ -404,7 +404,7 @@
     {
       "slug": "talent-automotive-bangalore-operations-guide",
       "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Automotive & Heavy Component Manufacturing in Bangalore",
-      "date": "2026-12-05",
+      "date": "2026-12-21",
       "category": "Talent Acquisition",
       "cluster": "talent",
       "location": "bangalore",
