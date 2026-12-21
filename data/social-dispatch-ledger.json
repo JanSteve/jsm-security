@@ -10,9 +10,20 @@
   "current_lock": {
     "date": "2026-12-21",
     "status": "READY",
-    "posts_count": 0,
-    "posts_allowed_remaining": 2,
-    "slots_executed_today": []
+    "posts_count": 1,
+    "posts_allowed_remaining": 1,
+    "slots_executed_today": [
+      {
+        "slot": "morning",
+        "timestamp": "2026-12-21T02:47:25.826Z",
+        "story_id": "REEL-355-M",
+        "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-355-M.mp4",
+        "platforms": [
+          "Facebook",
+          "Instagram"
+        ]
+      }
+    ]
   },
   "history": [
     {
