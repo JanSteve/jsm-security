@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-22T15:40:08.872Z",
-  "totalPosts": 106,
+  "lastUpdated": "2026-12-22T21:17:06.334Z",
+  "totalPosts": 107,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 1,
-    "stepIndex": 182
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 9,
+    "nextVerticalIndex": 6,
+    "stepIndex": 183
   },
   "posts": [
     {
@@ -1147,6 +1147,17 @@
       "location": "hosur",
       "wordCount": 1812,
       "filePath": "content/blog/security-heavy-engineering-hosur-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "facility-tech-park-salem-operations-guide",
+      "title": "Industrial Housekeeping & Mechanized Facility Management for Technology Parks & Corporate IT Campuses in Salem",
+      "date": "2026-12-22",
+      "category": "Facility Management",
+      "cluster": "facility",
+      "location": "salem",
+      "wordCount": 1801,
+      "filePath": "content/blog/facility-tech-park-salem-operations-guide.md",
       "published": true
     }
   ]
