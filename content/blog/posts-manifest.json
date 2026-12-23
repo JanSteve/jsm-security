@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T01:37:32.178Z",
-  "totalPosts": 108,
+  "lastUpdated": "2026-12-23T08:30:38.116Z",
+  "totalPosts": 109,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 0,
-    "nextVerticalIndex": 3,
-    "stepIndex": 184
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 0,
+    "stepIndex": 185
   },
   "posts": [
     {
@@ -1169,6 +1169,17 @@
       "location": "delhi",
       "wordCount": 1857,
       "filePath": "content/blog/automation-textile-delhi-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "talent-logistics-trichy-operations-guide",
+      "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Multi-Modal Warehousing & Logistics Parks in Tiruchirappalli (Trichy)",
+      "date": "2026-12-23",
+      "category": "Talent Acquisition",
+      "cluster": "talent",
+      "location": "trichy",
+      "wordCount": 1800,
+      "filePath": "content/blog/talent-logistics-trichy-operations-guide.md",
       "published": true
     }
   ]
