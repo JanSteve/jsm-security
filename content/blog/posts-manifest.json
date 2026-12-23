@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T08:30:38.116Z",
-  "totalPosts": 109,
+  "lastUpdated": "2026-12-23T15:59:11.221Z",
+  "totalPosts": 110,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 0,
-    "stepIndex": 185
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 7,
+    "nextVerticalIndex": 5,
+    "stepIndex": 186
   },
   "posts": [
     {
@@ -1180,6 +1180,17 @@
       "location": "trichy",
       "wordCount": 1800,
       "filePath": "content/blog/talent-logistics-trichy-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "cctv-automotive-bangalore-operations-guide",
+      "title": "Industrial CCTV Surveillance & Access Control Architecture for Automotive & Heavy Component Manufacturing in Bangalore",
+      "date": "2026-12-23",
+      "category": "CCTV & Access Control",
+      "cluster": "cctv",
+      "location": "bangalore",
+      "wordCount": 1796,
+      "filePath": "content/blog/cctv-automotive-bangalore-operations-guide.md",
       "published": true
     }
   ]
