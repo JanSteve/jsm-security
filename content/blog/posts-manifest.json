@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-24T01:44:23.997Z",
-  "totalPosts": 111,
+  "lastUpdated": "2026-12-24T15:53:49.643Z",
+  "totalPosts": 112,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 10,
-    "nextVerticalIndex": 2,
-    "stepIndex": 187
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 1,
+    "nextVerticalIndex": 7,
+    "stepIndex": 188
   },
   "posts": [
     {
@@ -1202,6 +1202,17 @@
       "location": "erode",
       "wordCount": 1811,
       "filePath": "content/blog/security-commercial-retail-erode-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "facility-healthcare-gujarat-operations-guide",
+      "title": "Industrial Housekeeping & Mechanized Facility Management for Hospitals & Super-Specialty Medical Facilities in Ahmedabad & Vadodara",
+      "date": "2026-12-24",
+      "category": "Facility Management",
+      "cluster": "facility",
+      "location": "gujarat",
+      "wordCount": 1828,
+      "filePath": "content/blog/facility-healthcare-gujarat-operations-guide.md",
       "published": true
     }
   ]
