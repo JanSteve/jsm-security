@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-23T15:59:11.221Z",
-  "totalPosts": 110,
+  "lastUpdated": "2026-12-24T01:44:23.997Z",
+  "totalPosts": 111,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 7,
-    "nextVerticalIndex": 5,
-    "stepIndex": 186
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 10,
+    "nextVerticalIndex": 2,
+    "stepIndex": 187
   },
   "posts": [
     {
@@ -1191,6 +1191,17 @@
       "location": "bangalore",
       "wordCount": 1796,
       "filePath": "content/blog/cctv-automotive-bangalore-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "security-commercial-retail-erode-operations-guide",
+      "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Commercial Malls, Luxury Venues & Retail Chains in Erode",
+      "date": "2026-12-24",
+      "category": "Commercial Security",
+      "cluster": "security",
+      "location": "erode",
+      "wordCount": 1811,
+      "filePath": "content/blog/security-commercial-retail-erode-operations-guide.md",
       "published": true
     }
   ]
