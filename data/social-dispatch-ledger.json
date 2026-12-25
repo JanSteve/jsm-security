@@ -8,33 +8,11 @@
     "description": "Strict daily rate-limit ledger preventing spam and accidental duplicate publishing across Meta platforms (Instagram & Facebook)."
   },
   "current_lock": {
-    "date": "2026-12-24",
-    "status": "LOCKED_MAX_REACHED",
-    "posts_count": 2,
-    "posts_allowed_remaining": 0,
-    "slots_executed_today": [
-      {
-        "slot": "morning",
-        "timestamp": "2026-12-24T03:51:26.803Z",
-        "story_id": "REEL-358-M",
-        "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-358-M.mp4",
-        "platforms": [
-          "Facebook",
-          "Instagram"
-        ]
-      },
-      {
-        "slot": "evening",
-        "timestamp": "2026-12-24T17:12:59.103Z",
-        "story_id": "REEL-358-E",
-        "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-358-E.mp4",
-        "platforms": [
-          "Facebook",
-          "Instagram"
-        ]
-      }
-    ],
-    "lock_reason": "Daily quota of 2 reels completed for 2026-12-24. Further dispatches locked until tomorrow."
+    "date": "2026-12-25",
+    "status": "READY",
+    "posts_count": 0,
+    "posts_allowed_remaining": 2,
+    "slots_executed_today": []
   },
   "history": [
     {
@@ -696,6 +674,32 @@
           "timestamp": "2026-12-23T13:54:47.375Z",
           "story_id": "REEL-357-E",
           "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-357-E.mp4",
+          "platforms": [
+            "Facebook",
+            "Instagram"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "count": 2,
+      "slots": [
+        {
+          "slot": "morning",
+          "timestamp": "2026-12-24T03:51:26.803Z",
+          "story_id": "REEL-358-M",
+          "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-358-M.mp4",
+          "platforms": [
+            "Facebook",
+            "Instagram"
+          ]
+        },
+        {
+          "slot": "evening",
+          "timestamp": "2026-12-24T17:12:59.103Z",
+          "story_id": "REEL-358-E",
+          "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-358-E.mp4",
           "platforms": [
             "Facebook",
             "Instagram"
