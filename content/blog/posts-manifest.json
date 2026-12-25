@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-24T21:09:12.342Z",
-  "totalPosts": 113,
+  "lastUpdated": "2026-12-25T01:37:28.092Z",
+  "totalPosts": 114,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 4,
-    "stepIndex": 189
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 1,
+    "stepIndex": 190
   },
   "posts": [
     {
@@ -1224,6 +1224,17 @@
       "location": "chennai",
       "wordCount": 1846,
       "filePath": "content/blog/automation-infrastructure-chennai-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "talent-heavy-engineering-bangalore-operations-guide",
+      "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Heavy Engineering & Metal Fabrication Belts in Bangalore",
+      "date": "2026-12-25",
+      "category": "Talent Acquisition",
+      "cluster": "talent",
+      "location": "bangalore",
+      "wordCount": 1787,
+      "filePath": "content/blog/talent-heavy-engineering-bangalore-operations-guide.md",
       "published": true
     }
   ]
