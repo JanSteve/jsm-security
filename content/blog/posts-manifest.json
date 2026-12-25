@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-25T01:37:28.092Z",
-  "totalPosts": 114,
+  "lastUpdated": "2026-12-25T08:45:19.256Z",
+  "totalPosts": 115,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 8,
-    "nextVerticalIndex": 1,
-    "stepIndex": 190
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 11,
+    "nextVerticalIndex": 6,
+    "stepIndex": 191
   },
   "posts": [
     {
@@ -1235,6 +1235,17 @@
       "location": "bangalore",
       "wordCount": 1787,
       "filePath": "content/blog/talent-heavy-engineering-bangalore-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "cctv-tech-park-mumbai-operations-guide",
+      "title": "Industrial CCTV Surveillance & Access Control Architecture for Technology Parks & Corporate IT Campuses in Mumbai & Pune",
+      "date": "2026-12-25",
+      "category": "CCTV & Access Control",
+      "cluster": "cctv",
+      "location": "mumbai",
+      "wordCount": 1826,
+      "filePath": "content/blog/cctv-tech-park-mumbai-operations-guide.md",
       "published": true
     }
   ]
