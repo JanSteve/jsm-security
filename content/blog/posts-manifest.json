@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-25T08:45:19.256Z",
-  "totalPosts": 115,
+  "lastUpdated": "2026-12-25T16:21:36.463Z",
+  "totalPosts": 116,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 11,
-    "nextVerticalIndex": 6,
-    "stepIndex": 191
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 2,
+    "nextVerticalIndex": 3,
+    "stepIndex": 192
   },
   "posts": [
     {
@@ -1246,6 +1246,17 @@
       "location": "mumbai",
       "wordCount": 1826,
       "filePath": "content/blog/cctv-tech-park-mumbai-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "security-textile-indore-operations-guide",
+      "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Textile Processing & Garment Export Mills in Indore & Pithampur",
+      "date": "2026-12-25",
+      "category": "Commercial Security",
+      "cluster": "security",
+      "location": "indore",
+      "wordCount": 1841,
+      "filePath": "content/blog/security-textile-indore-operations-guide.md",
       "published": true
     }
   ]
