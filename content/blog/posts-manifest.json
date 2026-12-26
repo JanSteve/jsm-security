@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-26T15:08:38.764Z",
+  "lastUpdated": "2026-12-26T23:28:17.293Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 3,
-    "nextVerticalIndex": 7,
-    "stepIndex": 196
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 9,
+    "nextVerticalIndex": 1,
+    "stepIndex": 198
   },
   "posts": [
     {
@@ -987,7 +987,7 @@
     {
       "slug": "security-infrastructure-hosur-operations-guide",
       "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Civil Aviation, Transit Terminals & Public Infrastructure in Hosur",
-      "date": "2026-12-09",
+      "date": "2026-12-26",
       "category": "Commercial Security",
       "cluster": "security",
       "location": "hosur",
