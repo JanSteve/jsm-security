@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-25T21:29:23.105Z",
-  "totalPosts": 117,
+  "lastUpdated": "2026-12-26T01:37:36.308Z",
+  "totalPosts": 118,
   "rotationState": {
-    "nextClusterIndex": 3,
-    "nextLocationIndex": 5,
-    "nextVerticalIndex": 0,
-    "stepIndex": 193
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 5,
+    "stepIndex": 194
   },
   "posts": [
     {
@@ -1268,6 +1268,17 @@
       "location": "coimbatore",
       "wordCount": 1810,
       "filePath": "content/blog/facility-logistics-coimbatore-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "automation-automotive-madurai-operations-guide",
+      "title": "Smart Digital Automation & WhatsApp CRM Systems for Automotive & Heavy Component Manufacturing in Madurai",
+      "date": "2026-12-26",
+      "category": "Digital Systems",
+      "cluster": "automation",
+      "location": "madurai",
+      "wordCount": 1838,
+      "filePath": "content/blog/automation-automotive-madurai-operations-guide.md",
       "published": true
     }
   ]
