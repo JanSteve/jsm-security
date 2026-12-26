@@ -8,22 +8,11 @@
     "description": "Strict daily rate-limit ledger preventing spam and accidental duplicate publishing across Meta platforms (Instagram & Facebook)."
   },
   "current_lock": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "status": "READY",
-    "posts_count": 1,
-    "posts_allowed_remaining": 1,
-    "slots_executed_today": [
-      {
-        "slot": "morning",
-        "timestamp": "2026-12-26T12:14:46.894Z",
-        "story_id": "REEL-360-M",
-        "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-360-M.mp4",
-        "platforms": [
-          "Facebook",
-          "Instagram"
-        ]
-      }
-    ]
+    "posts_count": 0,
+    "posts_allowed_remaining": 2,
+    "slots_executed_today": []
   },
   "history": [
     {
@@ -711,6 +700,22 @@
           "timestamp": "2026-12-24T17:12:59.103Z",
           "story_id": "REEL-358-E",
           "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-358-E.mp4",
+          "platforms": [
+            "Facebook",
+            "Instagram"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1,
+      "slots": [
+        {
+          "slot": "morning",
+          "timestamp": "2026-12-26T12:14:46.894Z",
+          "story_id": "REEL-360-M",
+          "video_url": "https://www.jsmintegratedservices.com/videos/daily/REEL-360-M.mp4",
           "platforms": [
             "Facebook",
             "Instagram"
