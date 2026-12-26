@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-26T01:37:36.308Z",
-  "totalPosts": 118,
+  "lastUpdated": "2026-12-26T08:21:34.310Z",
+  "totalPosts": 119,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 8,
-    "nextVerticalIndex": 5,
-    "stepIndex": 194
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 2,
+    "stepIndex": 195
   },
   "posts": [
     {
@@ -1279,6 +1279,17 @@
       "location": "madurai",
       "wordCount": 1838,
       "filePath": "content/blog/automation-automotive-madurai-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "talent-commercial-retail-mumbai-operations-guide",
+      "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Commercial Malls, Luxury Venues & Retail Chains in Mumbai & Pune",
+      "date": "2026-12-26",
+      "category": "Talent Acquisition",
+      "cluster": "talent",
+      "location": "mumbai",
+      "wordCount": 1817,
+      "filePath": "content/blog/talent-commercial-retail-mumbai-operations-guide.md",
       "published": true
     }
   ]
