@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Technology Parks & Corporate IT Campuses in Delhi NCR"
 slug: "automation-tech-park-delhi-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Delhi NCR on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-12-11"
-lastModified: "2026-12-11"
+date: "2026-12-27"
+lastModified: "2026-12-27"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"

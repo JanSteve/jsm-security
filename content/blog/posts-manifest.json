@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-26T23:28:17.293Z",
+  "lastUpdated": "2026-12-27T02:46:45.348Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 3,
-    "nextLocationIndex": 9,
-    "nextVerticalIndex": 1,
-    "stepIndex": 198
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 3,
+    "stepIndex": 200
   },
   "posts": [
     {
@@ -1009,7 +1009,7 @@
     {
       "slug": "automation-tech-park-delhi-operations-guide",
       "title": "Smart Digital Automation & WhatsApp CRM Systems for Technology Parks & Corporate IT Campuses in Delhi NCR",
-      "date": "2026-12-11",
+      "date": "2026-12-27",
       "category": "Digital Systems",
       "cluster": "automation",
       "location": "delhi",
