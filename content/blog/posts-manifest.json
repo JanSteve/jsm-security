@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-27T02:46:45.348Z",
+  "lastUpdated": "2026-12-27T09:57:02.160Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 3,
-    "stepIndex": 200
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 10,
+    "nextVerticalIndex": 5,
+    "stepIndex": 202
   },
   "posts": [
     {
@@ -1031,7 +1031,7 @@
     {
       "slug": "cctv-logistics-bangalore-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Multi-Modal Warehousing & Logistics Parks in Bangalore",
-      "date": "2026-12-12",
+      "date": "2026-12-27",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "bangalore",
