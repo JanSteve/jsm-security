@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Commercial Malls, Luxury Venues & Retail Chains in Ahmedabad & Vadodara"
 slug: "facility-commercial-retail-gujarat-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Ahmedabad & Vadodara on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-12-13"
-lastModified: "2026-12-13"
+date: "2026-12-27"
+lastModified: "2026-12-27"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"

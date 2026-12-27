@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-27T09:57:02.160Z",
+  "lastUpdated": "2026-12-27T16:52:50.704Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 10,
-    "nextVerticalIndex": 5,
-    "stepIndex": 202
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 7,
+    "stepIndex": 204
   },
   "posts": [
     {
@@ -1053,7 +1053,7 @@
     {
       "slug": "facility-commercial-retail-gujarat-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Commercial Malls, Luxury Venues & Retail Chains in Ahmedabad & Vadodara",
-      "date": "2026-12-13",
+      "date": "2026-12-27",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "gujarat",
