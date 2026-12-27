@@ -2,8 +2,8 @@
 title: "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Civil Aviation, Transit Terminals & Public Infrastructure in Bangalore"
 slug: "talent-infrastructure-bangalore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Bangalore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-12-15"
-lastModified: "2026-12-15"
+date: "2026-12-27"
+lastModified: "2026-12-27"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"

@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-27T16:52:50.704Z",
+  "lastUpdated": "2026-12-27T21:18:27.250Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 4,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 7,
-    "stepIndex": 204
+    "nextClusterIndex": 1,
+    "nextLocationIndex": 11,
+    "nextVerticalIndex": 1,
+    "stepIndex": 206
   },
   "posts": [
     {
@@ -1075,7 +1075,7 @@
     {
       "slug": "talent-infrastructure-bangalore-operations-guide",
       "title": "Senior Executive Talent Mediation (₹12 LPA–₹1 Cr) for Civil Aviation, Transit Terminals & Public Infrastructure in Bangalore",
-      "date": "2026-12-15",
+      "date": "2026-12-27",
       "category": "Talent Acquisition",
       "cluster": "talent",
       "location": "bangalore",
