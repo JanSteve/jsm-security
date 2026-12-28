@@ -2,8 +2,8 @@
 title: "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Technology Parks & Corporate IT Campuses in Indore & Pithampur"
 slug: "security-tech-park-indore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Indore & Pithampur on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-12-16"
-lastModified: "2026-12-16"
+date: "2026-12-28"
+lastModified: "2026-12-28"
 author:
   name: "Major AR Devadoss (Retd.)"
   role: "Head of Operations & Audits, JSM Integrated Services"

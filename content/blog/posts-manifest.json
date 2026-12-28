@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-27T21:18:27.250Z",
+  "lastUpdated": "2026-12-28T01:31:13.579Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 11,
-    "nextVerticalIndex": 1,
-    "stepIndex": 206
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 5,
+    "nextVerticalIndex": 3,
+    "stepIndex": 208
   },
   "posts": [
     {
@@ -1097,7 +1097,7 @@
     {
       "slug": "security-tech-park-indore-operations-guide",
       "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Technology Parks & Corporate IT Campuses in Indore & Pithampur",
-      "date": "2026-12-16",
+      "date": "2026-12-28",
       "category": "Commercial Security",
       "cluster": "security",
       "location": "indore",
