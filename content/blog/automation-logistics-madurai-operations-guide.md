@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Multi-Modal Warehousing & Logistics Parks in Madurai"
 slug: "automation-logistics-madurai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Madurai on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-12-17"
-lastModified: "2026-12-17"
+date: "2026-12-28"
+lastModified: "2026-12-28"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
