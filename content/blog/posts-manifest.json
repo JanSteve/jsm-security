@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-29T11:30:49.976Z",
+  "lastUpdated": "2026-12-29T19:03:28.502Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 1,
-    "nextLocationIndex": 7,
-    "nextVerticalIndex": 3,
-    "stepIndex": 216
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 1,
+    "nextVerticalIndex": 5,
+    "stepIndex": 218
   },
   "posts": [
     {
@@ -866,7 +866,7 @@
     {
       "slug": "security-logistics-erode-operations-guide",
       "title": "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Multi-Modal Warehousing & Logistics Parks in Erode",
-      "date": "2026-11-24",
+      "date": "2026-12-29",
       "category": "Commercial Security",
       "cluster": "security",
       "location": "erode",

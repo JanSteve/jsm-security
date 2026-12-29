@@ -2,8 +2,8 @@
 title: "PSARA-Compliant Commercial Security Guards & Veteran Leadership for Multi-Modal Warehousing & Logistics Parks in Erode"
 slug: "security-logistics-erode-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Erode on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-24"
-lastModified: "2026-11-24"
+date: "2026-12-29"
+lastModified: "2026-12-29"
 author:
   name: "Major AR Devadoss (Retd.)"
   role: "Head of Operations & Audits, JSM Integrated Services"
