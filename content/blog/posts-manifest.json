@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-28T20:18:17.180Z",
+  "lastUpdated": "2026-12-29T03:10:38.513Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 7,
-    "stepIndex": 212
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 1,
+    "stepIndex": 214
   },
   "posts": [
     {
@@ -822,7 +822,7 @@
     {
       "slug": "facility-infrastructure-salem-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Civil Aviation, Transit Terminals & Public Infrastructure in Salem",
-      "date": "2026-11-22",
+      "date": "2026-12-29",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "salem",

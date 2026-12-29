@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Civil Aviation, Transit Terminals & Public Infrastructure in Salem"
 slug: "facility-infrastructure-salem-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Salem on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-22"
-lastModified: "2026-11-22"
+date: "2026-12-29"
+lastModified: "2026-12-29"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
