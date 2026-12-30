@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-30T07:46:24.920Z",
+  "lastUpdated": "2026-12-30T15:53:41.888Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 2,
-    "nextVerticalIndex": 1,
-    "stepIndex": 222
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 8,
+    "nextVerticalIndex": 3,
+    "stepIndex": 224
   },
   "posts": [
     {
@@ -932,7 +932,7 @@
     {
       "slug": "facility-tech-park-coimbatore-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Technology Parks & Corporate IT Campuses in Coimbatore",
-      "date": "2026-11-27",
+      "date": "2026-12-30",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "coimbatore",

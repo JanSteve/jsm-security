@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Technology Parks & Corporate IT Campuses in Coimbatore"
 slug: "facility-tech-park-coimbatore-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Coimbatore on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-27"
-lastModified: "2026-11-27"
+date: "2026-12-30"
+lastModified: "2026-12-30"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
