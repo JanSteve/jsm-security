@@ -2,8 +2,8 @@
 title: "Smart Digital Automation & WhatsApp CRM Systems for Commercial Malls, Luxury Venues & Retail Chains in Chennai"
 slug: "automation-commercial-retail-chennai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Chennai on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-25"
-lastModified: "2026-11-25"
+date: "2026-12-30"
+lastModified: "2026-12-30"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"
