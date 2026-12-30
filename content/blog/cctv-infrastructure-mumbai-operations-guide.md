@@ -2,8 +2,8 @@
 title: "Industrial CCTV Surveillance & Access Control Architecture for Civil Aviation, Transit Terminals & Public Infrastructure in Mumbai & Pune"
 slug: "cctv-infrastructure-mumbai-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Mumbai & Pune on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-26"
-lastModified: "2026-11-26"
+date: "2026-12-30"
+lastModified: "2026-12-30"
 author:
   name: "R Jan Steve Daniel"
   role: "Chief Technical Officer, JSM Integrated Services"

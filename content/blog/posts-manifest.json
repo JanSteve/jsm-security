@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-30T00:56:54.966Z",
+  "lastUpdated": "2026-12-30T07:46:24.920Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 8,
-    "nextVerticalIndex": 7,
-    "stepIndex": 220
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 2,
+    "nextVerticalIndex": 1,
+    "stepIndex": 222
   },
   "posts": [
     {
@@ -910,7 +910,7 @@
     {
       "slug": "cctv-infrastructure-mumbai-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Civil Aviation, Transit Terminals & Public Infrastructure in Mumbai & Pune",
-      "date": "2026-11-26",
+      "date": "2026-12-30",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "mumbai",
