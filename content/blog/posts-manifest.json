@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-31T09:46:26.988Z",
+  "lastUpdated": "2026-12-31T17:45:54.448Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 0,
-    "nextLocationIndex": 4,
-    "nextVerticalIndex": 1,
-    "stepIndex": 230
+    "nextClusterIndex": 2,
+    "nextLocationIndex": 10,
+    "nextVerticalIndex": 3,
+    "stepIndex": 232
   },
   "posts": [
     {
@@ -195,7 +195,7 @@
     {
       "slug": "cctv-tech-park-bangalore-operations-guide",
       "title": "Industrial CCTV Surveillance & Access Control Architecture for Technology Parks & Corporate IT Campuses in Bangalore",
-      "date": "2026-11-29",
+      "date": "2026-12-31",
       "category": "CCTV & Access Control",
       "cluster": "cctv",
       "location": "bangalore",
