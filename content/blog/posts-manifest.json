@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-12-31T17:45:54.448Z",
+  "lastUpdated": "2026-12-31T23:17:35.211Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 10,
-    "nextVerticalIndex": 3,
-    "stepIndex": 232
+    "nextClusterIndex": 4,
+    "nextLocationIndex": 4,
+    "nextVerticalIndex": 5,
+    "stepIndex": 234
   },
   "posts": [
     {
@@ -217,7 +217,7 @@
     {
       "slug": "facility-logistics-gujarat-operations-guide",
       "title": "Industrial Housekeeping & Mechanized Facility Management for Multi-Modal Warehousing & Logistics Parks in Ahmedabad & Vadodara",
-      "date": "2026-11-29",
+      "date": "2026-12-31",
       "category": "Facility Management",
       "cluster": "facility",
       "location": "gujarat",

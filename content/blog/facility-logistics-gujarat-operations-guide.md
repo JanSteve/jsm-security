@@ -2,8 +2,8 @@
 title: "Industrial Housekeeping & Mechanized Facility Management for Multi-Modal Warehousing & Logistics Parks in Ahmedabad & Vadodara"
 slug: "facility-logistics-gujarat-operations-guide"
 excerpt: "An operational engineering guide for Plant Heads, Facility Directors, and Security Procurement Officers in Ahmedabad & Vadodara on implementing military-disciplined protocols, statutory PSARA compliance, and mechanized standards."
-date: "2026-11-29"
-lastModified: "2026-11-29"
+date: "2026-12-31"
+lastModified: "2026-12-31"
 author:
   name: "Sweety J"
   role: "Proprietor & Managing Director, JSM Integrated Services"
