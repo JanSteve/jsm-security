@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2027-01-01T12:27:38.015Z",
+  "lastUpdated": "2027-01-01T20:20:44.581Z",
   "totalPosts": 120,
   "rotationState": {
-    "nextClusterIndex": 3,
-    "nextLocationIndex": 5,
-    "nextVerticalIndex": 1,
-    "stepIndex": 238
+    "nextClusterIndex": 0,
+    "nextLocationIndex": 0,
+    "nextVerticalIndex": 4,
+    "stepIndex": 240
   },
   "posts": [
     {
@@ -283,7 +283,7 @@
     {
       "slug": "automation-tech-park-madurai-operations-guide",
       "title": "Smart Digital Automation & WhatsApp CRM Systems for Technology Parks & Corporate IT Campuses in Madurai",
-      "date": "2026-12-01",
+      "date": "2027-01-01",
       "category": "Digital Systems",
       "cluster": "automation",
       "location": "madurai",
