@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2027-01-02T08:23:55.811Z",
-  "totalPosts": 122,
+  "lastUpdated": "2027-01-02T15:41:33.872Z",
+  "totalPosts": 123,
   "rotationState": {
-    "nextClusterIndex": 2,
-    "nextLocationIndex": 6,
-    "nextVerticalIndex": 6,
-    "stepIndex": 242
+    "nextClusterIndex": 3,
+    "nextLocationIndex": 9,
+    "nextVerticalIndex": 3,
+    "stepIndex": 243
   },
   "posts": [
     {
@@ -1323,6 +1323,17 @@
       "location": "hosur",
       "wordCount": 1812,
       "filePath": "content/blog/security-tech-park-hosur-operations-guide.md",
+      "published": true
+    },
+    {
+      "slug": "facility-textile-salem-operations-guide",
+      "title": "Industrial Housekeeping & Mechanized Facility Management for Textile Processing & Garment Export Mills in Salem",
+      "date": "2027-01-02",
+      "category": "Facility Management",
+      "cluster": "facility",
+      "location": "salem",
+      "wordCount": 1801,
+      "filePath": "content/blog/facility-textile-salem-operations-guide.md",
       "published": true
     }
   ]
